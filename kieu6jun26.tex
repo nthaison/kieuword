@@ -1,0 +1,3291 @@
+\documentclass[12pt]{article}
+\usepackage{fontspec}
+\setmainfont{NomNaTong-regular}
+\usepackage[paperwidth=17cm, paperheight=24cm, left=1.75cm,right=1.75cm,top=1.5cm,bottom=3cm]{geometry}
+\usepackage{graphicx} 
+\begin{document}
+\newfontfamily\nomfont{NomNaTong-Regular}[Extension = .ttf]
+% Định nghĩa lệnh để gọi ký tự theo mã Decimal
+\newcommand{\nom}[1]{{\nomfont\symbol{#1}}}
+\parindent=0pt
+
+\def\giẽ{\nom{209846}}
+\def\đâm{\nom{25228}}
+\let\đem\đâm
+\def\dải{\nom{985103}}  %󰣥
+\def\giẽrun{\kern.125em\raisebox{-.5ex}{\includegraphics[scale=1.5]{gierun}}  }
+
+
+%\def\dải{\kern.125em\raisebox{-.5ex}{\includegraphics[scale=1.5]{dải}} \kern-.2em }
+
+\def\run{\nom{24775}}
+
+
+\newcommand{\qngnom}[3]{\begin{tabular}{cl}{\scriptsize #1} \hspace*{.2\textwidth}& \parbox{.6\textwidth}{\begin{center}#2\end{center}}\vspace*{-3.5ex} \\  & \parbox{.6\textwidth}{\begin{center}{\huge  #3}\end{center}} \\ \end{tabular} \\[-3.5ex] }
+
+\newcommand{\Qngnom}[3]{\begin{tabular}{cl}{\scriptsize #1} \hspace*{.2\textwidth}& \parbox{.6\textwidth}{\begin{center}#2\end{center}}\vspace*{-4ex} \\  & \parbox{.6\textwidth}{\begin{center}{\huge  #3}\end{center}} \\ \end{tabular} \\[-4ex] }
+
+
+
+
+
+
+\qngnom{1}{Trăm năm trong cõi người ta}{𤾓𢆥𥪞𡎝𠊛些}		
+\qngnom{2}{Chữ tài chữ mệnh khéo là ghét nhau}{𫳘才𫳘命窖𱺵恄𠑬}		
+\qngnom{3}{Trải qua một cuộc bể dâu}{𣦰戈𱥺局𣷭橷}		
+\qngnom{4}{Những điều trông thấy đã đau đớn lòng}{仍調𬂙𧡊㐌𤴬疸𢚸}		
+\qngnom{5}{Lạ gì bỉ sắc tư phong}{𨓐咦彼嗇斯豐}		
+\qngnom{6}{Trời xanh quen với má hồng đánh ghen}{𡗶撑悁貝𦟐紅打慳}		
+\qngnom{7}{Cảo thơm lần giở trước đèn}{稿𦹳吝𱠎𠓀畑}		
+\qngnom{8}{Phong tình có lục còn truyền sử xanh}{風情固錄羣傳史撑}		
+\qngnom{9}{Rằng năm Gia Tĩnh triều Minh}{浪𢆥嘉靖朝明}		
+\qngnom{10}{Bốn phương phẳng lặng, hai kinh vững vàng}{𦊚方滂𣼽𠄩京凭鐄}		
+\qngnom{11}{Có nhà viên ngoại họ Vương}{固茄員外户王}		
+\qngnom{12}{Gia tư nghỉ cũng thường thường bậc trung}{家資𠉝拱常常堛中}		
+\qngnom{13}{Một trai con thứ rốt lòng}{𱥺𱰺𡥵次𡦧𢚸}		
+\qngnom{14}{Vương Quan là chữ nối dòng nho gia}{王觀𱺵𫳘綏𣳔儒家}		
+\qngnom{15}{Đầu lòng hai ả tố nga}{頭𢚸𠄩婀嫊娥}		
+\qngnom{16}{Thuý Kiều là chị, em là Thuý Vân}{翠翹𱺵姉㛪𱺵翠雲}		
+\qngnom{17}{Mai cốt cách, tuyết tinh thần}{梅骨格雪精神}		
+\qngnom{18}{Một người một vẻ, mười phân vẹn mười}{𱥺𠊛𱥺𨤔𨑮分院𨑮}		
+\qngnom{19}{Vân xem trang trọng khác vời}{雲䀡莊重恪撝}		
+\qngnom{20}{Khuôn trăng đầy đặn, nét ngài nở nang}{囷𦝄𣹓惮󰞺𧍋𦬑囊}		
+\qngnom{21}{Hoa cười ngọc nói đoan trang}{花唭玉呐端莊}		
+\qngnom{22}{Mây thua nước tóc, tuyết nhường màu da}{𩄲輸渃𩯀雪讓牟䏧}		
+\qngnom{23}{Kiều càng sắc sảo mặn mà}{翹強色巧𪉽麻}		
+\qngnom{24}{So bề tài sắc lại là phần hơn}{搊皮才色吏𱺵分欣}		
+\qngnom{25}{Làn thu thuỷ, nét xuân sơn}{澜秋水𤵖春山}		
+\qngnom{26}{Hoa ghen thua thắm, liễu hờn kém xanh}{花慳輸𧺀柳𢤞劍撑}		
+\qngnom{27}{Một hai nghiêng nước nghiêng thành}{𱥺𠄩迎渃迎城}		
+\qngnom{28}{Sắc đành đòi một, tài đành hoạ hai}{色仃𠾕𱥺才仃和𠄩}		
+\qngnom{29}{Thông minh vốn sẵn tư trời}{聰明本産資𡗶}		
+\qngnom{30}{Pha nghề thi hoạ, đủ mùi ca ngâm}{坡藝詩𪽗𲄋味歌吟}		
+\qngnom{31}{Cung, thương làu bậc Ngũ âm}{宮商漏堛五音}		
+\qngnom{32}{Nghề riêng ăn đứt Hồ cầm một trương}{藝𥢅咹䋎胡琴𱥺張}		
+\qngnom{33}{Khúc nhà tay lựa nên xoang}{曲茄𢬣攄𢧚腔}		
+\qngnom{34}{Một cung bạc mệnh lại càng não nhân}{𱥺宮薄命吏強𱞐人}		
+\qngnom{35}{Phong lưu rất mực hồng quần}{風流窒墨紅裙}		
+\qngnom{36}{Xuân xanh xấp xỉ tới tuần cập kê}{春撑執齒細旬及筓}		
+\qngnom{37}{Êm niềm trướng rủ màn che}{淹念帳𢷀幔𩂏}		
+\qngnom{38}{Tường đông ong bướm đi về mặc ai}{墻東螉𧊉𠫾𧗱默埃}		
+\qngnom{39}{Ngày xuân con én đưa thoi}{𣈜春𡥵燕迻梭}		
+\qngnom{40}{Thiều quang chín chục đã ngoài sáu mươi}{韶光𠃩𨔿㐌外𦒹𨑮}		
+\qngnom{41}{Cỏ non xanh tận chân trời.}{𦹵𡽫撑羨蹎𡗶}		
+\qngnom{42}{Cành lê trắng điểm một vài bông hoa}{梗梨𤽸點𱥺𠄽芃花}		
+\qngnom{43}{Thanh minh trong tiết tháng ba}{清明𥪞節𣎃𠀧}		
+\qngnom{44}{Lễ là Tảo mộ, hội là Đạp thanh}{礼𱺵掃墓會𱺵踏青}		
+\qngnom{45}{Gần xa nô nức yến anh}{𧵆賒奴𠽋燕鸚}		
+\qngnom{46}{Chị em sắm sửa bộ hành chơi xuân}{姉㛪攕𢯢步行𨔈春}		
+\qngnom{47}{Dập dìu tài tử giai nhân}{習妙才子佳人}		
+\qngnom{48}{Ngựa xe như nước, áo quần như nêm}{馭車如渃襖裙如揇}		
+\qngnom{49}{Ngổn ngang gò đống kéo lên}{袞昂塸埬捁𨖲}		
+\qngnom{50}{Thoi vàng vó rắc tro tiền giấy bay}{梭鐄𥿠𫽘烣錢絏𢒎}		
+\qngnom{51}{Tà tà bóng ngả về tây}{斜斜𩃳我𧗱西}		
+\qngnom{52}{Chị em thơ thẩn dan tay ra về}{姉㛪他矧𢬥𢬣𫥨𧗱}		
+\qngnom{53}{Bước dần theo ngọn tiểu khê}{𨀈寅蹺𦰟小溪}		
+\qngnom{54}{Lần xem phong cảnh có bề thanh thanh}{吝䀡風景固皮清清}		
+\qngnom{55}{Nao nao dòng nước uốn quanh}{㝹㝹𣳔渃捥𨒺}		
+\qngnom{56}{Nhịp cầu nho nhỏ cuối ghềnh bắc ngang}{揲梂儒𡮈𡳜𡌿北昂}		
+\qngnom{57}{Sè sè nấm đất bên đàng}{茌茌埝坦边塘}		
+\qngnom{58}{Dầu dầu ngọn cỏ nửa vàng nửa xanh}{油油𦰟𦹵姅鐄姅撑}		
+\qngnom{59}{Rằng: "Sao trong tiết Thanh minh}{浪牢𥪞節清明}		
+\qngnom{60}{Mà đây hương khói vắng tanh thế mà".}{麻低香𤌋永腥世麻}		
+\qngnom{61}{Vương Quan mới dẫn gần xa}{王觀買引𧵆賒}		
+\qngnom{62}{"Đạm Tiên nàng ấy xưa là ca nhi}{淡仙娘意𠸗𱺵𰙔兒}		
+\qngnom{63}{Nổi danh tài sắc một thì}{浽名才色𱥺時}		
+\qngnom{64}{Xôn xao ngoài cửa hiếm gì yến anh}{𠮿嗃外𲈾𱕤咦燕鸚}		
+\qngnom{65}{Kiếp hồng nhan có mong manh}{刧紅顔固蒙萌}		
+\qngnom{66}{Nửa chừng xuân thoắt gãy cành thiên hương}{姅澄春脱技梗天香}		
+\qngnom{67}{Có người khách ở viễn phương}{固𠊛客於遠方}		
+\qngnom{68}{Xa nghe cũng nức tiếng nàng tìm chơi}{賒𦖑拱𠽋㗂娘尋𨔈}		
+\qngnom{69}{Thuyền tình vừa ghé tới nơi}{船情皮㨳細尼}		
+\qngnom{70}{Thì đà trâm gãy bình rơi bao giờ}{時佗簪技𤭸淶包𣇞}		
+\qngnom{71}{Buồng không lặng ngắt như tờ}{𢩣空𣼽𠖯如祠}		
+\qngnom{72}{Dấu xe ngựa đã rêu lờ mờ xanh}{𨁪車馭㐌𧄈矑𥊚撑}		
+\qngnom{73}{Khóc than khôn xiết sự tình}{哭嘆坤挈事情}		
+\qngnom{74}{Khéo vô duyên mấy là mình với ta}{窖無緣𱥯𱺵命貝些}		
+\qngnom{75}{Đã đành duyên trước chẳng mà}{㐌仃緣𠓀拯麻}		
+\qngnom{76}{Thời chi chút đích gọi là duyên sau}{時之𡭧的噲𱺵緣𡢐}		
+\qngnom{77}{Sắm sanh nếp tử xe châu}{攕生摄梓車珠}		
+\qngnom{78}{Vùi hồng một nấm mặc dầu cỏ hoa}{𡏧紅𱥺埝默油𦹵花}		
+\qngnom{79}{Trải bao thỏ lận ác tà}{𣦰包兔吝鵶斜}		
+\qngnom{80}{Ấy mồ vô chủ ai mà viếng thăm".}{意墓無主埃麻𠶇𠶀}		
+\qngnom{81}{Lòng đâu sẵn món thương tâm}{𢚸兜産𱹵傷心}		
+\qngnom{82}{Thoạt nghe Kiều đã đầm đầm châu sa}{脱𦖑翹㐌潭潭珠沙}		
+\qngnom{83}{Đau đớn thay phận đàn bà}{𤴬疸台分弹𱙘}		
+\qngnom{84}{Lời rằng bạc mệnh cũng là lời chung}{𠳒浪薄命拱𱺵𠳒終}		
+\qngnom{85}{Phũ phàng chi mấy hoá công}{𢰺傍之𱥯化工}		
+\qngnom{86}{Ngày xanh mòn mỏi má hồng phôi pha}{𣈗撑𱱊痗𦟐紅配坡}		
+\qngnom{87}{Sống làm vợ khắp người ta}{𤯨爫𡞕插𠊛些}		
+\qngnom{88}{Khéo thay thác xuống làm ma không chồng}{窖台𣨰𫴋爫魔空𫯳}		
+\qngnom{89}{Nào người phượng chạ loan chung}{芇𠊛鳳乍鸾終}		
+\qngnom{90}{Nào người tiếc lục tham hồng là ai}{芇𠊛惜綠貪紅𱺵埃}		
+\qngnom{91}{Đã không kẻ đoái người hoài}{㐌空几兑𠊛懷}		
+\qngnom{92}{Sẵn đây ta kiếm một vài nén hương.}{産低些劍𱥺𠄽𤓢香}		
+\qngnom{93}{Gọi là gặp gỡ giữa đường}{噲𱺵﨤𫽻𡧲塘}		
+\qngnom{94}{Hoạ là người dưới suối vàng biết cho}{和𱺵𠊛𤲂𱧎鐄別朱}		
+\qngnom{95}{Lầm rầm khấn khứa nhỏ to}{啉𠽍𭝫𠼯𡮈蘇}		
+\qngnom{96}{Sụp ngồi và gật trước mồ bước ra}{𨀎𡓮𢽼𩠓𠓀墓𨀈𫥨}		
+\qngnom{97}{Một vùng cỏ áy bóng tà}{𱥺𡓄𦹵曖𩃳斜}		
+\qngnom{98}{Gió hiu hiu thổi một và bông lau}{𫗄休休𠺙𱥺𢽼芃𦰤}		
+\qngnom{99}{Chiếc trâm sẵn giắt mái đầu}{隻簪産㩫𠃅頭}		
+\qngnom{100}{Vạch da cây vịnh tám câu bốn vần}{拍䏧𣘃詠糝勾𦊚韻}		
+\qngnom{101}{Lại càng mê mẩn tâm thần}{吏強迷𢠨心神}		
+\qngnom{102}{Lại càng đứng sựng tần ngần chưa ra}{吏強𥪸𨄷秦垠渚𫥨}		
+\qngnom{103}{Lại càng ủ dột nét hoa}{吏強塢𢝀󰞺花}		
+\qngnom{104}{Sầu tuôn đứt nối, châu sa vắn dài}{愁𣻆䋎綏珠沙𥐆𨱽}		
+\qngnom{105}{Vân rằng: "Chị cũng nực cười}{雲浪姉拱𠽋唭}		
+\qngnom{106}{Khéo dư nước mắt khóc người cổ sơ}{窖餘渃眜哭𠊛古初}		
+\qngnom{107}{Rằng: “Hồng nhan tự thuở xưa}{浪紅顔自課𠸗}		
+\qngnom{108}{Cái điều bạc mệnh có chừa ai đâu}{丐條薄命固除埃兜}		
+\qngnom{109}{Nỗi niềm tưởng đến mà đau}{餒念想旦麻𤴬}		
+\qngnom{110}{Thấy người nằm đó, biết sau thế nào".}{𧡊𠊛𦣰妬別𡢐世芇}		
+\qngnom{111}{Quan rằng: "Chị nói hay sao}{觀浪姉呐𫨩牢}		
+\qngnom{112}{Một lời là một vận vào khó nghe}{𱥺𠳒𱺵𱥺運𠓨庫𦖑}		
+\qngnom{113}{Ở đây âm khí nặng nề}{於低陰氣𥘀泥}		
+\qngnom{114}{Bóng chiều đã ngả, dặm về còn xa".}{𩃳朝㐌我𨤵𧗱群賒}		
+\qngnom{115}{Kiều rằng: "Những đấng tài hoa}{翹浪仍𠎬才花}		
+\qngnom{116}{Thác là thể phách, còn là tinh anh}{𣨰𱺵体魄羣𱺵精英}		
+\qngnom{117}{Dễ thay tình lại gặp tình}{易台情吏﨤情}		
+\qngnom{118}{Chờ xem ắt thấy hiển linh bây giờ".}{除䀡乙𧡊顕灵悲𣇞}		
+\qngnom{119}{Một lời nói chửa kịp thưa}{𱥺𠳒呐渚及䜹}		
+\qngnom{120}{Phút đâu trận gió cuốn cờ đến ngay}{丿兜陣𫗄捲旗旦𣦍}		
+\qngnom{121}{Ào ào trút lộc rung cây}{𠯻𠯻拙祿𢫝𣘃}		
+\qngnom{122}{Ở trong dường có hương bay ít nhiều}{於𥪞羕固香𢒎𠃣𡗉}		
+\qngnom{123}{Đè chừng ngọn gió lần theo}{提澄𦰟𫗄吝蹺}		
+\qngnom{124}{Dấu giày từng bước in rêu rành rành}{𨁪𩌂曾𨀈印𧄈伶伶}		
+\qngnom{125}{Mặt nhìn ai nấy đều kinh}{𩈘𥆾埃乃調驚}		
+\qngnom{126}{Nàng rằng: "Này thật tinh thành chẳng xa}{娘浪尼寔精誠拯賒}		
+\qngnom{127}{Hữu tình ta lại gặp ta}{有情些吏﨤些}		
+\qngnom{128}{Chớ nề u hiển mới là chị em”.}{𠤆泥幽顯買𱺵姉㛪}		
+\qngnom{129}{Đã lòng hiển hiện cho xem}{㐌𢚸顕現朱䀡}		
+\qngnom{130}{Tạ lòng nàng lại nối thêm vài lời}{謝𢚸娘吏𫃤添𠄽𠳒}		
+\qngnom{131}{Lòng thơ lai láng bồi hồi}{𢚸䜹淶𣼽徘徊}		
+\qngnom{132}{Gốc cây lại vạch một bài cổ thi}{㭲𣘃吏拍𱥺排古詩}		
+\qngnom{133}{Dùng dằng nửa ở nửa về}{用浪姅於姅𧗱}		
+\qngnom{134}{Nhạc vàng đâu đã tiếng nghe gần gần}{樂鐄兜㐌㗂𦖑𧵆𧵆}		
+\qngnom{135}{Trông chừng thấy một văn nhân}{𬂙澄𧡊𱥺文人}		
+\qngnom{136}{Lỏng buông tay khấu bước lần dặm băng}{弄𢭾𢬣叩𨀈吝𨤵氷}		
+\qngnom{137}{Đề huề lưng túi gió trăng}{提携𠦻襊𫗄𦝄}		
+\qngnom{138}{Sau chân theo một vài thằng con con}{𡢐蹎蹺𱥺𠄽𠊟𡥵𡥵}		
+\qngnom{139}{Tuyết in sắc ngựa câu dòn}{雪印色馭駒𣆱}		
+\qngnom{140}{Cỏ pha mùi áo nhuộm non da trời}{𦹵坡味襖染𡽫䏧𡗶}		
+\qngnom{141}{Nẻo xa mới tỏ mặt người}{𡑩賒買𤍊𩈘𠊛}		
+\qngnom{142}{Khách đà xuống ngựa tới nơi tự tình}{客它𫴋馭細坭敘情}		
+\qngnom{143}{Hài văn lần bước dặm xanh}{鞋文吝𨀈𨤵撑}		
+\qngnom{144}{Một vùng như thể cây quỳnh cành dao}{𱥺𡓄如体𣘃瓊梗瑤}		
+\qngnom{145}{Chàng Vương quen mặt ra chào}{払王悁𩈘𫥨嘲}		
+\qngnom{146}{Hai Kiều e lệ nép vào dưới hoa}{𠄩喬𠲖戾納𠓨𤲂花}		
+\qngnom{147}{Nguyên người quanh quất đâu xa}{原𠊛𨒺橘兜賒}		
+\qngnom{148}{Họ Kim tên Trọng vốn nhà trâm anh}{户金𠸜重本茄簪纓}		
+\qngnom{149}{Nền phú hậu, bực tài danh}{𡋂富厚堛才名}		
+\qngnom{150}{Văn chương nết đất, thông minh tính trời}{文章󰞺坦聰明性𡗶}		
+\qngnom{151}{Phong tư tài mạo tót vời}{丰姿才貌捽撝}		
+\qngnom{152}{Vào trong phong nhã ra ngoài hào hoa}{𠓨𥪞風雅𫥨外豪花}		
+\qngnom{153}{Chung quanh vẫn đất nước nhà}{終𨒺刎坦渃茄}		
+\qngnom{154}{Với Vương Quan trước vẫn là song thân}{貝王觀𠓀刎𱺵窗親}		
+\qngnom{155}{Vẫn nghe thơm nức hương lân}{刎𦖑𦹳𠽋香鄰}		
+\qngnom{156}{Một nền Đồng Tước khoá xuân hai Kiều}{𱥺𡋂銅雀鎖春𠄩喬}		
+\qngnom{157}{Nước non cách mấy buồng điều}{渃𡽫隔𱥯𢩣桃}		
+\qngnom{158}{Những là trộm dấu thầm yêu chốc mòng}{仍𱺵濫唒󰠐夭祝蒙}		
+\qngnom{159}{May thay giải cấu tương phùng}{枚台邂逅相逢}		
+\qngnom{160}{Gặp tuần đỏ lá thoả lòng tìm hoa.}{﨤旬𧺃𦲿妥𢚸尋花}		
+\qngnom{161}{Bóng hồng nhác thấy nẻo xa}{𩃳紅落𧡊𡑩賒}		
+\qngnom{162}{Xuân lan thu cúc mặn mà cả đôi}{春蘭秋菊𪉽麻奇堆}		
+\qngnom{163}{Người quốc sắc kẻ thiên tài}{𠊛國色几天才}		
+\qngnom{164}{Tình trong như đã mặt ngoài còn e}{情𥪞如㐌𩈘外羣𠲖}		
+\qngnom{165}{Chập chờn cơn tỉnh cơn mê}{執廛干醒干迷}		
+\qngnom{166}{Rốn ngồi chẳng tiện dứt về chỉn khôn}{𡓮󰟱𡓮拯便𠞹𧗱㐱坤}		
+\qngnom{167}{Bóng tà như giục cơn buồn}{𩃳斜如𠽖干𢞂}		
+\qngnom{168}{Khách đà lên ngựa người còn ghé theo}{客它𨖲馭𠊛群𥊘蹺}		
+\qngnom{169}{Dưới cầu nước chảy trong veo}{𤲂捄渃沚𤄯𤅜}		
+\qngnom{170}{Bên cầu tơ liễu bóng chiều la tha}{边捄絲柳𩃳朝𱺵他}		
+\qngnom{171}{Kiều từ trở gót trướng hoa}{翹自𧿨𨃴帳花}		
+\qngnom{172}{Mặt trời gác núi chiêng đà thu không}{𩈘𡗶閣𡶀鉦它收空}		
+\qngnom{173}{Mảnh trăng chênh chếch dòm song}{𤗖𦝄隻隻𥉰窗}		
+\qngnom{174}{Vàng gieo đáy nước cây lồng bóng sân}{鐄招底渃𣘃篭𩃳𡑝}		
+\qngnom{175}{Hải đường rã ngọn đông lân}{海棠也𦰟東鄰}		
+\qngnom{176}{Giọt sương treo nặng cành xuân la đà}{湥霜撩𱴸梗春𱺵陀}		
+\qngnom{177}{Một mình lặng ngắm bóng nga}{𱥺命𣼽𥋴𩃳娥}		
+\qngnom{178}{Rộn đường gần với nỗi xa bời bời}{𡀷塘𧵆貝餒賒排排}		
+\qngnom{179}{Người mà đến thế thì thôi}{𠊛麻旦世時催}		
+\qngnom{180}{Đời phồn hoa cũng là đời bỏ đi}{𠁀繁花拱𱺵𠁀補𠫾}		
+\qngnom{181}{Người đâu gặp gỡ làm chi}{𠊛兜﨤𫽻爫之}		
+\qngnom{182}{Trăm năm biết có duyên gì hay không}{𤾓𫷜別固緣咦𫨩空}		
+\qngnom{183}{Ngổn ngang trăm mối bên lòng}{袞昂𤾓䋦边𢚸}		
+\qngnom{184}{Nên câu tuyệt diệu ngụ trong tính tình}{𢧚勾絶妙寓𥪞性情}		
+\qngnom{185}{Chênh chênh bóng nguyệt xế mành}{征征𩃳月熾𢅆}		
+\qngnom{186}{Tựa nương bên triện một mình thiu thiu}{𢭸𢭗边篆𱥺命燒燒}		
+\qngnom{187}{Thoắt đâu thấy một tiểu kiều}{脱兜𧡊𱥺小嬌}		
+\qngnom{188}{Có chiều phong vận có chiều thanh tân}{固朝風韻固朝清新}		
+\qngnom{189}{Sương in mặt tuyết pha thân}{霜印𩈘雪坡身}		
+\qngnom{190}{Sen vàng lãng đãng như gần như xa}{蓮鐄朗蕩如𧵆如賒}		
+\qngnom{191}{Rước mừng đón hỏi dò la}{逴𢜠噋𠳨𠻀𱺵}		
+\qngnom{192}{"Đào nguyên lạc lối đâu mà đến đây}{桃源落𫮇兜麻旦低}		
+\qngnom{193}{Thưa rằng: “Thanh khí xưa nay}{𠽔浪声氣𠸗󰅒}		
+\qngnom{194}{Mới cùng nhau lúc ban ngày đã quên}{買共𠑬𣅶班𣈗㐌𫺴}		
+\qngnom{195}{Hàn gia ở mé tây thiên}{寒家於𠃅西阡}		
+\qngnom{196}{Dưới dòng nước chảy bên trên có cầu}{𤲂𣳔渃沚边𨕭固捄}		
+\qngnom{197}{Mấy lòng hạ cố đến nhau}{𱥯𢚸下顧旦𠑬}		
+\qngnom{198}{Mấy lời hạ tứ ném châu gieo vàng}{𱥯𠳒下賜捻珠招鐄}		
+\qngnom{199}{Vâng trình hội chủ xem tường}{𠳐呈會主䀡詳}		
+\qngnom{200}{Mà sao trong sổ đoạn trường có tên}{麻牢𥪞數斷腸固𠸜}		
+\qngnom{201}{Âu đành quả kiếp nhân duyên}{歐仃果刧因緣}		
+\qngnom{202}{Cùng người một hội một thuyền đâu xa}{共𠊛𱥺會𱥺船兜賒}		
+\qngnom{203}{Này mười bài mới mới ra}{尼𨑮排買買𫥨}		
+\qngnom{204}{Câu thần lại mượn bút hoa vẽ vời".}{勾神吏摱筆花𤳰撝}		
+\qngnom{205}{Kiều vâng lãnh ý đề bài}{翹𠳐領意題排}		
+\qngnom{206}{Tay tiên một vẫy đủ mười khúc ngâm}{𢬣仙𱥺捤𲄋𨑮曲吟}		
+\qngnom{207}{Xem thơ nức nở khen thầm}{䀡詩𠽋𠴑𠸦󰠐}		
+\qngnom{208}{"Giá đành tú khẩu cẩm tâm khác thường}{價仃繡口錦心恪常}		
+\qngnom{209}{Ví đem vào tập đoạn trường}{啻	\đem   𠓨集斷腸}	
+\qngnom{210}{Thì treo giải nhất chi nhường cho ai".}{時撩解一之讓朱埃}		
+\qngnom{211}{Thềm hoa khách đã trở hài}{㙴花客㐌阻鞋}		
+\qngnom{212}{Nàng còn cầm lại một hai tự tình}{娘羣扲吏𱥺𠄩敘情}		
+\qngnom{213}{Gió đâu khua bức mành mành}{𫗄兜摳幅萌萌}		
+\qngnom{214}{Tỉnh ra mới biết rằng mình chiêm bao}{醒𫥨買別浪命占包}		
+\qngnom{215}{Trông theo nào thấy đâu nào}{𬂙蹺芇𧡊兜芇}		
+\qngnom{216}{Hương thừa dường hãy ra vào đâu đây}{香乘𱻌唉𫥨𠓨兜低}		
+\qngnom{217}{Một mình lượng lự canh chầy}{𱥺命量慮更迡}		
+\qngnom{218}{Đường xa nghĩ nỗi sau này mà kinh}{塘賒𢪀餒𡢐尼麻驚}		
+\qngnom{219}{Hoa trôi bèo giạt đã đành}{花㵢䕯𣼸㐌仃}		
+\qngnom{220}{Biết duyên mình biết phận mình thế thôi}{別緣命別分命世催}		
+\qngnom{221}{Nỗi riêng lớp lớp sóng giồi}{餒𥢅笠笠㳥𣼭}		
+\qngnom{222}{Nghĩ đòi cơn lại sụt sùi đòi cơn}{𢪀𠾕干吏湥洡𠾕干}		
+\qngnom{223}{Giọng kiều rền rĩ trướng loan}{𠰩嬌廛𠯇帳鵉}		
+\qngnom{224}{Nhà huyên chợt tỉnh hỏi cơn cớ gì}{茄萱秩醒𠳨干據咦}		
+\qngnom{225}{"Cớ sao trằn trọc canh khuya}{據牢陳濁更𣅙}		
+\qngnom{226}{Màu hoa lê hãy đầm đìa giọt mưa”.}{牟花梨唉潭𣾸湥湄}		
+\qngnom{227}{Thưa rằng: "Chút phận ngây thơ}{𠽔浪𡭧分𬏝疎}		
+\qngnom{228}{Dưỡng sinh đôi nợ tóc tơ chưa đền}{養生堆女𩯀絲猪𡊰}		
+\qngnom{229}{Buổi ngày chơi mả Đạm Tiên}{𣇜𣈜𨔈𡏢淡仙}		
+\qngnom{230}{Nhắp đi thoắt thấy ứng liền chiêm bao}{𥃱𠫾脱𧡊應連占包}		
+\qngnom{231}{Đoạn trường là số thế nào}{断腸𱺵数世芇}		
+\qngnom{232}{Bài ra thế ấy vịnh vào thế kia}{排𫥨世意詠𠓨世箕}		
+\qngnom{233}{Cứ trong mộng triệu mà suy}{據𥪞夢兆麻推}		
+\qngnom{234}{Thân con thôi có ra gì mai sau”.}{身𡥵催固𫥨咦𣈕𡢐}		
+\qngnom{235}{Dạy rằng: "Mộng huyễn chắc dâu}{𠰺浪夢幻聀兜}		
+\qngnom{236}{Bỗng không mua não chác sầu nghĩ nao”.}{俸空模𱞐卓愁𢪀㝹}		
+\qngnom{237}{Vâng lời khuyên giải thấp cao}{𠳐𠳒勸解湿高}		
+\qngnom{238}{Chưa xong điều nghĩ lại dào mạch tương}{渚双條𢪀吏𤁓脈湘}		
+\qngnom{239}{Ngoài song thỏ thẻ oanh vàng}{外窗兔𠱈莺鐄}		
+\qngnom{240}{Nách tường bông liễu bay sang láng giềng}{腋墻芃柳𢒎𨖅𱏃𫣂}		
+\qngnom{241}{Hiên tà gác bóng nghiêng nghiêng}{軒斜搁𩃳迎迎}		
+\qngnom{242}{Nỗi riêng riêng chạnh tấc riêng một mình}{餒𥢅𥢅𢤜𡬷𥢅𱥺命}		
+\qngnom{243}{Cho hay là giống hữu tình}{朱𫨩𱺵𥠭有情}		
+\qngnom{244}{Đố ai gỡ mối tơ mành cho xong}{妬埃𱠆䋦絲萌朱双}		
+\qngnom{245}{Chàng Kim từ lại thư song}{払金自吏書󰏻}		
+\qngnom{246}{Nỗi nàng canh cánh bên lòng biếng khuây}{餒娘更更边𢚸怲𢚹}		
+\qngnom{247}{Sầu đong càng gạt càng đầy}{愁𣁲強拔強𣹓}		
+\qngnom{248}{Ba thu dồn lại một ngày dài ghê}{𠀧秋扽吏𱥺𣈗𨱽𡃊}		
+\qngnom{249}{Mây Tần khoá kín song the}{𩄲秦錁謹󰏻𦂛}		
+\qngnom{250}{Bóng hồng liệu nẻo đi về chiêm bao}{𩃳紅料𡑩𠫾𧗱占包}		
+\qngnom{251}{Tuần trăng khuyết, đĩa dầu hao}{旬𦝄鈌𥒃油耗}		
+\qngnom{252}{Mặt tơ tưởng mặt lòng ngao ngán lòng}{𩈘思想𩈘𢚸嗷喭𢚸}		
+\qngnom{253}{Buồng văn hơi giá như đồng}{𢩣文唏這如銅}		
+\qngnom{254}{Trúc se ngòi thỏ tơ chùng phím loan}{竹車𣰏兔絲重泛鵉}		
+\qngnom{255}{Mành tương phơn phớt gió đàn}{𢅆湘拂拂𫗄弹}		
+\qngnom{256}{Hương gây mùi nhớ trà khan giọng tình}{香𨢟味𢖵茶看喠情}		
+\qngnom{257}{Ví chăng duyên nợ ba sinh}{啻庄緣𡢻𠀧生}		
+\qngnom{258}{Mành tương phơn phớt gió đàn}{𢅆湘拂拂𫗄弹}		
+\qngnom{259}{Bâng khuâng nhớ cảnh nhớ người}{氷傾𢖵景𢖵𠊛}		
+\qngnom{260}{Nhớ nơi kỳ ngộ vội dời chân đi}{𢖵坭奇遇倍移蹎𠫾}		
+\qngnom{261}{Một làn cỏ mọc xanh rì}{𱥺澜𦹵木撑荑}		
+\qngnom{262}{Nước ngâm trong vắt thấy gì nữa đâu}{渃吟𤄯沕𧡊咦女兜}		
+\qngnom{263}{Gió chiều như gợi cơn sầu}{𫗄朝如𢭮干愁}		
+\qngnom{264}{Bông lau hiu hắt như màu khơi trêu}{芃𦰤休乙如牟摡嘹}		
+\qngnom{265}{Chạnh riêng tưởng ít tình nhiều}{鄭𥢅想𠃣情𡗉}		
+\qngnom{266}{Xăm xăm đè nẻo Lam Kiều lần sang}{侵侵提𡑩藍橋吝𨖅}		
+\qngnom{267}{Thâm nghiêm kín cổng cao tường}{審嚴謹槓高墻}		
+\qngnom{268}{Cạn dòng lá thắm dứt đường chim xanh}{𣴓𣳔𦲿𧺀𢴑塘𪀄撑}		
+\qngnom{269}{Lơ thơ tơ liễu buông mành}{盧䜹絲柳𢭾𢅆}		
+\qngnom{270}{Con oanh học nói trên cành mỉa mai}{𡥵莺𭓇呐𨕭梗𠸍𠶣}		
+\qngnom{271}{Mấy lần cửa đóng then cài}{𱥯吝𲈾埬杄掑}		
+\qngnom{272}{Đầy thềm hoa rụng biết người ở đâu}{𣹓㙴花用別𠊛於兜}		
+\qngnom{273}{Tần ngần đứng suốt giờ lâu}{秦垠𥪸𠁸𣇞𥹰}		
+\qngnom{274}{Dạo quanh chợt thấy mái sau có nhà}{𨄹𨒺秩𧡊𠃅𡢐固茄}		
+\qngnom{275}{Là nhà Ngô Việt thương gia}{𱺵茄吳越商家}		
+\qngnom{276}{Buồng không để đó người xa chưa về}{𢩣空底妬𠊛賒猪𧗱}		
+\qngnom{277}{Lấy điều du học hỏi thuê}{𥙩條游𭓇𠳨𠾔}		
+\qngnom{278}{Túi đàn cặp sách đề huề dọn sang}{襊弹𥝥冊提携撰𨖅}		
+\qngnom{279}{Có cây có đá sẵn sàng}{固𣘃固跢産床}		
+\qngnom{280}{Có hiên Lãm Thuý nét vàng chưa phai}{固軒攬翠󰞺鐄渚派}		
+\qngnom{281}{Mừng thầm chốn ấy chữ bài}{𢜠󰠐准意𫳘排}		
+\qngnom{282}{Ba sinh âu hẳn duyên trời chi đây}{𠀧生歐罕緣𡗶之低}		
+\qngnom{283}{Song hồ nửa khép cánh mây}{窗糊姅怯𦑃𩄲}		
+\qngnom{284}{Tường đông ghé mắt ngày ngày hằng trông}{墻東𥊘眜𣈗𣈗恒𬂙}		
+\qngnom{285}{Tấc gang động khoá nguyên phong}{𡬷𡬼洞錁原封}		
+\qngnom{286}{Tuyệt mù nào thấy bóng hồng vào ra}{絶𩂟芇𧡊𩃳紅𠓨𫥨}		
+\qngnom{287}{Nhẫn từ quán khách lân la}{忍自館客鄰𱺵}		
+\qngnom{288}{Tuần trăng điểm đốt nay đà thèm hai}{旬𦝄點𦵛𫢩它噡𠄩}		
+\qngnom{289}{Cách tường phải buổi êm trời}{隔墻沛𣇜淹𡗶}		
+\qngnom{290}{Dưới đào dường có bóng người thướt tha}{𤲂桃𱻌固𩃳𠊛切他}		
+\qngnom{291}{Buông cầm xốc áo vội ra}{𡍙琴捉襖倍𫥨}		
+\qngnom{292}{Hương còn thơm nức người đà vắng tanh}{香羣𦹳𠽋𠊛它永腥}		
+\qngnom{293}{Lần theo tường gấm dạo quanh}{吝蹺墻錦𨄹𨒺}		
+\qngnom{294}{Trên đào nhác thấy một cành kim thoa}{𨕭桃落𧡊𱥺梗金釵}		
+\qngnom{295}{Giơ tay với lấy về nhà}{拁𢬣𢭲𥙩𧗱茄}		
+\qngnom{296}{Này trong khuê các đâu mà đến đây}{尼𥪞閨閣兜麻旦低}		
+\qngnom{297}{Ngẫm âu người ấy báu này}{𡄎歐𠊛意宝尼}		
+\qngnom{298}{Chẳng duyên chưa dễ vào tay ai cầm}{庄緣猪易𠓨𢬣埃扲}		
+\qngnom{299}{Liền tay ngắm nghía biếng nằm}{連𢬣𥋴𥊘怲𬛩}		
+\qngnom{300}{Hãy còn thoang thoảng hương trầm chưa phai}{唉群倘倘香沉猪派}		
+\qngnom{301}{Tan sương đã thấy bóng người}{散霜㐌𧡊𩃳𠊛}		
+\qngnom{302}{Quanh tường ra ý tìm tòi ngẩn ngơ}{𨒺墻𫥨意尋摧謹魚}		
+\qngnom{303}{Sinh đà có ý đợi chờ}{生它固意待除}		
+\qngnom{304}{Cách tường lên tiếng xa đưa ướm lòng}{隔墻𨖲㗂賒迻懨𢚸}		
+\qngnom{305}{"Thoa này bắt được hư không}{釵尼扒特虚空}		
+\qngnom{306}{Biết đâu Hợp Phố mà mong châu về”.}{別兜合浦麻懞珠𧗱}		
+\qngnom{307}{Tiếng Kiều nghe lọt bên kia}{㗂翹𦖑律边箕}		
+\qngnom{308}{"Ơn lòng quân tử sá gì của rơi}{恩𢚸君子詫咦𧵑淶}		
+\qngnom{309}{Chiếc thoa nào của mấy mươi}{隻釵芇𧵑𱥯𨑮}		
+\qngnom{310}{Mà lòng trọng nghĩa khinh tài xiết bao}{麻𢚸重義輕財挈包}		
+\qngnom{311}{Sinh rằng: "Lân lý ra vào}{生浪鄰里𫥨𠓨}		
+\qngnom{312}{Gần đây nào phải người nào xa xôi}{𧵆低芇沛𠊛芇賒吹}		
+\qngnom{313}{Được rày nhờ chút thơm rơi}{特𣈙𢘾𡭧𦹳淶}		
+\qngnom{314}{Kể đà thiểu não lòng người bấy nay}{計它少𱞐𢚸𠊛閉𫢩}		
+\qngnom{315}{Mấy lâu mới được một ngày}{𱥯𥹰買特𱥺𣈗}		
+\qngnom{316}{Dừng chân gạn chút niềm tây gọi là".}{仃蹎𠴞𡭧念西噲𱺵}		
+\qngnom{317}{Vội về thêm lấy của nhà}{倍𧗱添𥙩𧵑茄}		
+\qngnom{318}{Xuyến vàng đôi chiếc khăn là một vuông}{釧鐄堆隻巾𬗢𱥺𣃱}		
+\qngnom{319}{Bậc mây rón bước ngọn tường}{堛𩄲䠣𨀈𦰟墻}		
+\qngnom{320}{Phải người hôm nọ rõ ràng chăng nhe}{沛𠊛𣋚怒𤑟𤉜庄㖇}		
+\qngnom{321}{Sượng sùng giữ ý rụt dè}{𠶤𠼾𱠎意揬提}		
+\qngnom{322}{Kẻ nhìn rạng mặt người e cúi đầu}{几𥆾羨𩈘𠊛𠲖儈頭}		
+\qngnom{323}{Rằng: "Từ ngẫu nhĩ gặp nhau}{浪自偶尔﨤𠑬}		
+\qngnom{324}{Thầm trông trộm nhớ bấy lâu đã chồn}{𬂙󰠐𬂙濫𢖵闭𥹰㐌𤶐}		
+\qngnom{325}{Xương mai tính đã thâu mòn}{𩩫梅并㐌輸𱱊}		
+\qngnom{326}{Lần lừa ai biết hãy còn hôm nay}{吝𩢬埃別唉群𣋚󰅒}		
+\qngnom{327}{Tháng tròn như gửi cung mây}{𣎃𧷺如𠳚宮𩄲}		
+\qngnom{328}{Trần trần một phận ấp cây đã liều}{陳陳𱥺分挹𣘃㐌料}		
+\qngnom{329}{Tiện đây xin một hai điều}{便低吀𱥺𠄩條}		
+\qngnom{330}{Đài gương soi đến dấu bèo cho chăng".}{臺𦎛𤐝旦𨁪䕯朱庄}		
+\qngnom{331}{Ngần ngừ nàng mới thưa rằng}{垠魚娘買𠽔浪}		
+\qngnom{332}{"Thói nhà băng tuyết chất hằng phỉ phong}{腿茄氷雪質恒菲葑}		
+\qngnom{333}{Dù khi lá thắm chỉ hồng}{油欺𦲿𧺀𥿗紅}		
+\qngnom{334}{Nên chăng thì cũng tại lòng mẹ cha}{𢧚庄時拱在𢚸媄吒}		
+\qngnom{335}{Nặng lòng xót liễu vì hoa}{𥘀𢚸㤕柳為花}		
+\qngnom{336}{Trẻ thơ đã biết đâu mà dám thưa".}{𥘷疎㐌別兜麻監𠽔}		
+\qngnom{337}{Sinh rằng: "Rày gió mai mưa}{生浪𣈙𫗄𣈕湄}		
+\qngnom{338}{Ngày xuân đã dễ tình cờ mấy khi}{𣈗春㐌易情期𱥯欺}		
+\qngnom{339}{Dù chăng xét tấm tình si}{油庄𪹾𬌓情𬏝}		
+\qngnom{340}{Thiệt đây mà có ích gì đến ai}{舌低麻固益咦旦埃}		
+\qngnom{341}{Chút chi gắn bó một hai}{𡭧之哏咘𱥺𠄩}		
+\qngnom{342}{Cho đành rồi sẽ liệu bài mối manh}{朱仃耒仕料排䋦萌}		
+\qngnom{343}{Khuôn thiêng dầu phụ tấc thành}{囷𤍌油負𡬷誠}		
+\qngnom{344}{Cũng liều bỏ quá xuân xanh một đời}{拱料補過春撑𱥺𠁀}		
+\qngnom{345}{Lượng xuân dù quyết hẹp hòi}{量春油決狹𤞑}		
+\qngnom{346}{Công đeo đuổi chẳng thiệt thòi lắm ru".}{功㧅𲃪拯舌𠻓𡗋油}		
+\qngnom{347}{Lặng nghe lời nói như ru}{朗𦖑𠳒呐如游}		
+\qngnom{348}{Chiều xuân dễ khiến nét thu ngại ngùng}{朝春易遣󰞺秋𪿒顒}		
+\qngnom{349}{Rằng: "Trong buổi mới lạ lùng}{浪𥪞𣇜買𨓐𨓡}		
+\qngnom{350}{Nể lòng có nhẽ cầm lòng cho đang}{𢘝𢚸固𨤰扲𢚸朱當}		
+\qngnom{351}{Đã lòng quân tử đa mang}{㐌𢚸君子多忙}		
+\qngnom{352}{Một lời, vâng! tạc đá vàng thuỷ chung}{𱥺𠳒𠳐鑿跢鐄始終}		
+\qngnom{353}{Được lời như cởi tấm lòng}{特𠳒如𢶒𬌓𢚸}		
+\qngnom{354}{Giở kim thoa với khăn hồng trao tay}{𱠎金釵貝巾紅𢭂𢬣}		
+\qngnom{355}{Rằng: "Trăm năm cũng từ đây}{浪𤾓𢆥拱自低}		
+\qngnom{356}{Của tin gọi một chút này làm ghi".}{𧵑信噲𱥺𡭧尼爫𥱬}		
+\qngnom{357}{Sẵn tay khăn gấm quạt quỳ}{産𢬣巾錦𦑗葵}		
+\qngnom{358}{Với cành thoa ấy tức thì đổi trao}{貝梗釵意即時𢬭𢭂}		
+\qngnom{359}{Một lời vừa gắn tất giao}{𱥺𠳒皮哏漆膠}		
+\qngnom{360}{Mái sau dường có xôn xao tiếng người}{𠃅𡢐𱻌固𠮿嗃㗂𠊛}		
+\qngnom{361}{Vội vàng lá rụng hoa rơi}{倍傍𦲿用花淶}		
+\qngnom{362}{Chàng về viện sách nàng dời lầu trang}{払𧗱院冊娘移樓粧}		
+\qngnom{363}{Từ phen đá biết tuổi vàng}{自番跢別歲鐄}		
+\qngnom{364}{Tình càng thấm thía dạ càng ngẩn ngơ}{情強審𤀏胣強謹魚}		
+\qngnom{365}{Sông Tương một dải nông sờ}{滝湘𱥺解農𣻄}		
+\qngnom{366}{Bên trông đầu nọ bên chờ cuối kia}{边𬂙頭怒边除𡳜箕}		
+\qngnom{367}{Một tường tuyết trở sương che}{𱥺墻雪阻霜𩂏}		
+\qngnom{368}{Tin xuân đâu dễ đi về cho năng}{信春兜易𠫾𧗱朱能}		
+\qngnom{369}{Lần lần ngày gió đêm trăng}{吝吝𣈗𫗄𣈘𦝄}		
+\qngnom{370}{Thưa hồng rậm lục đã chừng xuân qua}{疎紅葚綠㐌澄春戈}		
+\qngnom{371}{Vừa ngày sinh nhật ngoại gia}{皮𣈗生日外家}		
+\qngnom{372}{Trên song đường dưới nữa là hai em}{𨕭双堂𤲂女𱺵𠄩㛪}		
+\qngnom{373}{Tưng bừng sắm sửa áo xiêm}{熷𤇊攕𢯢襖袩}		
+\qngnom{374}{Cần dâng một lễ xa đem tấc thành}{芹𤼸𱥺礼賒 \đem  𡬷誠}	
+\qngnom{375}{Nhà lan thanh vắng một mình}{茹蘭清永𱥺命}		
+\qngnom{376}{Ngẫm cơ hội ngộ đã đành hôm nay}{𡄎机會遇㐌仃𣋚𠉞}		
+\qngnom{377}{Thời trân thức thức sẵn bày}{時珍式式産排}		
+\qngnom{378}{Gót sen thoăn thoắt dạo ngay mái tường}{𨃴蓮脱脱𨄹𣦍𠃅墻}		
+\qngnom{379}{Cách hoa sẽ dặng tiếng vàng}{隔花仕𠱆㗂鐄}		
+\qngnom{380}{Dưới hoa thấy đã có chàng đứng mong}{𤲂花𧡊㐌固払𥪸懞}		
+\qngnom{381}{"Trách lòng hờ hững với lòng}{責𢚸哬𠾿貝𢚸}		
+\qngnom{382}{Lửa hương chốc để lạnh lùng bấy lâu}{焒香祝底冷𣼰閉𥹰}		
+\qngnom{383}{Những là đắp nhớ đổi sầu}{仍𱺵塔𢖵𢬭愁}		
+\qngnom{384}{Tuyết sương nhuốm nửa mái đầu hoa râm}{雪霜染姅𠃅頭花淫}		
+\qngnom{385}{Nàng rằng: "Gió bắt mưa cầm}{娘浪𫗄扒湄扲}		
+\qngnom{386}{Đã cam tệ với tri âm bấy chầy}{㐌甘弊貝知音闭迡}		
+\qngnom{387}{Vắng nhà được buổi hôm nay}{永茹特𣇜𣋚𫢩}		
+\qngnom{388}{Lấy lòng gọi chút ra đây tạ lòng".}{𥙩𢚸噲𡭧𫥨低謝𢚸}		
+\qngnom{389}{Lần theo núi giả đi vòng}{吝蹺𡶀假𠫾𥿺}		
+\qngnom{390}{Cuối tường dường có nẻo thông mới rào}{𡳜墻𱻌固𡑩通買樔}		
+\qngnom{391}{Sấn tay mở khoá động đào}{趂𢬣𨷑錁洞桃}		
+\qngnom{392}{Rẽ mây trông rõ lối vào Thiên thai}{𥘶𩄲𬂙𤑟𫮇𠓨天台}		
+\qngnom{393}{Càng nhìn mặt càng thêm tươi}{強𥆾𩈘強添鮮}		
+\qngnom{394}{Bên lời vạn phúc bên lời hàn huyên}{边𠳒萬福边𠳒寒暄}		
+\qngnom{395}{Sánh vai về chốn thư hiên}{聘𦠘𧗱准書軒}		
+\qngnom{396}{Góp lời phong nguyệt nặng nguyền non sông}{𠳒󱊫𠳒風月𥘀願𡽫滝}		
+\qngnom{397}{Trên yên bút giá thi đồng}{𨕭㯊筆架詩筒}		
+\qngnom{398}{Đạm thanh một bức tranh tùng treo lên}{淡清𱥺幅𢂰松撩𨖲}		
+\qngnom{399}{Phong sương được vẻ thiên nhiên}{風霜特𨤔天然}		
+\qngnom{400}{Mặn khen nét bút càng nhìn càng tươi}{𪉽𠸦󰞺筆強𥆾強鮮}		
+\qngnom{401}{ Sinh rằng: "Phác hoạ vừa rồi}{生浪樸𪽗皮耒}		
+\qngnom{402}{Phẩm đề xin một vài lời thêm hoa".}{品題吀𱥺𠄽𠳒添花}		
+\qngnom{403}{Tay tiên gió táp mưa sa}{𢬣仙𫗄匝湄沙}		
+\qngnom{404}{Khoảng trên dừng bút thảo và bốn câu}{曠𨕭仃筆草𢽼𦊚勾}		
+\qngnom{405}{Khen tài nhả ngọc phun châu}{𠸦才𠾒玉噴珠}		
+\qngnom{406}{“Nàng Ban ả Tạ cũng đâu có vầy}{娘班妸謝拱兜世丕}		
+\qngnom{407}{Kiếp tu xưa ví chưa dầy}{刧修𠸗啻渚𠫆}		
+\qngnom{408}{Phúc nào nhắc được giá này cho ngang”.}{福芇𢩮特價尼朱昂}		
+\qngnom{409}{Nàng rằng: "Trộm liếc dung quang}{娘浪濫𥉬容光}		
+\qngnom{410}{Chẳng sân ngọc bội cũng phường kim môn}{拯𡑝玉佩拱坊金门}		
+\qngnom{411}{Nghĩ mình phận mỏng cánh chuồn}{𢪀命分𤘁𦑃𧋃}		
+\qngnom{412}{Khuôn xanh biết có vuông tròn mà hay}{囷撑別固𣃱𧷺麻𫨩}		
+\qngnom{413}{Nhớ từ năm hãy thơ ngây}{𢖵自𫷜唉踈𬏝}		
+\qngnom{414}{CỨ trong tướng pháp lắm thầy chê bai}{據𥪞相法𡗋柴吱𠾦}		
+\qngnom{415}{Anh hoa phát tiết ra ngoài}{英花𤼵洩𫥨外}		
+\qngnom{416}{Nghìn thu bạc mệnh một đời tài hoa}{𠦳秋薄命𱥺𠁀才花}		
+\qngnom{417}{Trông người lại ngắm vào ta}{𬂙𠊛吏𥋴𠓨些}		
+\qngnom{418}{Một dầy một mỏng biết là có nên".}{𱥺𠫅𱥺𤘁別𱺵固𢧚}		
+\qngnom{419}{Sinh rằng: "Giải cấu là duyên}{生浪邂逅𱺵緣}		
+\qngnom{420}{Xưa nay nhân định thắng thiên cũng nhiều}{𠸗𫢩人定勝天拱𡗉}		
+\qngnom{421}{Ví dù giải kết đến điều}{啻油解結旦條}		
+\qngnom{422}{Thì đem vàng đá mà liều cho thân”.}{時	\đem  鐄跢麻料朱身}	
+\qngnom{423}{Đủ điều trung khúc ân cần}{𲄋條衷曲殷勤}		
+\qngnom{424}{Lòng xuân phơi phới chén xuân tàng tàng}{𢚸春派派𡃹春藏藏}		
+\qngnom{425}{Ngày vui vắn chẳng đầy gang}{𣈗𢝙𥐆拯𣹓𡬼}		
+\qngnom{426}{Trông ra ác đã ngậm gương non đoài}{𬂙𫥨鵶㐌唅𦎛𡽫兑}		
+\qngnom{427}{Vắng nhà chẳng tiện ngồi dai}{永茄拯便𡓮佳}		
+\qngnom{428}{Giã chàng nàng mới kíp dời song sa}{吔払娘買急移窻紗}		
+\qngnom{429}{Đến nhà vừa thấy tin nhà}{旦茄皮𧡊信茄}		
+\qngnom{430}{Hai thân còn dở tiệc hoa chưa về}{𠄩親羣𱠎席花渚𧗱}		
+\qngnom{431}{Cửa ngoài vội rủ rèm the}{𲈾外倍𢷀𢆁𦂛}		
+\qngnom{432}{Xăm xăm băng nẻo vườn khuya một mình}{侵侵𨀰𡑩園𣅘𱥺命}		
+\qngnom{433}{Nhặt thưa gương giọi đầu cành}{日踈𦎛燴頭梗}		
+\qngnom{434}{Ngọn đèn trông lọt trướng bình hắt hiu}{𦰟畑𬂙律帳屏𫤾休}		
+\qngnom{435}{Sinh còn tựa án thiu thiu}{生群𢭸案燒燒}		
+\qngnom{436}{Dở chiều như tỉnh dở chiều như mê}{𱠎朝如醒𱠎朝如迷}		
+\qngnom{437}{Tiếng sen sẽ động giấc hòe}{㗂蓮仕動聀槐}		
+\qngnom{438}{Bóng trăng đã xế hoa lê lại gần}{𩃳𦝄㐌熾花梨吏𧵆}		
+\qngnom{439}{Bâng khuâng đỉnh Giáp non Thần}{冰傾頂𰎟𡽫神}		
+\qngnom{440}{Còn ngờ giấc mộng đêm xuân mơ màng}{群󰣤聀夢𣈘春𢠩忙}		
+\qngnom{441}{Nàng rằng: "Khoảng vắng đêm trường}{娘浪曠永𣈘長}		
+\qngnom{442}{Vì hoa nên phải đánh đường tìm hoa}{爲花𢧚沛打塘尋花}		
+\qngnom{443}{Bây giờ rõ mặt đôi ta}{悲𣇞𤑟𩈘堆些}		
+\qngnom{444}{Biết đâu rồi nữa chẳng là chiêm bao".}{別兜耒女拯𱺵占包}		
+\qngnom{445}{Vội mừng làm lễ rước vào}{倍𢜠爫礼逴𠓨}		
+\qngnom{446}{Đài sen nối sáp song đào thêm hương}{臺蓮𨁡蠟窻桃添香}		
+\qngnom{447}{Tiên thề cùng thảo một chương}{箋誓共草𱥺章}		
+\qngnom{448}{Tóc mây một món dao vàng chia đôi}{𩯀𩄲𱥺𱹵刀鐄𢺹堆}		
+\qngnom{449}{Vầng trăng vằng vặc giữa trời}{彙𦝄域域𡧲𡗶}		
+\qngnom{450}{Đinh ninh hai mặt một lời song song}{丁寧𠄩𩈘𱥺𠳒双双}		
+\qngnom{451}{Tóc tơ căn vặn tấc lòng}{𩯀絲根紊𡬷𢚸}		
+\qngnom{452}{Trăm năm tạc một chữ đồng đến xương}{𤾓𫷜鑿𱥺𡨸同旦𩩫}		
+\qngnom{453}{Chén hà sánh giọng quỳnh tương}{𡃹霞聘喠瓊漿}		
+\qngnom{454}{Dải là hương lộn bình gương bóng lồng}{\dải 𬗢香論屏𦎛𩃳篭} %󰣥		
+\qngnom{455}{Sinh rằng: "Gió mát trăng trong}{生浪𫗄沫𦝄𤄯}		
+\qngnom{456}{Bấy lâu nay một chút lòng chưa cam}{閉𥹰𫢩𱥺𡭧𢚸渚甘}		
+\qngnom{457}{Chày sương chưa nện cầu Lam}{𣖖霜渚搌梂藍}		
+\qngnom{458}{Sợ lần khân quá ra sờm sỡ chăng".}{𢜝吝巾過𫥨𲁰所庒}		
+\qngnom{459}{Nàng rằng: “Hồng diệp xích thằng}{娘浪紅葉赤绳}		
+\qngnom{460}{Một lời cũng đã tiếng rằng tương tri}{𱥺𠳒拱㐌㗂浪相知}		
+\qngnom{461}{ Xin điều nguyệt nọ hoa kia}{吀條月怒花箕}		
+\qngnom{462}{Ngoài ra ai lại tiếc gì với ai".}{外𫥨埃吏惜咦貝埃}		
+\qngnom{463}{Rằng: “Nghe nổi tiếng Cầm Đài}{浪𦖑浽㗂琴臺}		
+\qngnom{464}{Nước non luống những lắng tai Chung Kỳ}{渃𡽫𨻫仍𦗏𦖻鍾期}		
+\qngnom{465}{Thưa rằng: "Tiện kỹ sá chi}{𠽔浪賤技詫之}		
+\qngnom{466}{Đã lòng dạy đến, dạy thì phải vâng".}{㐌𢚸𠰺旦𠰺時沛𠳐}		
+\qngnom{467}{Hiên sau treo sẵn cầm trăng}{軒𡢐撩産琴𦝄}		
+\qngnom{468}{Vội vàng sinh đã tay nâng ngang mày}{倍傍生㐌𢬣𢪲昂眉}		
+\qngnom{469}{Nàng rằng nghề mọn riêng tây}{娘浪藝闷𥢅西}		
+\qngnom{470}{Làm chi cho nặng lòng này lắm thân}{爫之朱𥘀𢚸尼𡗋申}		
+\qngnom{471}{Lựa dần dây vũ dây văn}{攄寅𦀊武𦀊文}		
+\qngnom{472}{Bốn dây to nhỏ theo vần cung, thương}{𦊚𦀊蘇𡮈蹺韻宮商}		
+\qngnom{473}{Khúc đâu Hán Sở chiến trường}{曲兜漢楚戰場}		
+\qngnom{474}{Nghe ra tiếng sắt tiếng vàng chen nhau}{𦖑𫥨㗂鉄㗂鐄扦𠑬}		
+\qngnom{475}{Khúc đâu Tư Mã Phượng Cầu}{曲兜司馬鳳求}		
+\qngnom{476}{Nghe ra như oán như sầu phải chăng}{𦖑𦋦如怨如愁沛庄}		
+\qngnom{477}{Kê Khang này khúc Quảng Lăng}{稽康尼曲廣陵}		
+\qngnom{478}{Một rằng hoa nhạc một rằng quy vân}{𱥺浪華嶽𱥺浪歸雲}		
+\qngnom{479}{Quá quan này khúc Chiêu Quân}{過𬮦尼曲昭君}		
+\qngnom{480}{Nửa phần luyến chúa nửa phần tư gia}{姅份恋主姅分思家}		
+\qngnom{481}{Trong như tiếng hạc bay qua}{𤄯如㗂鶴𢒎戈}		
+\qngnom{482}{Đục như nước suối mới sa nửa vời}{濁如渃𱧎買沙姅撝}		
+\qngnom{483}{Tiếng khoan như gió thoảng ngoài}{㗂寬如𫗄倘外}		
+\qngnom{484}{Tiếng mau rầm rập như trời đổ mưa}{㗂毛泣泣如𡗶睹湄}		
+\qngnom{485}{Ngọn đèn khi tỏ khi mờ}{𦰟畑欺𤍄欺𢠩}		
+\qngnom{486}{Khiến người ngồi đó cũng ngơ ngẩn sầu}{遣𠊛𡓮妬拱魚謹愁}		
+\qngnom{487}{Khi tựa gối khi cúi đầu}{欺𢭸襘欺儈頭}		
+\qngnom{488}{Khi vò chín khúc khi chau đôi mày}{欺紆𠃩曲欺𤶎堆𪵟}		
+\qngnom{489}{Rằng: "Hay thì thật là hay}{浪𫨩時寔𱺵𫨩}		
+\qngnom{490}{Nghe ra ngậm đắng nuốt cay thế nào}{𦖑𫥨唅𡃻㖔𠹽世芇}		
+\qngnom{491}{Lựa chi những bậc tiêu tao}{攄之仍堛蕭騷}		
+\qngnom{492}{Dột lòng mình cũng nao nao lòng người".}{𢝀𢚸命拱㝹㝹𢚸𠊛}		
+\qngnom{493}{Rằng: “Quen mất nết đi rồi}{浪悁𠅎󰞺𠫾耒}		
+\qngnom{494}{Tẻ vui thôi cũng tính trời biết sao}{粃𢝙催拱性𡗶別牢}		
+\qngnom{495}{Lời vàng vâng lĩnh ý cao}{𠳒鐄𠳐領意高}		
+\qngnom{496}{Hoạ dần dần bớt chút nào được không".}{和寅寅扒𡭧芇特空}		
+\qngnom{497}{Ngọn lan càng tỏ thức hồng}{𦰟蘭強𤍄式紅}		
+\qngnom{498}{Đầu mày đuôi mắt càng nồng tấm yêu}{頭眉𡳪眜強濃𬌓夭}		
+\qngnom{499}{Sóng tình dường đã xiêu xiêu}{㳥情𱻌㐌漂漂}		
+\qngnom{500}{Xem trong âu yếm có chiều lả lơi}{䀡𥪞歐厭固朝𣳮淶}		
+\qngnom{501}{Thưa rằng: "Đừng lấy làm chơi}{𠽔浪𣫲𥙩爫𨔈}		
+\qngnom{502}{Để cho thưa hết một lời đã nao}{底朱𠽔歇𱥺𠳒㐌㝹}		
+\qngnom{503}{Vẻ gì một đoá yêu đào}{𨤔咦𱥺朶夭桃}		
+\qngnom{504}{Vườn hồng chi dám ngăn rào chim xanh}{園紅之監垠樔𪀄撑}		
+\qngnom{505}{Đã cho vào bậc bố kinh}{㐌朱𠓨堛布荆}		
+\qngnom{506}{Đạo tòng phu lấy chữ trinh làm đầu}{道從夫𥙩𡨸貞爫頭}		
+\qngnom{507}{Ra tuồng trên Bộc trong dâu}{𫥨傱𨕭濮𥪞橷}		
+\qngnom{508}{Những con người ấy ai cầu làm chi}{仍𡥵𠊛意埃求爫之}		
+\qngnom{509}{Phải điều ăn xổi ở thì}{沛條咹𱓘於時}		
+\qngnom{510}{Tiết trăm năm nỡ bỏ đi một ngày}{節𤾓𫷜𡝖補𠫾𱥺𣈗}		
+\qngnom{511}{Ngẫm duyên kỳ ngộ xưa nay}{𡄎緣奇遇𠸗𫢩}		
+\qngnom{512}{Lứa đôi ai lại đẹp tày Thôi, Trương}{侶堆埃吏𬙾齊崔張}		
+\qngnom{513}{Mây mưa đánh đổ đá vàng}{𩄲湄打覩跢鐄}		
+\qngnom{514}{Quá chiều trước đã chán chường yến anh}{過朝𠓀㐌𱟎𠴔燕鸚}		
+\qngnom{515}{Trong khi chắp cánh liền cành}{𥪞欺插𦑃連梗}		
+\qngnom{516}{Mà lòng rẻ rúng đã dành một bên}{麻𢚸𥜤𥙓㐌𠴔𱥺边}		
+\qngnom{517}{Mái Tây để lạnh hương nguyền}{𠃅西底冷香願}		
+\qngnom{518}{Xui duyên đằm thắm ra duyên bẽ bàng}{吹緣潭𧺀𫥨緣𢜢㥬}		
+\qngnom{519}{Gieo thoi trước chẳng giữ ràng}{招捘𠓀拯𡨹𢭩}		
+\qngnom{520}{Để sau nên thẹn cùng chàng bởi ai}{底𡢐𢧚𢢆共払𪽝埃}		\vspace*{-1.5cm}
+
+\Qngnom{521}{Vội gì liễu ép hoa nài}{倍咦柳押花奈}		
+\Qngnom{522}{Còn thân còn một đền bồi có khi".}{群身群𱥺𡊰培固欺}		
+\Qngnom{523}{Thấy lời đoan chính dễ nghe}{𧡊𠳒端正易𦖑}		
+\Qngnom{524}{Chàng càng thêm nể thêm vì mười phân}{払強添𢘝添為𨑮分}		
+\Qngnom{525}{Bóng tàu vừa nhạt vẻ ngân}{𩃳艚皮𤁕𨤔銀}		
+\Qngnom{526}{Tin đâu đã gõ cửa ngăn gọi vào}{信兜㐌𢫈𲈾垠噲𠓨}		
+\Qngnom{527}{Nàng thì vội trở buồng thêu}{娘時倍阻𢩣絩}		
+\Qngnom{528}{Sinh thì dạo gót sân đào bước ra}{生時𨄹𨃴𡑝桃𨀈𫥨}		
+\Qngnom{529}{Cửa ngoài vừa ngỏ then hoa}{𲈾外皮吘杄花}		
+\Qngnom{530}{Gia đồng vào gửi thư nhà mới sang}{家童𠓨𢭮書茄買𨖅}		
+\Qngnom{}{Mở xem thủ bút nghiêm đường}{𨷑䀡手筆嚴堂}	
+\Qngnom{} {Nhắn rằng thúc phụ xa đường mệnh chung}{𠴍浪叔父賒塘命終}		
+\qngnom{} {Hãy còn ký táng liêu đông}{唉群寄葬遼東}		
+\qngnom{} {Cố hương khơi diễn ngàn trùng sơn khê}{故鄕𣾺演𠦳重山溪}		
+\qngnom{} {Rày đưa linh sấn về quê}{𣈙迻灵櫬𧗱圭}		
+\qngnom{} {Thế nào con cũng phải về hộ tang}{世芇𡥵拱沛𧗱護喪}		
+\qngnom{535}{Mảng tin xiết nỗi kinh hoàng}{𠻵信挈餒驚惶}		
+\qngnom{536}{Băng mình lẻn trước đài trang tự tình}{冰命𨇍𠓀臺粧敘情}		
+\qngnom{537}{Gót đầu mọi nỗi đinh ninh}{𨃴頭每餒丁寧}		
+\qngnom{538}{Nỗi nhà tang tóc nỗi mình xa xôi}{餒茄喪𩯀餒命賒吹}		
+\qngnom{539}{"Sự đâu chưa kịp đôi hồi}{事兜渚及堆回}			
+\qngnom{540}{Duyên đâu chưa kịp một lời trao tơ}{緣兜渚及𱥺𠳒𢭂絲}			
+\qngnom{541}{Trăng thề còn đó trơ trơ}{𦝄誓群妬猪猪}			
+\qngnom{542}{Dám xa xôi mặt mà thưa thớt lòng}{監賒吹𩈘麻䜹撻𢚸}			
+\qngnom{543}{Ngoài nghìn dặm chốc ba đông}{外𠦳𨤵祝𠀧冬}			
+\qngnom{544}{Mối sầu khi gỡ cho xong còn chầy}{䋦愁欺𫽻朱双群迡}			
+\qngnom{545}{Gìn vàng giữ ngọc cho hay}{𢷹鐄𡨹玉朱𫨩}			
+\qngnom{546}{Cho đành lòng kẻ chân mây cuối trời".}{朱仃𢚸几蹎𩄲𡳜𡗶}			
+\qngnom{547}{Tai nghe ruột rối bời bời}{𦖻𦖑𦛌𱹻排排}			
+\qngnom{548}{Ngập ngừng nàng mới giãi lời trước sau}{及凝娘買𤋵𠳒𠓀𡢐}			
+\qngnom{549}{“Ông tơ gàn quải chi nhau}{翁絲㨴掛之𠑬}			
+\qngnom{550}{Chưa vui sum họp đã sầu chia phôi}{渚𢝙森合㐌愁𢺺配}			
+\qngnom{551}{Cùng nhau trót đã nặng lời}{共𠑬卒㐌𥘀𠳒}			
+\qngnom{552}{Dẫu thay mái tóc dám dời lòng tơ}{唒𠊝𠃅𩯀監移𢚸絲}			
+\qngnom{553}{Quản bao tháng đợi năm chờ}{管包𣎃待𫷜除}			
+\qngnom{554}{Nghĩ người ăn gió nằm mưa xót thầm}{𢪀𠊛咹𫗄𦣰湄㤕󰠐}			
+\qngnom{555}{Đã nguyền hai chữ đồng tâm}{㐌願𠄩𡨸同心}			
+\qngnom{556}{Trăm năm thề chẳng ôm cầm thuyền ai}{𤾓𢆥誓拯揞琴船埃}			
+\qngnom{557}{Còn non còn nước còn dài}{群𡽫群渃群𨱽}			
+\qngnom{558}{Còn về còn nhớ đến người hôm nay".}{群𧗱群𢖵旦𠊛𣋚𫢩}			
+\qngnom{559}{Dùng dằng chưa nỡ rời tay}{用浪渚𡝖移𢬣}			
+\qngnom{560}{Vầng đông trông đã đứng ngay nóc nhà}{暈東𬂙㐌𥪸𬆄蓐茹}			
+\qngnom{561}{Ngại ngùng một bước một xa}{𪿒顒𱥺𨀈𱥺賒}			
+\qngnom{562}{Một lời trân trọng châu sa mấy hàng}{𱥺𠳒珍重珠沙𱥯行}			
+\qngnom{563}{Buộc yên quảy gánh vội vàng}{𢯜鞍掛挭倍鐄}			
+\qngnom{564}{Mối sầu xẻ nửa bước đường chia hai}{䋦愁仕姅𨀈塘𢺹𠄩}			
+\qngnom{565}{Buồn trông phong cảnh quê người}{𢞂𬂙風景圭𠊛}			
+\qngnom{566}{Đầu cành quyên nhặt cuối trời nhạn thưa}{頭梗鵑日𡳜𡗶雁踈}			
+\qngnom{567}{Não người cữ gió tuần mưa}{𱞐𠊛昛𫗄旬湄}			
+\qngnom{568}{Một ngày nặng gánh tương tư một ngày}{𱥺𣈗𥘀挭相思𱥺𣈗}			
+\qngnom{569}{Nàng còn đứng tựa hiên tây}{娘群𥪸𢭸軒西}			
+\qngnom{570}{Chín hồi vấn vít như vầy mối tơ}{𠃩回问𥿀如圍䋦絲}			
+\qngnom{571}{Trông chừng khói ngút song thưa}{𬂙澄𤌋屹窻踈}			
+\qngnom{572}{Hoa trôi trát thắm liễu xơ xác vàng}{花㵢淖𧺀柳疏壳鐄}			
+\qngnom{573}{Tần ngần dạo gót lầu trang}{秦垠𨄹𨃴樓粧}			
+\qngnom{574}{Một đoàn mừng thọ ngoại hương mới về}{𱥺團𢜠壽外鄕買𧗱}			
+\qngnom{575}{Hàn huyên chưa kịp giã giề}{寒暄渚及吔𠽮}			
+\qngnom{576}{Sai nha bỗng thấy bốn bề lao xao}{差衙俸𧡊𦊚皮哰嗃}			
+\qngnom{577}{Người nách thước kẻ tay đao}{𠊛腋𡱩几𢬣刀}			
+\qngnom{578}{Đầu trâu mặt ngựa ào ào như sôi}{頭𬌥𩈘馭𠯻𠯻如炊}			
+\qngnom{579}{Già giang một lão một trai}{枷扛𱥺老𱥺𱰺}			
+\qngnom{580}{Một dây vô lại buộc hai thâm tình}{𱥺𦀊無類𫃚𠄩深情}			
+\qngnom{581}{Đầy nhà vang tiếng ruồi xanh}{𣹓茄㘇㗂𧋆撑}			
+\qngnom{582}{Rụng rời khung dệt tan tành gói may}{用淶穹𦄅散晴襘𦁼}			
+\qngnom{583}{Đồ tế nhuyễn, của riêng tây}{圖細軟𧵑𥢅西}			
+\qngnom{584}{Sạch sành sanh vét cho đầy túi tham}{瀝𥑥生𢪏朱𣹓襊貪}			
+\qngnom{585}{Điều đâu bay buộc ai làm}{條兜𢒎𫃚埃爫}			
+\qngnom{586}{Này ai đan giậm, giật giàm bỗng dưng}{尼埃單𦂼迭緘俸仍}			
+\qngnom{587}{Hỏi ra sau mới biết rằng}{𠳨𫥨𡢐買別浪}			
+\qngnom{588}{Phải tên xưng xuất tại thằng bán tơ}{沛𠸜稱出在绳半絲}			
+\qngnom{589}{Một nhà hoảng hốt ngẩn ngơ}{𱥺茄恍惚謹魚}			
+\qngnom{590}{Tiếng oan dậy đất án ngờ loà mây}{㗂冤𧻭坦案𪟽𤍶𩄲}			
+\qngnom{591}{Hạ từ van vỉ suốt ngày}{下詞𠹚𠳿𠁸𣈜}			
+\qngnom{592}{Điếc tai lân tuất phũ tay tồi tàn}{𦖡𦖻憐恤𢰺𢬣摧殘}			
+\qngnom{593}{Rường cao rút ngược dây oan}{樑高捽虐𦀊冤}			
+\qngnom{594}{Dẫu mà đá cũng nát gan lọ người}{唒麻跢拱󰞺肝路𠊛}			
+\qngnom{595}{Mặt trông đau đớn rụng rời}{𩈘𬂙𤴬疸用移}			
+\qngnom{596}{Oan này còn một kêu trời nhưng xa}{冤尼群𱥺呌𡗶仍賒}			
+\qngnom{597}{Một ngày lạ thói sai nha}{𱥺𣈗𨓐𩘬差衙}			
+\qngnom{598}{Làm cho khốc hại chẳng qua vì tiền}{爫朱酷害拯戈爲錢}			
+\qngnom{599}{Sao cho cốt nhục vẹn tuyền}{牢朱骨肉院全}			
+\qngnom{600}{Trong khi ngộ biến tòng quyền biết sao}{𥪞欺遇变從權別牢}			
+\qngnom{601}{Duyên hội ngộ, đức cù lao}{緣會遇德劬劳}			
+\qngnom{602}{Bên tình bên hiếu bên nào nặng hơn}{边情边孝边芇𱴸欣}			
+\qngnom{603}{Để lời thệ hải minh sơn}{底𠳒誓海盟山}			
+\qngnom{604}{Làm con trước phải đền ơn sinh thành}{爫𡥵𠓀沛𡊰恩生成}			
+\qngnom{605}{Quyết tình nàng mới hạ tình}{決情娘買下情}			
+\qngnom{606}{Hãy cho để thiếp bán mình chuộc cha}{唉朱底妾半命贖吒}			
+\qngnom{607}{Họ Chung có kẻ lại già}{户終固几吏𦓅}			
+\qngnom{608}{Cũng trong nha dịch lại là từ tâm}{拱𥪞衙𭛣吏羅慈心}			
+\qngnom{609}{Thấy nàng hiếu trọng tình thâm}{𧡊娘孝重情深}			
+\qngnom{610}{Vì nàng nghỉ cũng thương thầm xót vay}{爲娘𢪀拱傷󰠐㤕𧹋}			
+\qngnom{611}{Tính bài lót đó luồn đây}{併排律妬論低}			
+\qngnom{612}{Có ba trăm lạng việc này mới xuôi}{固𠀧𤾓兩𭛣尼買吹}			
+\qngnom{613}{Hãy về tạm phó giam ngoài}{唉𧗱暫付監外}			
+\qngnom{614}{Dặn nàng quy liệu trong đôi ba ngày}{吲娘規料𥪞堆𠀧𣈗}			
+\qngnom{615}{Thương tình con trẻ thơ ngây}{傷情𡥵𥘷踈𬏝}			
+\qngnom{616}{Gặp cơn vạ gửi tai bay bất kỳ}{﨤干禍𢭮灾𢒎不期}			
+\qngnom{617}{Đau lòng tử biệt sinh ly}{𤴬𢚸死別生離}			
+\qngnom{618}{Thân còn chẳng tiếc tiếc gì đến duyên}{身群拯惜惜咦典緣}			
+\qngnom{619}{Hạt mưa sá nghĩ phận hèn}{曷湄詫𢪀分𠍦}			
+\qngnom{620}{Liều đem tấc cỏ quyết đền ba xuân}{料	\đem  𡬷𦹵決𡊰𠀧春}		
+\qngnom{621}{Sự lòng ngỏ với băng nhân}{事𢚸吘貝氷人}			
+\qngnom{622}{Tin sương đồn đại xa gần xôn xao}{𱓞霜吨代賒𧵆𠮿嗃}			
+\qngnom{623}{Gần miền có một mụ nào}{𧵆沔固𱥺媒芇}			
+\qngnom{624}{Đưa người viễn khách tìm vào vấn danh}{迻𠊛遠客尋𠓨问名}			
+\qngnom{625}{Hỏi tên rằng Mã Giám Sinh}{𠳨𠸜浪馬監生}			
+\qngnom{626}{Hỏi quê rằng huyện Lâm Thanh cũng gần}{𠳨圭浪縣臨清拱𧵆}			
+\qngnom{627}{Quá niên trạc ngoại tứ tuần}{過年擢外四旬}			
+\qngnom{628}{Mày râu nhẵn nhụi áo quần bảnh bao}{眉𩭶忍隊襖裙秉包}			
+\qngnom{629}{Trước thầy sau tớ lao xao}{𠓀柴𡢐伵劳嗃}			
+\qngnom{630}{Nhà băng đưa mối rước vào lầu trang}{茄氷迻䋦逴𠓨楼粧}			
+\qngnom{631}{Ghế trên ngồi tót sỗ sàng}{槣𨕭𡓮卒𠴗床}			
+\qngnom{632}{Buồng trong mối đã giục nàng kíp ra}{𢩣𥪞䋦㐌𠽖娘急𫥨}			
+\qngnom{633}{Nỗi mình đương tức nỗi nhà}{餒命當即餒茄}			
+\qngnom{634}{Thềm hoa một bước lệ hoa mấy hàng}{㙴花𱥺𨀈淚花𱥯行}			
+\qngnom{635}{Ngại ngùng giợn gió e sương}{𪿒顒喕𫗄𠲖霜}			
+\qngnom{636}{Nhìn hoa bóng thẹn trông gương mặt dày}{𥆾花𩃳𢢆𬂙𦎛𩈘𠫅}			
+\qngnom{637}{Mối càng vén tóc bắt tay}{䋦強援𩯀扒𢬣}			
+\qngnom{638}{Nét buồn như cúc điệu gầy như mai}{𢞂󰞺𢞂如菊調𤷍如梅}			
+\qngnom{639}{Đắn đo cân sắc cân tài}{坦𢵋斤色斤才}			
+\qngnom{640}{Ép cung cầm nguyệt thử bài quạt thơ}{押宮琴月此排𦑗詩}			
+\qngnom{641}{Mặn nồng một vẻ một ưa}{𪉽濃𱥺𨤔𱥺於}			
+\qngnom{642}{Bằng lòng khách mới tuỳ cơ dặt dìu}{平𢚸客買隨機逸迢}			
+\qngnom{643}{Rằng: "Mua ngọc đến Lam Kiều}{浪謨玉旦藍橋}			
+\qngnom{644}{Sính nghi vâng dạy bao nhiêu cho tường”.}{聘𱎹𠳐𠰺包饒朱詳}			
+\qngnom{645}{Mối rằng: "Đáng giá nghìn vàng}{䋦浪當價𠦳鐄}			
+\qngnom{646}{Ngặt nhà nhờ lượng người thương dám nài”.}{歹茄𢘾量𠊛傷監奈}			
+\qngnom{647}{Cò kè bớt một thêm hai}{𪂲掑扒𱥺添𠄩}			
+\qngnom{648}{Giờ lâu ngã giá chịu ngoài bốn trăm}{除𥹰我價𠹾外𦊚𤾓}			
+\qngnom{649}{Một lời thuyền đã êm giầm}{𱥺𠳒船㐌淹𢴏}			
+\qngnom{650}{Hãy đưa canh thiếp trước cầm làm ghi}{唉迻更帖𠓀扲爫𥱬}			
+\qngnom{651}{Định ngày nạp thái vu quy}{定𣈗納采于歸}			
+\qngnom{652}{Tiền lưng đã sẵn việc gì chẳng xong}{錢𦝄㐌産𭛣咦拯双}			
+\qngnom{653}{Một lời cậy với Chung công}{𱥺𠳒𢚁貝終公}			
+\qngnom{654}{Khất từ tạm lĩnh Vương ông về nhà}{乞詞暫領王翁𧗱茄}			
+\qngnom{655}{Thương tình con trẻ cha già}{傷情𡥵𥘷吒𦓅}			
+\qngnom{656}{Nhìn nàng ông những máu sa ruột dàu}{𥆾娘翁仍𧖱沙𦛌油}			
+\qngnom{657}{"Nuôi con những ước về sau}{餒𡥵仍約𧗱𡢐}			
+\qngnom{658}{Trao tơ phải lứa gieo cầu đáng nơi}{𢭂絲沛侶招毬當坭}			
+\qngnom{659}{Trời làm chi cực mấy trời}{𡗶爫之極𱥯𡗶}			
+\qngnom{660}{Này ai vu thác cho người hợp tan}{尼埃誣託朱𠊛合散}			
+\qngnom{661}{Búa rìu bao quản thân tàn}{斧斤包管身殘}			
+\qngnom{662}{Nỡ đày đoạ trẻ càng oan khốc già}{女苔墮𥘷強冤酷𦓅}			
+\qngnom{663}{Một lần sau trước cũng là}{𱥺吝𡢐𠓀拱𱺵}			
+\qngnom{664}{Thôi thì mặt khuất chẳng thà lòng đau".}{催時𩈘屈庄他𢚸𤴬}			
+\qngnom{665}{Theo lời càng chảy dòng châu}{蹺𠳒強沚𣳔珠}			
+\qngnom{666}{Liều mình ông rắp gieo đầu tường vôi}{料命翁拉招頭墻𪿙}			
+\qngnom{667}{Vội vàng kẻ giữ người coi}{倍傍几𡨹𠊛𥋳}			
+\qngnom{668}{Nhỏ to nàng lại tìm lời khuyên can}{𡮈蘇娘吏尋𠳒𡅳干}			
+\qngnom{669}{"Vẻ gì một mảnh hồng nhan}{𨤔咦𱥺𤗖紅顔}			
+\qngnom{670}{Tóc tơ chưa chút đền ơn sinh thành}{𩯀絲渚𡭧𡊰恩生成}			
+\qngnom{671}{Dâng thư đã thẹn nàng Oanh}{𤼸書㐌𢢆娘萦}			
+\qngnom{672}{Lại thua ả Lý bán mình hay sao}{吏偷妸李半命𫨩牢}			
+\qngnom{673}{Chồi xuân tuổi hạc càng cao}{𣑳椿歲鶴強高}			
+\qngnom{674}{Một cây gánh vác biết bao nhiêu cành}{𱥺𣘃挭搏別包饒梗}			
+\qngnom{675}{Lượng trên dù chẳng dứt tình}{量𨕭油拯𢴑情}			
+\qngnom{676}{Gió mưa âu hẳn tan tành nước non}{𫗄湄歐罕散晴渃𡽫}			
+\qngnom{677}{Thà rằng liều một mình con}{他浪料𱥺命𡥵}			
+\qngnom{678}{Hoa dù rã cánh lá còn xanh cây}{花油也𦑃𦲿群撑𣘃}			
+\qngnom{679}{Phận đành đành vậy cũng vầy}{分仃仃丕拱丕}			
+\qngnom{680}{Cầm như chẳng đậu những ngày còn xanh}{扲如拯杜仍𣈗群撑}			
+\qngnom{681}{Cũng đừng tính quẩn toan quanh}{拱𣫲并窘算𨒺}			
+\qngnom{682}{Tan nhà là một thiệt mình là hai".}{散茄𱺵𱥺舌命𱺵𠄩}			
+\qngnom{683}{Phải lời ông cũng êm tai}{沛𠳒翁拱淹𦖻}			
+\qngnom{684}{Nhìn nhau giọt vắn giọt dài ngổn ngang}{𥆾𠑬湥𥐆湥𨱽袞昂}			
+\qngnom{685}{Mái ngoài họ Mã vừa sang}{𠃅外户馬皮𨖅}			
+\qngnom{686}{Tờ hoa đã ký cân vàng mới trao}{詞花㐌記斤鐄買𢭂}			
+\qngnom{687}{Trăng già độc địa làm sao}{𦝄𦓅毒地爫牢}			
+\qngnom{688}{Cầm dây chẳng lựa, buộc vào tự nhiên}{扲𦀊拯攄𫃚𠓨自然}			
+\qngnom{689}{Trong tay đã sẵn đồng tiền}{𥪞𢬣㐌産銅錢}			
+\qngnom{690}{Dầu lòng đổi trắng thay đen khó gì}{油𢚸𢬭𤽸𠊝顛庫咦}			
+\qngnom{691}{Họ Chung ra sức giúp vì}{户終𫥨飭執為}			
+\qngnom{692}{Lễ tâm đã đặt tụng kỳ cũng xong}{礼心㐌達訟期拱双}			
+\qngnom{693}{Việc nhà đã tạm thong dong}{𭛣茄㐌暫從容}			
+\qngnom{694}{Tinh kỳ giục giã đã mong độ về}{星期逐也㐌懞度𧗱}			
+\qngnom{695}{Một mình nàng ngọn đèn khuya}{𱥺命娘𦰟畑𣅘}			
+\qngnom{696}{Áo dầm giọt tủi tóc chia mái sầu}{襖淫湥𢣃𩯀𢺹𠃅愁}			
+\qngnom{697}{Phận dầu dầu vậy cũng dầu}{分油油丕拱油}			
+\qngnom{698}{Chút lòng đeo đẳng bấy lâu một lời}{𡭧𢚸㧅等闭𥹰𱥺𠳒}			
+\qngnom{699}{Công trình kể biết mấy mươi}{功程計別𱥯𨑮}			
+\qngnom{700}{Vì ta khăng khít cho người dở dang}{為些慷𢝛朱𠊛𱠎揚}			
+\qngnom{701}{Thề hoa chưa ráo chén vàng}{誓花渚燥𡃹鐄}			
+\qngnom{702}{Lỗi thề thôi đã phụ phàng với hoa}{磊誓催㐌負傍貝花}			
+\qngnom{703}{Trời Liêu non nước bao xa}{𡗶遼𡽫渃包賒}			
+\qngnom{704}{Nghĩ đâu rẽ cửa chia nhà tự tôi}{𢪀兜𥘶𲈾𢺹茄自碎}			
+\qngnom{705}{Biết bao duyên nợ thề bồi}{別包緣𡢻誓賠}			
+\qngnom{706}{Kiếp này thôi thế là thôi còn gì}{刧尼催世𱺵催群咦}			
+\qngnom{707}{Tái sinh chưa dứt hương thề}{再生渚𢴑香誓}			
+\qngnom{708}{Làm thân trâu ngựa đền nghì trúc mai}{爫身𬌥馭𡊰𱻊竹梅}			
+\qngnom{709}{Nợ tình chưa trả cho ai}{𡢻情渚者朱埃}			
+\qngnom{710}{Khối tình mang xuống tuyền đài chưa tan}{塊情忙𫴋泉臺渚散}			
+\qngnom{711}{Nỗi riêng riêng những bàn hoàn}{餒𥢅𥢅仍盤桓}			
+\qngnom{712}{Dầu chong trắng đĩa giọt tràn thắm khăn}{油炵𤽸𥒃湥澜𧺀巾}			
+\qngnom{713}{Thuý Vân chợt tỉnh giấc xuân}{翠雲秩醒聀春}			
+\qngnom{714}{Dưới đèn ghé đến ân cần hỏi han}{𤲂畑𥊘旦殷勤𠳨𠻃}			
+\qngnom{715}{"Cơ trời dâu bể đa đoan}{機𡗶橷𣷭多端}			
+\qngnom{716}{Một nhà để chị riêng oan một mình}{𱥺茄底姉𥢅冤𱥺命}			
+\qngnom{717}{Cớ chi ngồi nhẫn tàn canh}{據之𡓮忍殘更}			
+\qngnom{718}{Nỗi riêng còn mắc mối tình chi đây”.}{餒𥢆群𫄓䋦情之低}			
+\qngnom{719}{Rằng: “Lòng đương thổn thức đầy}{浪𢚸當忖恜𣹓}			
+\qngnom{720}{Tơ duyên còn vướng mối này chưa xong}{絲緣群𥿁䋦尼渚双}			
+\qngnom{721}{Hở môi ra cũng thẹn thùng}{𠼯𠶣𫥨拱𢢆𢠅}			
+\qngnom{722}{Để lòng thì phụ tấm lòng với ai}{底𢚸時負𬌓𢚸貝埃}			
+\qngnom{723}{Cậy em, em có chịu lời}{𢚁㛪㛪固𠹾𠳒}			
+\qngnom{724}{Ngồi lên cho chị lạy rồi sẽ thưa}{𡓮𨖲朱姉𥛉耒仕𠽔}			
+\qngnom{725}{Giữa đường đứt gánh tương tư}{𡧲唐𠞹挭相思}			
+\qngnom{726}{Keo loan chắp mối tơ thừa mặc em}{膠鸾执䋦絲乘默㛪}			
+\qngnom{727}{Kể từ khi gặp chàng Kim}{計自欺﨤払金}			
+\qngnom{728}{Khi ngày quạt ước khi đêm chén thề}{欺𣈗𦑗約欺𣈘𡃹誓}			
+\qngnom{729}{Sự đâu sóng gió bất kỳ}{事兜㳥𫗄不期}			
+\qngnom{730}{Hiếu tình khôn nhẽ hai bề vẹn hai}{孝情坤𨤰𠄩皮院𠄩}			
+\qngnom{731}{Ngày xuân em hãy còn dài}{𣈗春㛪唉群𨱽}			
+\qngnom{732}{Xót tình máu mủ thay lời nước non}{悴情𧖱𧗅𠊝𠳒渃𡽫}			
+\qngnom{733}{Chị dù thịt nát xương mòn}{姉油䏦󰞺𩩫𤷱}			
+\qngnom{734}{Ngậm cười chín suối hãy còn thơm lây}{吟唭𠃩𱧎唉群𦹳唻}			
+\qngnom{735}{Chiếc thoa với bức tờ mây}{隻釵貝幅詞𩄲}			
+\qngnom{736}{Duyên này thì giữ vật này của chung}{緣尼時𡨹物尼𧵑終}			
+\qngnom{737}{Dù em nên vợ nên chồng}{油㛪𢧚𡞕𢧚𫯳}			
+\qngnom{738}{Xót người mệnh bạc ắt lòng chẳng quên}{㤕𠊛命薄乙𢚸拯𪬳}			
+\qngnom{739}{Mất người còn chút của tin}{𠅎𠊛群𡭧𧵑信}			
+\qngnom{740}{Phím đàn với mảnh hương nguyền ngày xưa}{泛彈貝𤗖香願𣈗𠸗}			
+\qngnom{741}{Mai sau dù có bao giờ}{𣈕𡢐油固包𣇞}			
+\qngnom{742}{Đốt lò hương ấy lựa tơ phím này}{焠爐香意攄絲泛尼}			
+\qngnom{743}{Trông ra ngọn cỏ lá cây}{𬂙𫥨𦰟𦹵𦲿𣘃}			
+\qngnom{744}{Thấy hiu hiu gió thì hay chị về}{𧡊休休𫗄時𫨩姉𧗱}			
+\qngnom{745}{Hồn còn mang nặng lời thề}{魂羣忙𥘀𠳒誓}			
+\qngnom{746}{Nát thân bồ liễu đền nghì trúc mai}{身󰞺身 蒲柳𡊰𱻊竹梅}			
+\qngnom{747}{Dạ đài cách mặt khuất lời}{夜臺隔𩈘屈𠳒}			
+\qngnom{748}{Rẩy xin chén nước cho người thác oan}{𢱓吀𡃹渃朱𠊛𣨰冤}			
+\qngnom{749}{Bây giờ gương vỡ người tan}{悲𣇞𦎛𥖓𠊛散}			
+\qngnom{750}{Kể làm sao xiết muôn vàn ái ân}{計爫牢挈𬮙萬爱恩}			
+\qngnom{751}{Trăm nghìn gửi lạy tình quân}{𤾓𠦳𠳚𥛉情君}			
+\qngnom{752}{Tơ duyên vắn vủi có ngần ấy thôi}{絲緣𥐆𧸒固垠意催}			
+\qngnom{753}{Phận sao phận bạc như vôi}{分牢分萡如𪿙}			
+\qngnom{754}{Đã đành nước chảy hoa trôi lỡ làng}{㐌仃渃沚花㵢呂廊}			
+\qngnom{755}{Ôi Kim lang, hỡi Kim lang}{喂金郎咳金郎}			
+\qngnom{756}{Thôi thôi thiếp đã phụ chàng từ đây".}{催催妾㐌負払自低}			
+\qngnom{757}{Cạn lời phách tán hồn bay}{𣴓𠳒魄散魂𢒎}			
+\qngnom{758}{Một hơi lặng ngắt, đôi tay lạnh đồng}{𱥺唏𣼽汔堆𢬣冷銅}			
+\qngnom{759}{ Xuân huyên chợt tỉnh giấc nồng}{椿萱秩醒聀燶}			
+\qngnom{760}{Một nhà tấp nập kẻ trong người ngoài}{𱥺茄習納几𥪞𠊛外}			
+\qngnom{761}{Kẻ thang người thuốc bời bời}{几湯𠊛茦排排}			
+\qngnom{762}{Mới dầu cơn vựng, chưa phai giọt hồng}{買油干彙渚派湥紅}			
+\qngnom{763}{Hỏi sao ra sự lạ lùng}{𠳨牢𫥨事𨓐𨓡}			
+\qngnom{764}{Kiều càng nức nở mở không ra lời}{翹強𠽋𠴑𨷑空𫥨𠳒}			
+\qngnom{765}{Nỗi nàng Vân mới rỉ tai}{餒娘雲買𠯇𦖻}			
+\qngnom{766}{“Chiếc thoa này với tờ bồi ở đây}{隻釵尼貝詞賠於低}			
+\qngnom{767}{Này cha làm lỗi duyên mầy}{尼吒爫磊緣𡮠}			
+\qngnom{768}{Thôi thì nỗi ấy sau này đã em}{催時餒意𡢐尼㐌㛪}			
+\qngnom{769}{Vì ai rụng cải rơi kim}{爲埃用𦰦淶金}			
+\qngnom{770}{Để con bèo nổi mây chìm vì ai}{底𡥵䕯浽𩄲沉爲埃}			
+\qngnom{771}{Lời con dặn lại một hai}{𠳒𡥵吲吏𱥺𠄩}			
+\qngnom{772}{Dẫu mòn bia đá dám sai tấc vàng".}{酉𱱊碑跢監差𡬷鐄}			
+\qngnom{773}{Lạy thôi nàng mới rén chiềng}{𥛉催娘買練𠴔}			
+\qngnom{774}{"Nhờ cha trả được nghĩa chàng cho xuôi}{𢘾吒者特義払朱吹}			
+\qngnom{775}{Sá chi thân phận tôi đòi}{詫之身分碎𠾕}			
+\qngnom{776}{Dẫu rằng xương trắng quê người quản đâu".}{唒浪𩩫𤽸圭𠊛管兜}			
+\qngnom{777}{Xiết bao kể nỗi thảm sầu}{挈包計餒慘愁}			
+\qngnom{778}{Khắc canh đã giục thú lâu mấy hồi}{刻更㐌𠽖戍楼𱥯回}			
+\qngnom{779}{Kiệu hoa đâu đã đến ngoài}{轎花兜㐌旦外}			
+\qngnom{780}{Quản huyền đâu đã giục người sinh ly}{管絃兜㐌𠽖𠊛生離}			
+\qngnom{781}{Đau lòng kẻ ở người đi}{𤴬𢚸几於𠊛𠫾}			
+\qngnom{782}{Giọt rơi thấm đá tơ chia rũ tằm}{湥淶滲跢絲𢺹癒蚕}			
+\qngnom{783}{Trời hôm mây kéo tối rầm}{𡗶𣋚𩄲撟最霪}			
+\qngnom{784}{Dàu dàu ngọn cỏ đầm đầm cành sương}{油油𦰟𦹵潭潭梗霜}			
+\qngnom{785}{Rước dâu về đến trú phường}{逴妯𧗱旦駐坊}			
+\qngnom{786}{Tư bề xuân khoá một nàng ở trong}{𦊛皮春錁𱥺娘於𥪞}			
+\qngnom{787}{Ngập ngừng thẹn lục e hồng}{及𱐁𢢆綠𠲖紅}			
+\qngnom{788}{Nghĩ lòng lại xót xa lòng đòi phen}{𢪀𢚸吏㤕車𢚸𠾕番}			
+\qngnom{789}{Phẩm tiên rơi đến tay hèn}{品仙淶旦𢬣𠍦}			
+\qngnom{790}{Hoài công nắng giữ mưa gìn với ai}{𢙇功𣌝𡨹湄𢷹貝埃}			
+\qngnom{791}{Biết thân đến bước lạc loài}{別身旦𨀈洛類}			
+\qngnom{792}{Nhị đào thà bẻ cho người tình chung}{蕋桃他𢯏朱𠊛情鍾}			
+\qngnom{793}{Vì ai ngăn đón gió đông}{爲埃垠迍𫗄東}			
+\qngnom{794}{Thiệt lòng khi ở đau lòng khi đi}{舌𢚸欺於𤴬𢚸欺𠫾}			
+\qngnom{795}{Trùng phùng dầu hoạ có khi}{重逢油禍固欺}			
+\qngnom{796}{Thân này thôi có ra gì mà mong}{身尼催固𫥨咦麻懞}			
+\qngnom{797}{Đã sinh ra số long đong}{㐌生𫥨數竜冬}			
+\qngnom{798}{Còn mang lấy kiếp má hồng được sao}{群芒𥙩刧𦟐紅特牢}			
+\qngnom{799}{Trên yên sẵn có con dao}{𨕭㯊産固𡥵刀}			
+\qngnom{800}{Giấu cầm nàng đã gói vào chéo khăn}{𨁪扲娘㐌襘𠓨𧝨巾}			
+\qngnom{801}{Phòng khi nước đã đến chân}{防欺渃㐌旦蹎}			
+\qngnom{802}{Dao này thì liệu với thân sau này}{刀尼時料貝身𡢐尼}			
+\qngnom{803}{Đêm sầu một khắc một chầy}{𣈘愁𱥺刻𱥺迡}			
+\qngnom{804}{Bâng khuâng như tỉnh như say một mình}{氷傾如醒如醝𱥺命}			
+\qngnom{805}{Chẳng ngờ gã Mã Giám Sinh}{庄𪟽𡥚馬監生}			
+\qngnom{806}{Vẫn là một đứa phong tình đã quen}{刎𱺵𱥺𠀲風情㐌悁}			
+\qngnom{807}{Quá chơi lại gặp hồi đen}{過𨔈吏﨤回顛}			
+\qngnom{808}{Quen mui lại kiếm ăn miền nguyệt hoa}{悁𠿃吏劍咹沔月花}			
+\qngnom{809}{Lầu xanh có mụ Tú Bàì}{楼撑固𠋦秀𱙘}			
+\qngnom{810}{Làng chơi đã trở về già hết duyên}{廊𨔈㐌阻𧗱𦓅歇緣}			
+\qngnom{811}{Tình cờ chẳng hẹn mà nên}{情期拯𭉑麻𢧚}			
+\qngnom{812}{Mặt cưa mướp đắng đôi bên một phường}{𩈘鋸𦲾䔲堆边𱥺坊}			
+\qngnom{813}{Chung lưng mở một ngôi hàng}{終𦡟𨷑𱥺𡾵行}			
+\qngnom{814}{Quanh năm buôn phấn bán hương đã lề}{𨒺𢆥奔粉半香㐌例}			
+\qngnom{815}{Dạo tìm khắp chợ thì quê}{𨄹尋泣𢄂時圭}			
+\qngnom{816}{Giả danh hầu hạ dạy nghề ăn chơi}{假名侯下𠰺藝咹𨔈}			
+\qngnom{817}{Rủi may âu cũng sự trời}{𰦫𢆧歐拱事𡗶}			
+\qngnom{818}{Đoạn trường lại chọn mặt người vô duyên}{斷腸吏撰𩈘𠊛無緣}			
+\qngnom{819}{Xót nàng chút phận thuyền quyên}{㤕娘𡭧分婵娟}			
+\qngnom{820}{Cành hoa đem bán vào thuyền lái buôn}{梗花	\đem  半𠓨船俚奔}		
+\qngnom{821}{Mẹo lừa đã mắc vào khuôn}{卯𩢬㐌𢹇𠓨囷}			
+\qngnom{822}{Sính nghi rẻ giá, nghênh hôn sẵn ngày}{聘儀𥜤價迎婚産𣈗}			
+\qngnom{823}{Mừng thầm cờ đã đến tay}{𢜠󰠐旗㐌旦𢬣}			
+\qngnom{824}{Càng nhìn vẻ ngọc càng say khúc vàng}{強𥆾𨤔玉強醝曲鐄}			
+\qngnom{825}{Đã nên quốc sắc thiên hương}{㐌𢧚國色天香}			
+\qngnom{826}{Một cười này hẳn nghìn vàng chẳng ngoa}{𱥺唭尼罕𠦳鐄庄訛}			
+\qngnom{827}{Về đây nước trước bẻ hoa}{𧗱低渃𠓀𢯏花}			
+\qngnom{828}{Vương tôn quý khách ắt là đua nhau}{王孫貴客乙𱺵𢵋𠑬}			
+\qngnom{829}{Hẳn ba trăm lạng kém đâu}{罕𠀧𤾓兩劍兜}			
+\qngnom{830}{Cũng đà vừa vốn còn sau thì lời}{拱它皮本群𡢐時唎}			
+\qngnom{831}{Miếng ngon kề đến tận nơi}{𠰳唁掑旦羨坭}			
+\qngnom{832}{Vốn nhà cũng tiếc, của đời cũng tham}{本茄拱惜𧵑𠁀拱貪}			
+\qngnom{833}{Đào tiên đã bén tay phàm}{桃仙㐌𤊰𢬣凡}			
+\qngnom{834}{Thì vin cành quít cho cam sự đời}{時援梗𢵮朱甘事𠁀}			
+\qngnom{835}{Trong trần mấy mặt làng chơi}{𥪞塵𱥯𩈘廊𨔈}			
+\qngnom{836}{Chơi hoa đã dễ mấy người biết hoa}{𨔈花㐌易𱥯𠊛別花}			
+\qngnom{837}{Nước vỏ lựu, máu mào gà}{渃𤿭榴𧖱芼𪃴}			
+\qngnom{838}{Mượn màu chiêu tập lại là còn nguyên}{摱牟招集吏𱺵群原}			
+\qngnom{839}{Mập mờ đánh lận con đen}{𥄫𥊚打吝昆顛}			
+\qngnom{840}{Bao nhiêu cũng bấy nhiêu tiền mất chi}{包饒拱闭饒錢𠅎之}			
+\qngnom{841}{Mụ già hoặc có điều gì}{𠋦𦓅或固條咦}			
+\qngnom{842}{Liều công mất một buổi quỳ mà thôi}{料功𠅎𱥺𣇜跪麻催}			
+\qngnom{843}{Vả đây đường sá xa xôi}{𡲤低塘舍賒吹}			
+\qngnom{844}{Mà ta bất động nữa người sinh nghi}{麻些不動女𠊛生𪟽}			
+\qngnom{845}{Tiếc thay một đoá trà mi}{惜台𱥺朵茶蘼}			
+\qngnom{846}{Con ong đã mở đường đi lối về}{𡥵螉㐌𨷑塘𠫾𫮇𧗱}			
+\qngnom{847}{Một cơn mưa gió nặng nề}{𱥺干湄𫗄𱴸泥}			
+\qngnom{848}{Tiếc gì đến ngọc thương gì đến hương}{惜咦旦玉傷咦旦香}			
+\qngnom{849}{Đêm xuân một giấc mơ màng}{𣈘春𱥺聀𢠩忙}			
+\qngnom{850}{Đuốc hoa để đó mặc nàng nằm trơ}{𤒘花底妬默娘𦣰猪}			
+\qngnom{851}{Giọt riêng tầm tã tuôn mưa}{湥𥢅潯瀉𣻆湄}			
+\qngnom{852}{Phần căm nỗi khách phần nhơ nỗi mình}{份㤌餒客份洳餒命}			
+\qngnom{853}{Tuồng gì là giống hôi tanh}{從咦𱺵𥠭灰腥}			
+\qngnom{854}{Thân nghìn vàng để ô danh má hồng}{身𠦳鐄底污名𦟐紅}			
+\qngnom{855}{Thôi còn chi nữa mà mong}{催羣之女麻懞}			
+\qngnom{856}{Đời người thôi thế là xong một đời}{𠁀𠊛催世𱺵双𱥺𠁀}			
+\qngnom{857}{Giận duyên tủi phận bời bời}{恨緣𢣃分排排}			
+\qngnom{858}{Cầm dao nàng đã toan bài quyên sinh}{扲刀娘㐌算排捐生}			
+\qngnom{859}{Nghĩ đi nghĩ lại một mình}{𢪀𠫾𢪀吏𱥺命}			
+\qngnom{860}{Một tình thì chớ hai tình thì sao}{𱥺情時𠤆𠄩情時牢}			
+\qngnom{861}{Sau dù sinh sự thế nào}{𡢐油生事世芇}			
+\qngnom{862}{Truy nguyên chẳng khéo luỵ vào song thân}{追原拯矯累𠓨双親}			
+\qngnom{863}{Đánh liều âu cũng dạng dần}{打料歐拱樣寅}			
+\qngnom{864}{Kíp chầy thôi cũng một lần mà thôi}{急迡催拱𱥺吝麻催}			
+\qngnom{865}{Những là đo đắn ngược xuôi}{仍𱺵𢵋担虐吹}			
+\qngnom{866}{Tiếng gà nghe đã gáy sôi mái tường}{㗂𪃴𦖑㐌嘅𤉚𠃅墻}			
+\qngnom{867}{Lầu mai vừa rúc còi sương}{樓𣈕皮㗜𧥇霜}			
+\qngnom{868}{Mã sinh giục giã vội vàng ra đi}{馬生𠽖也倍傍𫥨𠫾}			
+\qngnom{869}{Đoạn trường thay lúc lâm kì}{断腸台𣅶臨岐}			
+\qngnom{870}{Vó câu khấp khểnh bánh xe gập ghềnh}{𨀒駒泣警𨋣車岌𡹡}			
+\qngnom{871}{Vừa ngoài mười dặm trường đình}{皮外𨑮𨤵長亭}			
+\qngnom{872}{Vương ông gánh tiệc tiễn hành đưa theo}{王翁挭席餞行迻蹺}			
+\qngnom{873}{Ngoài nhà chủ khách dặt dìu}{外茄主客逸迢}			
+\qngnom{874}{Trong nhà huyên với một Kiều ở trong}{𥪞茄萱貝𱥺翹於𥪞}			
+\qngnom{875}{Càng nhìn càng Ứa giọt hồng}{強𥆾強淤湥紅}			
+\qngnom{876}{Rỉ tai nàng mới giãi lòng thấp cao}{𠯇𦖻娘買𤉒𢚸湿高}			
+\qngnom{877}{"Hổ sinh ra phận thơ đào}{虎生𫥨分䜹桃}			
+\qngnom{878}{Công cha nghĩa mẹ kiếp nào trả xong}{功吒𱻊媄刧芇者双}			
+\qngnom{879}{Lỡ làng nước đục bụi trong}{女廊渃濁𣻃𤄯}			
+\qngnom{880}{Trăm năm để một tấm lòng từ đây}{𤾓𢆥底𱥺𬌓𢚸自低}			
+\qngnom{881}{Xem gương trong bấy nhiêu ngày}{䀡𦎛𥪞閉饒𣈗}			
+\qngnom{882}{Thân con chẳng khéo mắc tay bợm già}{身𡥵拯矯𢹇𢬣姂𦓅}			
+\qngnom{883}{Khi về bỏ vắng trong nhà}{欺𧗱補永𥪞茄}			
+\qngnom{884}{Khi vào dồi dắng khi ra vội vàng}{欺𠓨𣼭孕欺𫥨倍傍}			
+\qngnom{885}{Khi ăn khi nói lỡ làng}{欺咹欺呐女廊}			
+\qngnom{886}{Khi thầy khi tớ xem thường xem khinh}{欺柴欺伵䀡常䀡輕}			
+\qngnom{887}{Khác màu kẻ quý người thanh}{恪牟几貴𠊛清}			
+\qngnom{888}{Ngắm ra cho kỹ như hình con buôn}{𥋴𫥨朱技如形𡥵奔}			
+\qngnom{889}{Thôi con còn nói chi con}{催𡥵群呐之𡥵}			
+\qngnom{890}{Sống nhờ đất khách thác chôn quê người".}{𤯨𢘾坦客𣨰墫圭𠊛}			
+\qngnom{891}{Vương bà nghe bấy nhiêu lời}{王𱙘𦖑閉饒𠳒}			
+\qngnom{892}{Tiếng oan đã muốn vạch trời kêu lên}{㗂冤㐌悶拍𡗶呌𨖲}			
+\qngnom{893}{Vài tuần chưa cạn chén khuyên}{𠄽旬渚𣴓𡃹𡅳}			
+\qngnom{894}{Mé ngoài nghỉ đã giục liền ruổi đi}{𠃅外𱎢㐌𠽖連𲃲𠫾}			
+\qngnom{895}{Xót con lòng nặng chề chề}{㤕𡥵𢚸𱴸迡迡}			
+\qngnom{896}{Trước yên ông đã nằn nì thấp cao}{𠓀鞍翁㐌𱔪呢濕高}			
+\qngnom{897}{Chút thân yếu liễu thơ đào}{𡭧身要柳䜹桃}			
+\qngnom{898}{Cực nhà đến nỗi dấn vào tôi ngươi}{極茄旦餒𤄱𠓨碎󰎡}			
+\qngnom{899}{Từ đây góc bể bên trời}{自低𧣳𣷭边𡗶}			
+\qngnom{900}{Nắng mưa thui thủi quê người một thân}{𣌝湄退退圭𠊛𱥺身}			
+\qngnom{901}{Ngàn tầm nhờ bóng tùng quân}{𠦳尋𢘾𩃳松筠}			
+\qngnom{902}{Tuyết sương che trở cho thân cát đằng}{雪霜𩂏阻朱身葛藤}			
+\qngnom{903}{Cạn lời khách mới thưa rằng:}{𣴓𠳒客買䜹浪}			
+\qngnom{904}{“Buộc chân thôi cũng xích thằng nhiệm trao}{𫃚蹎催拱赤绳冉𢭂}			
+\qngnom{905}{Mai sau dù đến thế nào}{𣈕𡢐油旦世芇}			
+\qngnom{906}{Kìa gương nhật nguyệt nọ đao quỷ thần".}{箕𦎛日月怒刀鬼神}			
+\qngnom{907}{Đùng đùng gió giục mây vần}{同同𫗄𠽖𩄲運}			
+\qngnom{908}{Một xe trong cõi hồng trần như bay}{𱥺車𥪞𡎝紅塵如𢒎}			
+\qngnom{909}{Trông vời gạt lệ chia tay}{𬂙撝拔淚𢺹𢬣}			
+\qngnom{910}{Góc trời thăm thẳm đêm ngày đăm đăm}{𧣳𡗶瀋瀋𣈘𣈜㴷㴷}			
+\qngnom{911}{Nàng thì dặm khách xa xăm}{娘時𨤵客賒侵}			
+\qngnom{912}{Bạc phau cầu giá đen rầm ngàn mây}{泊𤽵梂𬰊顛霪岸𩄲}			
+\qngnom{913}{Vi lau san sát hơi may}{葦𦰤察察唏枚}			
+\qngnom{914}{Một trời thu để riêng ai một người}{𱥺𡗶秋底𥢅埃𱥺𠊛}			
+\qngnom{915}{Dặm khuya ngất tạnh mù khơi}{𨤵𣅘𩁶凈𩂟𣾺}			
+\qngnom{916}{Thấy trăng mà thẹn những lời non sông}{𧡊𦝄麻𢢆仍𠳒𡽫滝}			
+\qngnom{917}{Rừng thu rỗ biếc ố hồng}{棱秋𤻼碧癋紅}			
+\qngnom{918}{Rừng thu rỗ biếc ố hồng}{棱秋𤻼碧癋紅}			
+\qngnom{919}{Những là lạ nước lạ non}{仍𱺵𨓐渃𨓐𡽫}			
+\qngnom{920}{Lâm Tri vừa một tháng tròn tới nơi}{臨淄皮𱥺𣎃𡃋細坭}			
+\qngnom{921}{Xe châu dừng bánh cửa ngoài}{車珠仃𨋣𲈾外}			
+\qngnom{922}{Rèm trong đã thấy một người bước ra}{簾𥪞㐌𧡊𱥺𠊛𨀈𫥨}			
+\qngnom{923}{Thoạt trông nhờn nhợt màu da}{脱𬂙󰣦辣牟䏧}			
+\qngnom{924}{Ăn chi cao lớn đẫy đà làm sao}{咹之高𢀲悌它爫牢}			
+\qngnom{925}{Trước xe bả lả han chào}{𠓀車把呂𠻃嘲}			
+\qngnom{926}{Vâng lời nàng mới bước vào tận nơi}{𠳐𠳒娘買𨀈𠓨羨坭}			
+\qngnom{927}{Bên thì mấy ả mày ngài}{边時𱥯婀眉𧍋}			
+\qngnom{928}{Bên thì ngồi bốn năm người làng chơi}{边時𡎦𦊚𠄼𠊛廊𨔈}			
+\qngnom{929}{Giữa thì hương án hẳn hoi}{𡧲時香案罕灰}			
+\qngnom{930}{Trên treo một tượng trắng đôi lông mày}{𨕭撩𱥺像𤽸堆𣯡眉}			
+\qngnom{931}{Lầu xanh quen lối xưa nay}{樓撑悁𡓃𠸗𫢩}			
+\qngnom{932}{Nghề này thì lấy ông này tiên sư}{藝尼時𥙩翁尼先師}			
+\qngnom{933}{Hương hoa hôm sớm phụng thờ}{香花𣋚𣋽奉蜍}			
+\qngnom{934}{Cô nào xấu vía có thưa mối hàng}{姑芇醜𡳺固踈䋦行}			
+\qngnom{935}{Cổi xiêm lột áo chán chường}{𢶒襜律襖𱟎悜}			
+\qngnom{936}{Trước bàn sẽ nguyện mảnh hương lầm rầm}{𠓀盘仕願𤗖香啉嗂}			
+\qngnom{937}{Đổi hoa lót xuống chiếu nằm}{𢬭花𢯰𫴋詔𦣰}			
+\qngnom{938}{Bướm đi ong lại ầm ầm tứ vi}{𧊉𠫾螉來喑喑四圍}			
+\qngnom{939}{Kiều còn ngơ ngẩn biết chi}{翹羣魚謹別之}			
+\qngnom{940}{Cứ lời lạy xuống mụ thì khấn ngay}{據𠳒𥛉𫴋𠋦時𭝫𣦍}			
+\qngnom{941}{“Mở hàng buôn bán cho may}{𨷑行奔半朱枚}			
+\qngnom{942}{Đêm đêm Hàn thực ngày ngày Nguyên tiêu}{𣈘𣈘寒食𣈗𣈗元宵}			
+\qngnom{943}{Muôn nghìn người thấy cũng yêu}{𬮙𠦳𠊛𧡊拱夭}			
+\qngnom{944}{Xôn xao anh yến dập dìu trúc mai}{𠮿嗃鸚燕習妙竹梅}			
+\qngnom{945}{Tin nhạn vượt lá thư bài}{信雁𢵼𦲿踈排}			
+\qngnom{946}{Đưa người cửa trước rước người cửa sau".}{迻𠊛𲈾𠓀逴𠊛𲈾𡢐}			
+\qngnom{947}{Lạ tai nghe chửa biết đâu}{𨓐𦖻𦖑渚別兜}			
+\qngnom{948}{Xem tình ra cũng những màu dở dang}{䀡情𫥨拱仍牟𱠎揚}			
+\qngnom{949}{Lễ xong hương hoả từ đường}{礼双香火祠堂}			
+\qngnom{950}{Tú Bà vắt vẻo lên giường ngồi ngay}{秀𱙘𢪱𣷴𨖲床𡓮𣦍}			
+\qngnom{951}{Dạy rằng: "Con lạy mẹ đây}{𠰺浪𡥵𥛉媄低}			
+\qngnom{952}{Lạy rồi sang lạy cậu mày bên kia".}{𥛉耒𨖅𥛉舅𫵇边箕}			
+\qngnom{953}{Nàng rằng: "Phải bước lưu ly}{娘浪沛𨀈流離}			
+\qngnom{954}{Phận hèn vâng đã cam bề tiểu tinh}{分𠍦𠳐㐌甘皮小星}			
+\qngnom{955}{Điều đâu lấy yến làm anh}{條兜𥙩燕爫鸚}			
+\qngnom{956}{Ngây thơ chẳng biết là danh phận gì}{𬏝踈拯別𱺵名分咦}			
+\qngnom{957}{Đủ điều nạp thái vu quy}{𲄋條納采于歸}			
+\qngnom{958}{Đã khi chung chạ lại khi đứng ngồi}{㐌欺終乍吏欺𥪸𡓮}			
+\qngnom{959}{Giờ ra thay bậc đổi ngôi}{𣇞𫥨𠊝堛𢬭𡾵}			
+\qngnom{960}{Dám xin gửi lại một lời cho minh".}{監吀𠳚吏𱥺𠳒朱明}			
+\qngnom{961}{Mụ nghe nàng nói hay tình}{𠋦𦖑娘呐𫨩情}			
+\qngnom{962}{Bấy giờ mới nổi tam bành mụ lên}{閉𣇞買浽三彭𠋦𨖲}			
+\qngnom{963}{"Này này sự đã quả nhiên}{尼尼事㐌果然}			
+\qngnom{964}{Thôi đà cướp sống chồng min đi rồi}{催它刧𤯨𫯳㒙𠫾耒}			
+\qngnom{965}{Bảo rằng đi dạo lấy người}{𠶓浪𠫾𨄹𥙩𠊛}			
+\qngnom{966}{Đem về rước khách kiếm lời mà ăn}{𧗱	\đem   𧗱逴客劍利麻咹}		
+\qngnom{967}{Tuồng vô sỉ ở bất nhân}{傱無恥於不仁}			
+\qngnom{968}{Buồn mình trước đã tần mần thử chơi}{𢞂命𠓀㐌秦緡此𨔈}			
+\qngnom{969}{Màu hồ đã mất đi rồi}{牟糊㐌𠅎𠫾耒}			
+\qngnom{970}{Thôi thôi vốn liếng đi đời nhà ma}{催催本另𠫾𠁀茄魔}			
+\qngnom{971}{Con kia đã bán cho ta}{𡥵箕㐌半朱些}			
+\qngnom{972}{Vào nhà phải cứ phép nhà tao đây}{𠓨茄沛據法茄𠋺低}			
+\qngnom{973}{Lão kia có trở bài bây}{老箕固阻排𠾦}			
+\qngnom{974}{Chẳng văng vào mặt mà mày đành nghe}{拯挷𠓨𩈘麻𡮠仃𦖑}			
+\qngnom{975}{Cớ sao chịu tốt một bề}{據牢𠹾卒𱥺皮}			
+\qngnom{976}{Gái tơ mà đã ngứa nghề sớm sao}{𡛔絲麻㐌𤻭藝𣋽牢}			
+\qngnom{977}{Phải làm cho biết phép tao".}{沛爫朱別法𠋺}			
+\qngnom{978}{Giật bì tiên rắp sấn vào ra tay}{秩皮鞭拉趂𠓨𫥨𢬣}			
+\qngnom{979}{Nàng rằng: "Trời thẳm đất dày}{娘浪𡗶瀋坦𠫅}			
+\qngnom{980}{Thân này đã bỏ những ngày ra đi}{身尼㐌補仍𣈗𫥨𠫾}			
+\qngnom{981}{Thôi Thôi còn có tiếc gì”.}{催催群固惜之}			
+\qngnom{982}{Sẵn dao tay áo tức thì giở ra}{産刀𢬣襖即時𱠎𫥨}			
+\qngnom{983}{Sợ gan nát ngọc liều hoa}{𢜝肝涅玉料花}			
+\qngnom{984}{Mụ còn nhìn mặt nàng đà quá tay}{𠋦群𥆾𩈘娘它過𢬣}			
+\qngnom{985}{Thương ôi tài sắc bực này}{傷喂才色堛尼}			
+\qngnom{986}{Một dao oan nghiệt dứt dây phong trần}{𱥺刀冤孽𢴑𦀊風塵}			
+\qngnom{987}{Nỗi oan lở vỡ xa gần}{餒冤𥓅𥑁賒𧵆}			
+\qngnom{988}{Trong nhà người chặt một lần như nen}{𥪞茄𠊛質𱥺吝如𢬧}			
+\qngnom{989}{Nàng thì bằn bặt giấc tiên}{娘時弼弼聀仙}			
+\qngnom{990}{Mụ thì cầm cập mặt nhìn hồn bay}{𠋦時岌岌𩈘𥆾魂𢒎}			
+\qngnom{991}{Vực nàng vào chốn hiên tây}{域娘𠓨准軒西}			
+\qngnom{992}{Cắt người coi sóc chạy thầy thuốc men}{割𠊛𥋳朔𬦳柴茦𧅬}			
+\qngnom{993}{Nào hay chưa hết trần duyên}{芇𫨩渚歇塵緣}			
+\qngnom{994}{Trong mê đã thấy Đạm Tiên rõ ràng}{𥪞迷㐌𧡊淡仙𤑟𤉜}			
+\qngnom{995}{Bảo rằng: “Nhân quả dở dang}{𠶓浪因果𱠎揚}			
+\qngnom{996}{Đã toan trốn nợ đoạn trường được sao}{㐌算遁𡢻断腸特牢}			
+\qngnom{997}{Số còn nặng nghiệp má đào}{數群𱴸業𦟐桃}			
+\qngnom{998}{Người dù muốn lánh trời nào đã cho}{𠊛油闷另𡗶芇㐌朱}			
+\qngnom{999}{Hãy xin trọn kiếp liễu bồ}{唉吀撰刧柳蒲}			
+\qngnom{1000}{Sông Tiền Đường sẽ hẹn hò về sau".}{滝錢塘仕限㗅𧗱𡢐}		
+\qngnom{1001}{Thuốc thang suốt một ngày thâu}{茦湯𠁸𱥺𣈗輸}		
+\qngnom{1002}{Giấc mê nghe đã dàu dàu vừa tan}{聀迷𦖑㐌油油皮散}		
+\qngnom{1003}{Tú Bà trực sẵn bên màn}{秀𱙘直産边幔}		
+\qngnom{1004}{Dịu lời khuyên giải mơn man gỡ lần}{妙𠳒𡅳解緡蛮攑吝}		
+\qngnom{1005}{"Một người dễ có mấy thân}{𱥺𠊚易固𱥯身}		
+\qngnom{1006}{Hoa xuân đương chiếng ngày xuân còn dài}{花春當𦭒𣈗春群𨱽}		
+\qngnom{1007}{Cũng là nhỡ một nhầm hai}{拱𱺵汝𱥺𢗖𠄩}		
+\qngnom{1008}{Đá vàng chi nỡ ép nài mưa mây}{跢鐄之𡝖押奈湄𩄲}		
+\qngnom{1009}{Lỡ chân đã trót vào đây}{呂蹎卒㐌𠓨低}		
+\qngnom{1010}{Khoá buồng xuân để đợi ngày đào non}{錁𢩣春底待𣈗桃𡽫}		
+\qngnom{1011}{Người còn thì của hãy còn}{𠊛群時𧵑唉群}		
+\qngnom{1012}{Tìm nơi xứng đáng là con cái nhà}{尋坭稱當𱺵𡥵蓋茄}		
+\qngnom{1013}{Làm chi tội báo oan gia}{爫之罪報冤家}		
+\qngnom{1014}{Thiệt mình mà hại đến ta hay gì".}{舌命麻害旦些𫨩咦}		
+\qngnom{1015}{Kề tai mấy nỗi nằn nì}{掑𦖻𱥯餒鑔呢}		
+\qngnom{1016}{Nàng nghe dường cũng thị phi rạch ròi}{娘𦖑羕拱是非攊𢬗}		
+\qngnom{1017}{Vả suy thần mộng mấy lời}{𡲤推神夢𱥯𠳒}		
+\qngnom{1018}{Túc nhân âu cũng có trời ở trong}{夙因歐拱固𡗶於𥪞}		
+\qngnom{1019}{Kiếp này nợ trả chưa xong}{刧尼𡢻者渚双}		
+\qngnom{1020}{Làm chi lại một nợ chồng kiếp sau}{爫之吏𱥺𡢻󰣆刧𡢐}		
+\qngnom{1021}{Lặng nghe ngẫm nghĩ gót đầu}{朗𦖑𡄎𢪀𨃴頭}		
+\qngnom{1022}{Thưa rằng: "Ai có muốn đâu thế này}{𠽔浪埃固闷兜世尼}		
+\qngnom{1023}{Được như lời thế là may}{特如𠳒世𱺵枚}		
+\qngnom{1024}{Hẳn rằng mai có như rày cho chăng}{罕浪𣈕固如𣈙朱庒}		
+\qngnom{1025}{Sợ khi ong bướm đãi đằng}{𢜝欺螉𧊉代騰}		
+\qngnom{1026}{Đến điều sống đục sao bằng thác trong".}{旦條𤯨濁牢朋𣨰𤄯}		
+\qngnom{1027}{Mụ rằng con hãy thong dong}{𠋦浪𡥵唉從容}		
+\qngnom{1028}{Phải điều lòng lại đổi lòng mà chơi}{沛條𢚸吏𢬭𢚸麻𨔈}		
+\qngnom{1029}{Mai sau ở chẳng như lời}{𣈕𡢐於拯如𠳒}		
+\qngnom{1030}{Trên đầu có bóng mặt trời sáng soi}{𨕭頭固𩃳𩈘𡗶創𤐝}		
+\qngnom{1031}{Thấy lời quyết đoán hẳn hoi}{𧡊𠳒決断罕灰}		
+\qngnom{1032}{Đành lòng nàng mới sẽ nguôi nguôi dần}{仃𢚸娘買仕𢢯𢢯寅}		
+\qngnom{1033}{Trước lầu Ngưng Bích khoá xuân}{𠓀樓凝碧錁春}		
+\qngnom{1034}{Vẻ non xa tấm trăng gần ở chung}{𨤔𡽫賒𬌓𦝄𧵆於終}		
+\qngnom{1035}{Bốn bề bát ngát vời trông}{𦊚皮八咯撝𬂙}		
+\qngnom{1036}{Cát vàng cồn nọ bụi hồng dặm kia}{洁鐄𡑱怒𣻃紅𨤮箕}		
+\qngnom{1037}{Bẽ bàng mây sớm đèn khuya}{𢜢㥬𩄲𣋽畑𣅙}		
+\qngnom{1038}{Nửa tình nửa cảnh như chia tấm lòng}{姅情姅景如𢺺𬌓𢚸}		
+\qngnom{1039}{Tưởng người dưới nguyệt chén đồng}{想𠊛𤲂月𡃹同}		
+\qngnom{1040}{Tin sương luống hãy rày mong mai chờ}{𱓞霜𨻫唉𣈙懞𣈕除}		
+\qngnom{1041}{Bên trời góc bể bơ vơ}{边𡗶𧣳𣷭巴為}		
+\qngnom{1042}{Tấm son gột đến bao giờ cho phai}{𬌓𣘈滑旦包𣇞朱派}		
+\qngnom{1043}{Xót người tựa cửa hôm mai}{㤕𠊛𢭸𲈾𣋚𣈕}		
+\qngnom{1044}{Quạt nồng đắp lạnh những ai đó giờ}{𦑗燶塔冷仍埃妬𣇞}		
+\qngnom{1045}{Sân Lai cách mấy nắng mưa}{𡑝萊隔𱥯𣌝湄}		
+\qngnom{1046}{Có khi gốc tử đã vừa người ôm}{固欺㭲梓㐌皮𠊛揞}		
+\qngnom{1047}{Buồn trông cửa bể gần hôm}{𢞂𬂙𲈾𣷭𧵆𣋚}		
+\qngnom{1048}{Thuyền ai thấp thoáng cánh buồm xa xa}{船埃濕倘𦑃帆賒賒}		
+\qngnom{1049}{Buồn trông ngọn nước mới sa}{𢞂𬂙𦰟渃買沙}		
+\qngnom{1050}{Hoa trôi man mác biết là về đâu}{花㵢蛮漠別𱺵𧗱兜}		
+\qngnom{1051}{Buồn trông cỏ nội dàu dàu}{𢞂𬂙𦹵内油油}		
+\qngnom{1052}{Chân mây mặt đất một màu xanh xanh}{蹎𩄲𩈘坦𱥺牟撑撑}		
+\qngnom{1053}{Buồn trông gió cuốn mặt duềnh}{𢞂𬂙𫗄捲𩈘溋}		
+\qngnom{1054}{Ầm thùng tiếng sóng kêu quanh ghế ngồi}{喑㗰㗂㳥呌𨒺槣𡓮}		
+\qngnom{1055}{Chung quanh những nước non người}{終𨒺仍渃𡽫𠊛}		
+\qngnom{1056}{Đau lòng lưu lạc nên vài bốn câu}{𤴬𢚸流落𢧚𠄽𦊚勾}		
+\qngnom{1057}{Tần ngần đứng rủ rèm châu}{秦垠𥪸𢷀簾珠}		
+\qngnom{1058}{Cách tường nghe có tiếng đâu hoạ vần}{隔墻𦖑固㗂兜和韻}		
+\qngnom{1059}{Một chàng vừa trạc thanh xuân}{𱥺払皮擢青春}		
+\qngnom{1060}{Hình dung chải chuốt áo khăn gọn gàng}{形容扯淬襖巾袞強}		
+\qngnom{1061}{Nghĩ rằng cũng mạch thư hương}{𢪀浪拱脉書香}		
+\qngnom{1062}{Hỏi ra mới biết rằng chàng Sở Khanh}{𠳨𫥨買別浪払楚卿}		
+\qngnom{1063}{Bóng nga thấp thoáng dưới mành}{𩃳娥濕倘𤲂萌}		
+\qngnom{1064}{Trông nàng, chàng cũng ra tình chơi vơi}{𬂙娘払拱𫥨情𨔈潙}		
+\qngnom{1065}{"Than ôi sắc nước hương trời}{嘆喂色渃香𡗶}		
+\qngnom{1066}{Tiếc cho đâu bỗng lạc loài đến đây}{惜朱兜俸落類旦低}		
+\qngnom{1067}{Giá đành trong nguyệt trên mây}{價仃𥪞月𨕭𩄲}		
+\qngnom{1068}{Hoa sao hoa khéo đoạ đày bấy hoa}{花牢花窖墮苔閉花}		
+\qngnom{1069}{Tức gan riêng giận trời già}{息肝𥢅恨𡗶𦓅}		
+\qngnom{1070}{Lòng này ai tỏ cho ta hỡi lòng}{𢚸尼埃𤍊朱些唉𢚸}		
+\qngnom{1071}{Thuyền quyên ví biết anh hùng}{婵娟啻別英䧺}		
+\qngnom{1072}{Ra tay tháo cũi sổ lồng như chơi".}{𫥨𢬣操櫃數籠如𨔈}		
+\qngnom{1073}{Song thu nửa khép cánh ngoài}{窻秋姅怯𦑃外}		
+\qngnom{1074}{Tai còn đồng vọng mấy lời sắt đinh}{𦖻群同望𱥯𠳒鉄釘}		
+\qngnom{1075}{Nghĩ người thôi lại nghĩ mình}{𢪀𠊛催吏𢪀命}		
+\qngnom{1076}{Cám lòng chua xót nhạt tình chơ vơ}{感𢚸咮悴𤁕情猪爲}		
+\qngnom{1077}{Những là lần lữa nắng mưa}{仍𱺵吝呂𣌝湄}		
+\qngnom{1078}{Kiếp phong trần biết bao giờ là thôi}{刧風塵別包𣇞𱺵催}		
+\qngnom{1079}{Đánh liều nhắn một hai lời}{打料𠴍𱥺𠄩𠳒}		
+\qngnom{1080}{Nhờ tay tế độ vớt người trầm luân}{𢘾𢬣濟度𢵼𠊛沉淪}		
+\qngnom{1081}{Mảnh tiên kể hết xa gần}{𤗖箋計歇賒𧵆}		
+\qngnom{1082}{Nỗi nhà báo đáp nỗi thân lạc loài}{餒茄报答餒身落類}		
+\qngnom{1083}{Tan sương vừa rạng ngày mai}{散霜皮𤏬𣈗𣈕}		
+\qngnom{1084}{Tiện hồng nàng mới nhắn lời gửi sang}{便鴻娘買𠴍𠳒𠳚𨖅}		
+\qngnom{1085}{Trời tây lãng đãng bóng vàng}{𡗶西朗蕩𩃳鐄}		
+\qngnom{1086}{Phục thư đã thấy tin chàng đến nơi}{復書㐌𧡊信払旦坭}		
+\qngnom{1087}{Mở xem một bức tiên mai}{𨷑䀡𱥺幅箋梅}		
+\qngnom{1088}{Rành rành tích việt có hai chữ đề}{伶伶昔越固𠄩𡨸題}		
+\qngnom{1089}{Lấy trong ý tứ mà suy}{𥙩𥪞意思麻推}		
+\qngnom{1090}{Ngày hai mươi mốt tuất thì phải chăng}{𣈗𠄩𨑮𱥺戌時沛庄}		
+\qngnom{1091}{Chim hôm thoi thót về rừng}{𪀄𣋚𨮑𭊕𧗱棱}		
+\qngnom{1092}{Giá trà mi đã ngậm trăng nửa vành}{架茶𧃲㐌吟𦝄姅鑅}		
+\qngnom{1093}{Tường đông lay động bóng cành}{墻東𢯦動𩃳梗}		
+\qngnom{1094}{Rẽ song đã thấy Sở Khanh bước vào}{𢩽窻㐌𧡊楚卿𨀈𠓨}		
+\qngnom{1095}{Sượng sùng đánh dạn ra chào}{𠶤𠼾打惮𫥨嘲}		
+\qngnom{1096}{Lạy thôi nàng mới rỉ trao ân cần}{𥛉催娘買𠯇𢭂殷勤}		
+\qngnom{1097}{Rằng: "Tôi bèo bọt chút thân}{浪碎䕯渤𡭧身}		
+\qngnom{1098}{Lạc đàn mang lấy nợ nần yến anh}{落弹忙𥙩𡢻㨢燕𲍣}		
+\qngnom{1099}{Dám nhờ cốt nhục tử sinh}{監𢘾骨肉死生}		
+\qngnom{1100}{Còn nhiều kết cỏ ngậm vành về sau".}{群𡗉結𦹵吟鑅𧗱𡢐}		
+\qngnom{1101}{Lặng nghe tẩm ngẩm gật đầu}{朗𦖑唚𡄎𩠓頭}		
+\qngnom{1102}{“Ta đây phải mượn ai đâu mà rằng}{些低沛摱埃兜麻浪}		
+\qngnom{1103}{Nàng đà biết đến ta chăng}{娘它別旦些庄}		
+\qngnom{1104}{Bể trầm luân lấp cho bằng mới thôi".}{𣷭沉淪拉朱平買催}		
+\qngnom{1105}{Nàng rằng muôn sự ơn người}{娘浪𬮙事恩𠊛}		
+\qngnom{1106}{Thế nào xin quyết một bài cho xong}{世芇吀決𱥺排朱双}		
+\qngnom{1107}{Rằng: "Ta có ngựa truy phong}{浪些固馭追風}		
+\qngnom{1108}{Có tên dưới trướng vốn dòng kiện nhi}{固𠸜𤲂帳本𣳔健兒}		
+\qngnom{1109}{Thừa cơ lẻn bước ra đi}{乘機𨇍𨀈𫥨𠫾}		
+\qngnom{1110}{Ba mươi sáu chước chước gì là hơn}{𠀧𨑮𦒹斫斫之𱺵欣}		
+\qngnom{1111}{Dầu khi gió kép mưa đơn}{油欺𫗄急湄单}		
+\qngnom{1112}{Có ta đây cũng chẳng cơn cớ gì".}{固些低拱庄干據咦}		
+\qngnom{1113}{Nghe lời nàng đã sinh nghi}{𦖑𠳒娘㐌生疑}		
+\qngnom{1114}{Song đà quá đỗi quản gì được thân}{双它過𡑖管咦特身}		
+\qngnom{1115}{Cũng liều nhắm mắt đưa chân}{拱料𥃱𬑉迻蹎}		
+\qngnom{1116}{Mà xem con tạo xoay vần đến đâu}{麻䀡𡥵造𡏦運旦兜}		
+\qngnom{1117}{Cùng nhau lẻn bước xuống lầu}{共𠑬𨇍𨀈𫴋樓}		
+\qngnom{1118}{Song song ngựa trước ngựa sau một đoàn}{双双馭𠓀馭𡢐𱥺團}		
+\qngnom{1119}{Đêm thu khắc vợi canh tàn}{𣈘秋刻渭更殘}		
+\qngnom{1120}{Gió rừng trút lá trăng ngàn ngậm gương}{𫗄棱拙𦲿𦝄岸唅𦎛}		
+\qngnom{1121}{Lối mòn lướt mướt hơi sương}{𫮇𱱊冽沫唏霜}		
+\qngnom{1122}{Lòng quê đi một bước đường một đau}{𢚸圭𠫾𱥺𨀈塘𱥺𤴬}		
+\qngnom{1123}{Tiếng gà xao xác gáy mau}{㗂𬷤嗃𠳗嘅毛}		
+\qngnom{1124}{Tiếng người đâu đã mé sau dậy dàng}{㗂𠊛兜㐌𠃅𡢐𠰺𠲞}		
+\qngnom{1125}{Nàng càng thổn thức gan vàng}{娘強忖式肝鐄}		
+\qngnom{1126}{Sở Khanh đã trẽ dây cương lối nào}{楚卿㐌𢶾𦀊綱𫮇芇}		
+\qngnom{1127}{Một mình khôn biết làm sao}{𱥺命坤別爫牢}		
+\qngnom{1128}{Dặm rừng bước thấp bước cao hãi hùng}{𨤵棱𨀈𥰊𨀈高駭雄}		
+\qngnom{1129}{Hoá nhi thiệt có nỡ lòng}{化兒舌固𡝖𢚸}		
+\qngnom{1130}{Làm chi giày tía vò hồng lắm nao}{爫之𨃐紫紆紅𡗋㝹}		
+\qngnom{1131}{Một đoàn đổ đến trước sau}{𱥺團睹旦𠓀𡢐}		
+\qngnom{1132}{Vuốt đâu xuống đất, cánh đâu lên trời}{𤔯兜𫴋坦𦑃兜𨖲𡗶}		
+\qngnom{1133}{Tú Bà tốc thẳng đến nơi}{秀𱙘速倘旦坭}		
+\qngnom{1134}{Hăm hăm áp điệu một hơi lại nhà}{歆歆押調𱥺唏吏茄}		
+\qngnom{1135}{Hung hăng chẳng hỏi chẳng tra}{凶興庄𠳨庄查}		
+\qngnom{1136}{Đang tay vùi liễu dập hoa tơi bời}{當𢬣𱠩柳拉花哉排}		
+\qngnom{1137}{Thịt da ai cũng là người}{䏦䏧埃拱𱺵𠊛}		
+\qngnom{1138}{Lòng nào hồng rụng thắm rời chẳng đau}{𢚸芇紅用𧺀移庄𤴬}		
+\qngnom{1139}{Hết lời thú phục khẩn cầu}{歇𠳒首服懇求}		
+\qngnom{1140}{Uốn lưng thịt đổ cất đầu máu sa}{捥𦡟䏦睹拮頭𧖱沙}		
+\qngnom{1141}{Rằng: "Tôi chút phận đàn bà}{浪碎𡭧分弹𱙘}		
+\qngnom{1142}{Nước non lìa cửa lìa nhà đến đây}{渃𡽫離𲈾離茄旦低}		
+\qngnom{1143}{Bây giờ sống thác ở tay}{悲𣇞𤯨𣨰於𢬣}		
+\qngnom{1144}{Thân này đã đến thế này thì thôi}{身尼㐌旦世尼時催}		
+\qngnom{1145}{Nhưng tôi có sá chi tôi}{仍碎固詫之碎}		
+\qngnom{1146}{Phận tôi đành vậy vốn người để đâu}{分碎仃丕本𠊛底兜}		
+\qngnom{1147}{Thân lươn bao quản lấm đầu}{身𧐖包管壈頭}		
+\qngnom{1148}{Chút lòng trinh bạch từ sau cũng chừa".}{𡭧𢚸貞白自𡢐拱除}		
+\qngnom{1149}{Được lời mụ mới tuỳ cơ}{特𠳒𠋦買隨機}		
+\qngnom{1150}{Bắt người bảo lãnh làm tờ cung chiêu}{扒𠊛保領爫詞供招}		
+\qngnom{1151}{Bày vai có ả Mã Kiều}{排𦠘固妸馬嬌}		
+\qngnom{1152}{Xót nàng ra mới đánh liều chịu đoan}{㤕娘𫥨買打料𠹾端}		
+\qngnom{1153}{Mụ càng kể nhặt kể khoan}{𠋦強計日計寬}		
+\qngnom{1154}{Đón rào đến mực nồng nàn mới tha}{迍樔旦墨燶𪹰買他}		
+\qngnom{1155}{Vực nàng vào nghỉ trong nhà}{域娘𠓨𠉝𥪞茄}		
+\qngnom{1156}{Mã Kiều lại ngỏ ý ra dặn lời}{馬嬌吏吘意𫥨吲𠳒}		
+\qngnom{1157}{"Thôi đà mắc lận thì thôi}{催它𢹇吝時催}		
+\qngnom{1158}{Đi đâu chẳng biết con người Sở Khanh}{𠫾兜拯別𡥵𠊛楚卿}		
+\qngnom{1159}{Bạc tình nổi tiếng lầu xanh}{薄情浽㗂樓撑}		
+\qngnom{1160}{Một tay chôn biết mấy cành phù dung}{𱥺𢬣墫別𱥯梗芙蓉}		
+\qngnom{1161}{Đà đao sắp sẵn chước dùng}{拖刀拉産斫用}		
+\qngnom{1162}{Lạ gì một cốt một đồng xưa nay}{𨓐咦𱥺骨𱥺僮初𫢩}		
+\qngnom{1163}{Có ba mươi lạng trao tay}{固𠀧𨑮兩𢭂𢬣}		
+\qngnom{1164}{Không dưng chi có chuyện này trò kia}{空仍之固傳尼𠻀箕}		
+\qngnom{1165}{Rồi ra trở mặt tức thì}{耒𫥨阻𩈘即時}		
+\qngnom{1166}{Bớt lời liệu chớ sân si thiệt đời".}{扒𠳒料𠤆嗔知舌𠁀}		
+\qngnom{1167}{Nàng rằng: "Thề thốt nặng lời}{娘浪誓説𥘀𠳒}		
+\qngnom{1168}{Có đâu mà lại ra người hiểm sâu".}{固兜麻吏𫥨𠊛險溇}		
+\qngnom{1169}{Còn đương suy trước nghĩ sau}{群當推𠓀𢪀𡢐}		
+\qngnom{1170}{Mặt mo đã thấy ở đâu dẫn vào}{𩈘𥀳㐌𧡊於兜引𠓨}		
+\qngnom{1171}{Sở Khanh lên tiếng rêu rao}{楚卿𨖲㗂嘹咬}		
+\qngnom{1172}{Rằng: "Nghe mới có con nào ở đây}{浪𦖑買固𡥵芇於低}		
+\qngnom{1173}{Phao cho quyến gió rủ mây}{拋朱眷𫗄𫫵𩄲}		
+\qngnom{1174}{Hãy xem có biết mặt này là ai”.}{唉䀡固別𩈘尼𱺵埃}		
+\qngnom{1175}{Nàng rằng: "Thôi thế thì thôi}{娘浪催世時催}		
+\qngnom{1176}{Rằng không thì cũng vâng lời rằng không".}{浪空時拱𠳐𠳒浪空}		
+\qngnom{1177}{Sở Khanh quát mắng đùng đùng}{楚卿𠸓𠻵同同}		
+\qngnom{1178}{Bước vào vừa rắp thị hùng ra tay}{𨀈𠓨皮拉恃雄𫥨𢬣}		
+\qngnom{1179}{Nàng rằng: "Trời nhé có hay}{娘浪𡗶𠰚固𫨩}		
+\qngnom{1180}{Quyến anh rủ yến sự này tại ai}{眷𲍣𫫵燕事尼在埃}		
+\qngnom{1181}{Phỉnh người dẩy xuống giếng khơi}{𠶏𠊛𢩽𫴋汫𣾺}		
+\qngnom{1182}{Nói rồi rồi lại ăn lời được ngay}{呐耒耒吏咹𠳒特𣦍}		
+\qngnom{1183}{Còn tiên “tích việt” ở tay}{群箋昔越於𢬣}		
+\qngnom{1184}{Rõ ràng mặt ấy mặt này chớ ai".}{𤑟𤉜𩈘意𩈘尼𠤆埃}		
+\qngnom{1185}{Lời ngay đông mặt trong ngoài}{𠳒𣦍冬𩈘𥪞外}		
+\qngnom{1186}{Kẻ chê bất nghĩa người cười vô lương}{几吱不義𠊛唭無良}		
+\qngnom{1187}{Phụ tình án đã rõ ràng}{負情案㐌𤑟𤉜}		
+\qngnom{1188}{Dơ tuồng nghỉ mới kiếm đường tháo lui}{𬉣傱𱎢買劍塘操𨆢}		
+\qngnom{1189}{Buồng riêng riêng những sụt sùi}{𢩣𥢅𥢅仍湥洡}		
+\qngnom{1190}{Nghĩ thân mà lại ngậm ngùi cho thân}{𢪀身麻吏吟𠿯朱身}		
+\qngnom{1191}{Tiếc thay trong giá trắng ngần}{惜台𤄯𬰊𤽸銀}		
+\qngnom{1192}{Đến phong trần cũng phong trần như ai}{旦風塵拱風塵如埃}		
+\qngnom{1193}{Tẻ vui cũng một kiếp người}{粃𢝙拱𱥺刧𠊛}		
+\qngnom{1194}{Hồng nhan phải giống ở đời mãi ru}{紅顔沛𥠭於𠁀買油}		
+\qngnom{1195}{Kiếp xưa đã vụng đường tu}{刧𠸗㐌𢜗塘修}		
+\qngnom{1196}{Kiếp này chẳng kẻo đền bù mới xuôi}{刧尼拯矯𡊰蒲買吹}		
+\qngnom{1197}{Dẫu sao bình đã vỡ rồi}{酉牢瓶㐌𥓅耒}		
+\qngnom{1198}{Lấy thân mà trả nợ đời cho xong}{𥙩身麻者𡢻𠁀朱双}		
+\qngnom{1199}{Vừa tuần nguyệt sáng gương trong}{皮旬月𤏬𦎛𤄯}		
+\qngnom{1200}{Tú Bà ghé đến thong dong dặn dò}{秀𱙘㨳旦從容吲𠻀}		
+\qngnom{1201}{"Nghề chơi cũng lắm công phu}{藝𨔈拱𡗋工夫}		
+\qngnom{1202}{Làng chơi ta phải biết cho đủ điều".}{廊𨔈些沛別朱𲄋條}		
+\qngnom{1203}{Nàng rằng: "Mưa gió dặt dìu}{娘浪湄𫗄逸迢}		
+\qngnom{1204}{Liều thân thì cũng phải liều thế thôi".}{料身時拱沛料世催}		
+\qngnom{1205}{1205. Mụ rằng: "Ai cũng như ai}{媒浪埃拱如埃}		
+\qngnom{1206}{Bỗng dưng ai mất tiền hoài đến đây}{俸仍埃𠅎錢𢙇旦低}		
+\qngnom{1207}{Ở trong còn lắm điều hay}{於𥪞羣𡗋條𫨩}		
+\qngnom{1208}{Nỗi đêm khép mở nỗi ngày riêng chung}{餒𣈘怯𨷑餒𣈗𥢅終}		
+\qngnom{1209}{Này con thuộc lấy làm lòng}{尼𡥵屬𥙩爫𢚸}		
+\qngnom{1210}{Vành ngoài bảy chữ vành trong tám nghề}{鑅外𬙞𡨸鑅𥪞糝藝}		
+\qngnom{1211}{Chơi cho liễu chán hoa chê}{𨔈朱柳𱟎花吱}		
+\qngnom{1212}{Cho lăn lóc đá cho mê mẩn đời}{朱遴𡉽跢朱迷𢠨𠁀}		
+\qngnom{1213}{Khi khóe hạnh khi nét ngài}{欺睽杏欺󰞺𧍋}		
+\qngnom{1214}{Khi ngâm ngợi nguyệt khi cười cợt hoa}{欺吟𡅷月欺唭𠹳花}		
+\qngnom{1215}{Đều là nghề nghiệp trong nhà}{調𱺵藝業𥪞茄}		
+\qngnom{1216}{Đủ ngần ấy nết mới là làng soi”.}{𲄋垠意󰞺買𱺵廊𤐝}		
+\qngnom{1217}{Gót đầu vâng dạy mấy lời}{𨃴頭𠳐𠰺𱥯𠳒}		
+\qngnom{1218}{Dường chau nét nguyệt dường phai vẻ hồng}{𱻌𤶎󰞺月𱻌派𨤔紅}		
+\qngnom{1219}{Những nghe nói đã thẹn thùng}{仍𦖑呐㐌𢢆𢠅}		
+\qngnom{1220}{Nước đời lắm nỗi lạ lùng khắt khe}{渃𠁀𡗋餒𨓐𨓡刻溪}		
+\qngnom{1221}{Xót mình cửa các buồng khuê}{㤕命𲈾閣𢩣閨}		
+\qngnom{1222}{Vỡ lòng học lấy những nghề nghiệp hay}{𥓅𢚸學𥙩仍藝業𫨩}		
+\qngnom{1223}{Khéo là mặt dạn mày dày}{窖𱺵𩈘憚眉𠫆}		
+\qngnom{1224}{Kiếp người đã đến thế này thì thôi}{刧𠊛㐌旦世尼時催}		
+\qngnom{1225}{Thương thay thân phận lạc loài}{傷台身分落類}		
+\qngnom{1226}{Dẫu sao cũng ở tay người biết sao}{酉牢拱於𢬣𠊛別牢}		
+\qngnom{1227}{Lầu xanh mới rủ trướng đào}{楼撑買𢷀帳桃}		
+\qngnom{1228}{Càng treo giá ngọc càng cao phẩm người}{強撩價玉強高品𠊛}		
+\qngnom{1229}{Biết bao bướm lả ong lơi}{別包𧊉呂螉來}		
+\qngnom{1230}{Cuộc say đầy tháng trận cười suốt đêm}{局醝𣹓𣎃陣唭捽𣎀}		
+\qngnom{1231}{Dập dìu lá gió cành chim}{習妙𦲿𫗄梗𪀄}		
+\qngnom{1232}{Sớm đưa Tống Ngọc, tối tìm Trường Khanh}{𣋽迻宋玉最尋長卿}		
+\qngnom{1233}{Khi tỉnh rượu, lúc tàn canh}{欺醒𨢇𣅶殘更}		
+\qngnom{1234}{Giật mình mình lại thương mình xót xa}{逸命命吏傷命㤕車}		
+\qngnom{1235}{Khi sao phong gấm rủ là}{欺牢封錦𢷀𬗢}		
+\qngnom{1236}{Giờ sao tan tác như hoa giữa đường}{𣇞牢散作如花𡧲塘}		
+\qngnom{1237}{Mặt sao dày gió dạn sương}{𩈘牢𠫅𫗄惮霜}		
+\qngnom{1238}{Thân sao bướm chán ong chường bấy thân}{身牢𧊉𱟎螉悜闭身}		
+\qngnom{1239}{Mặc người mưa Sở mây Tần}{默𠊛湄楚𩄲秦}		
+\qngnom{1240}{Những mình nào có biết xuân là gì}{仍命芇固別春𱺵咦}		
+\qngnom{1241}{Đòi phen gió tựa hoa kề}{𠾕番𫗄𢭸花掑}		
+\qngnom{1242}{Nửa rèm tuyết ngậm bốn hè trăng thâu}{姅簾雪唅𦊚𡏛𦝄輸}		
+\qngnom{1243}{Cảnh nào cảnh chẳng đeo sầu}{景芇景拯㧅愁}		
+\qngnom{1244}{Người buồn cảnh có vui đâu bao giờ}{𠊛𢞂景固𢝙兜包𣇞}		
+\qngnom{1245}{Đòi phen nét vẽ câu thơ}{𠾕番󰞺𤳰勾𠽔}		
+\qngnom{1246}{Cung cầm trong nguyệt nước cờ dưới hoa}{宮琴𥪞月渃棊𤲂花}		
+\qngnom{1247}{Vui là vui gượng kẻo là}{𢝙𱺵𢝙強矯𱺵}		
+\qngnom{1248}{Ai tri âm đó mặn mà với ai}{埃知音妬𪉽麻貝埃}		
+\qngnom{1249}{Thờ ơ gió trúc mưa mai}{蜍於𫗄竹湄梅}		
+\qngnom{1250}{Ngẩn ngơ trăm nỗi dùi mài một thân}{謹魚𤾓餒椎𥕄𱥺身}		
+\qngnom{1251}{Ôm lòng đòi đoạn xa gần}{揞𢚸𠾕段賒𧵆}		
+\qngnom{1252}{Chẳng vò mà rối chẳng dần mà đau}{拯紆麻𱹻拯寅麻𤴬}		
+\qngnom{1253}{Nhớ ơn chín chữ cao sâu}{𢖵恩𠃩𡨸高溇}		
+\qngnom{1254}{Một ngày một ngả bóng dâu tà tà}{𱥺𣈗𱥺我𩃳橷斜斜}		
+\qngnom{1255}{Dặm ngàn nước thẳm non xa}{𨤵𠦳渃瀋𡽫賒}		
+\qngnom{1256}{Nghĩ đâu thân phận con ra thế này}{𢪀兜身分𡥵𫥨世尼}		
+\qngnom{1257}{Sân hòe đôi chút thơ ngây}{𡑝槐堆𡭧䜹𬏝}		
+\qngnom{1258}{Trân cam ai kẻ đỡ thay việc mình}{珍甘埃几拖𠊝𭛣命}		
+\qngnom{1259}{Nhớ lời nguyện ước ba sinh}{𢖵𠳒願約𠀧生}		
+\qngnom{1260}{Xa xôi ai có biết tình chăng ai}{賒吹埃固別情庄埃}		
+\qngnom{1261}{Khi về hỏi liễu Chương Đài}{欺𧗱𠳨柳章臺}		
+\qngnom{1262}{Cành xuân đã bẻ cho người chuyên tay}{梗春㐌𢯏朱𠊛專𢬣}		
+\qngnom{1263}{Tình sâu mong trả nghĩa đầy}{情溇懞者𱻊𧀟}		
+\qngnom{1264}{Hoa kia đã chắp cội này cho chưa}{花箕㐌执檜尼朱渚}		
+\qngnom{1265}{Mối tình đòi đoạn vò tơ}{䋦情𠾕段紆絲}		
+\qngnom{1266}{Giấc hương quan luống lẩn mơ canh dài}{聀鄕關𨻫吝𥊚更𨱽}		
+\qngnom{1267}{Song sa vò võ phương trời}{窻紗宇宇方𡗶}		
+\qngnom{1268}{Nay hoàng hôn đã lại mai hôn hoàng}{𫢩黃昏㐌吏𣈕昏黃}		
+\qngnom{1269}{Lần lần thỏ bạc ác vàng}{吝吝兔萡鵶鐄}		
+\qngnom{1270}{Xót người trong hội đoạn trường đòi cơn}{㤕𠊛𥪞會断腸𠾕干}		
+\qngnom{1271}{Đã cho lấy kiếp hồng nhan}{㐌朱𥙩刧紅顔}		
+\qngnom{1272}{Làm cho cho hại cho tàn cho cân}{爫朱朱害朱殘朱斤}		
+\qngnom{1273}{Đã đầy vào kiếp phong trần}{㐌𣹓𠓨刧風塵}		
+\qngnom{1274}{Sao cho sỉ nhục một lần mới thôi}{牢朱恥辱𱥺吝買催}		
+\qngnom{1275}{Khách du bỗng có một người}{客游俸固𱥺𠊛}		
+\qngnom{1276}{Kì Tâm họ Thúc cũng nòi thư hương}{其心户束拱㐻書香}		
+\qngnom{1277}{Vốn người huyện Tích châu Thường}{本𠊛縣錫州常}		
+\qngnom{1278}{Theo nghiêm đường mở ngôi hàng Lâm Tri}{蹺嚴堂𨷑𡾵行臨淄}		
+\qngnom{1279}{Hoa khôi mộ tiếng Kiều nhi}{花魁慕㗂翹兒}		
+\qngnom{1280}{Thiếp hồng tìm đến hương khuê gửi vào}{帖紅尋旦香閨𢭮𠓨}		
+\qngnom{1281}{Trướng tô giáp mặt hoa đào}{帳蘇夾𩈘花桃}		
+\qngnom{1282}{Vẻ nào chẳng mặn, nét nào chẳng ưa}{𨤔芇拯𪉽涅芇拯𢛨}		
+\qngnom{1283}{Hải đường mơn mởn cành tơ}{海棠蛮蔓梗絲}		
+\qngnom{1284}{Chiều xuân càng gió càng mưa càng nồng}{朝春強𫗄強湄強濃}		
+\qngnom{1285}{Nguyệt hoa hoa nguyệt não nùng}{月花花月𱞐燶}		
+\qngnom{1286}{Đêm xuân ai dễ cầm lòng được chăng}{𣈘春埃易扲𢚸特庄}		
+\qngnom{1287}{Lạ gì thanh khí nhẽ hằng}{𨓐咦声氣𨤰恒}		
+\qngnom{1288}{Một dây một buộc ai giằng cho ra}{𱥺𦀊𱥺𫃚埃扛朱𫥨}		
+\qngnom{1289}{Sớm đào tối mận lân la}{𣋽桃最槾鄰𱺵}		
+\qngnom{1290}{Trước còn trăng gió sau ra đá vàng}{𠓀羣𦝄𫗄𡢐𫥨跢鐄}		
+\qngnom{1291}{Dịp đâu may mắn lạ dường}{堞兜枚𢟨𨓐𱻌}		
+\qngnom{1292}{Lại vừa gặp khoảng xuân đường lại quê}{吏皮﨤曠椿堂吏圭}		
+\qngnom{1293}{Sinh càng một tỉnh mười mê}{生強𱥺醒𨑮迷}		
+\qngnom{1294}{Ngày xuân lắm lúc quên về với xuân}{𣈗春𡗋𣅶𫺴𧗱貝春}		
+\qngnom{1295}{Khi gió gác khi trăng sân}{欺𫗄阁欺𦝄𡑝}		
+\qngnom{1296}{Bầu tiên chuốc rượu câu thần nối thơ}{瓢仙𠺷𨢇勾神綏𠽔}		
+\qngnom{1297}{Khi hương sớm khi trà trưa}{欺香𣋽欺茶𬁑}		
+\qngnom{1298}{Bàn vây điểm nước đường tơ hoạ đàn}{盤𡆫點渃塘絲和弹}		
+\qngnom{1299}{Miệt mê trong cuộc truy hoan}{𤻻迷𥪞局追歡}		
+\qngnom{1300}{Càng quen thuộc nết càng dan díu tình}{強悁属󰞺強𢬥𢬢情}		
+\qngnom{1301}{Lạ cho cái sóng khuynh thành}{𨓐朱丐㳥傾城}		
+\qngnom{1302}{Làm cho đổ quán xiêu đình như chơi}{爫朱覩館漂亭如𨔈}		
+\qngnom{1303}{Thúc Sinh quen nết bốc rời}{束生悁󰞺卜淶}		
+\qngnom{1304}{Trăm ngàn đổ một trận cười như không}{𤾓𠦳覩𱥺陣唭如空}		
+\qngnom{1305}{Mụ càng tô lục chuốt hồng}{𠋦強蘇綠捽紅}		
+\qngnom{1306}{Máu tham ngửi thấy hơi đồng thì mê}{𧖱貪哎𧡊唏銅時迷}		
+\qngnom{1307}{Dưới trăng quyên đã gọi hè}{𤲂𦝄鵑㐌噲夏}		
+\qngnom{1308}{Đầu tường lửa lựu lập lòe đâm bông}{頭墻焒榴𤇥𤍶 	\đâm 芃}	
+\qngnom{1309}{Buồng the phải buổi thong dong}{𢩣𦂛沛𣇜從容}		
+\qngnom{1310}{Thang lan rủ bức trướng hồng tẩm hoa}{湯蘭𢷀幅帳紅浸花}		
+\qngnom{1311}{Rõ màu trong ngọc trắng ngà}{𤑟牟𤄯玉𤽸牙}		
+\qngnom{1312}{Dày dày sẵn đúc một toà thiên nhiên}{𠫅𠫅産𤒘𱥺座天然}		
+\qngnom{1313}{Sinh càng tỏ nét càng khen}{生強𤏣󰞺強𠸦}		
+\qngnom{1314}{Ngụ tình tay thảo một thiên luật Đường}{寓情𢬣草𱥺篇律唐}		
+\qngnom{1315}{Nàng rằng: "Vâng biết lòng chàng}{娘浪𠳐別𢚸払}		
+\qngnom{1316}{Lời lời châu ngọc hàng hàng gấm thêu}{𠳒𠳒珠玉行行錦絩}		
+\qngnom{1317}{Hay hèn nhẽ cũng nối điêu}{𫨩𪬡𨤰拱綏貂}		
+\qngnom{1318}{Lòng quê giở một vài điều ngang ngang}{𢚸圭𱠎𱥺𠄽條昂昂}		
+\qngnom{1319}{Lòng còn gửi áng mây hàng}{𢚸羣𠳚盎𩄲行}		
+\qngnom{1320}{Hoạ vần xin hãy chịu chàng hôm nay".}{和韻吀唉𠹾払𣋚𫢩}		
+\qngnom{1321}{Rằng: “Sao nói lạ lùng thay}{浪牢呐𨓐𨓡台}		
+\qngnom{1322}{Cành kia chẳng phải cội này mà ra”.}{梗箕庄沛檜尼麻𫥨}		
+\qngnom{1323}{Nàng càng tuôn giọt thu ba}{娘強𣻆湥秋波}		
+\qngnom{1324}{Đoạn trường lúc ấy giở mà buồn tênh:}{断腸𣅶意𱠎麻𢞂腥}		
+\qngnom{1325}{"Thiếp như hoa đã lìa cành}{妾如花㐌離梗}		
+\qngnom{1326}{Chàng như con bướm liệng vành chút chơi}{払如𡥵𧊉𫅤鑅𡭧𨔈}		
+\qngnom{1327}{Chúa xuân đành đã có nơi}{主春仃㐌固坭}		
+\qngnom{1328}{Vắn ngày thôi chớ dài lời làm chi".}{𥐆𣈗催𠤆𨱽𠳒爫之}		
+\qngnom{1329}{Sinh rằng: "Từ thuở tương tri}{生浪自課相知}		
+\qngnom{1330}{Tấm riêng riêng những nặng vì nước non}{𬌓𥢅𥢅仍𥘀爲渃嫩}		
+\qngnom{1331}{Trăm năm tính cuộc vuông tròn}{𤾓𢆥并局𣃱𧷺}		
+\qngnom{1332}{Phải dò cho đến ngọn nguồn lạch sông}{沛𠻀朱旦𦰟源瀝滝}		
+\qngnom{1333}{Nàng rằng muôn đội ơn lòng}{娘浪𬮙隊恩𢚸}		
+\qngnom{1334}{Chút e bên thú bên tòng dễ đâu}{𡭧𠲖边娶边從易兜}		
+\qngnom{1335}{Bình khang nấn ná bấy lâu}{平康拫挪闭𥹰}		
+\qngnom{1336}{Yêu hoa yêu được một màu điểm trang}{夭花夭特𱥺牟點粧}		
+\qngnom{1337}{Rồi ra nhạt phấn phai hương}{耒𫥨𤁕粉派香}		
+\qngnom{1338}{Lòng kia giữ được thường thường thế chăng}{𢚸箕𡨹特常常世庒}		
+\qngnom{1339}{Vả trong thềm quế cung trăng}{𡲤𥪞㙴桂宮𦝄}		
+\qngnom{1340}{Chủ trương đành đã chị Hằng ở trong}{主張仃㐌姉姮於𥪞}		
+\qngnom{1341}{Bấy lâu khăng khít dải đồng}{闭𥹰康潔𧞊同}		
+\qngnom{1342}{Thêm người người cũng chia lòng riêng tây}{添𠊛𠊛拱𢺹𢚸𥢅西}		
+\qngnom{1343}{Vẻ gì chút phận bèo mây}{𨤔咦𡭧分䕯𩄲}		
+\qngnom{1344}{Làm cho bể ái khi đầy khi vơi}{爫朱𣷭愛欺𣹓欺潙}		
+\qngnom{1345}{Trăm điều ngang ngửa vì tôi}{𤾓條昂仰爲碎}		
+\qngnom{1346}{Thân sau ai chịu tội trời ấy cho}{身𡢐埃𠹾罪𡗶意朱}		
+\qngnom{1347}{Như chàng có vững tay co}{如払固凭𢬣𢮩}		
+\qngnom{1348}{Mười phần cũng đắp điếm cho một vài}{𨑮分拱塔店朱𱥺𠄽}		
+\qngnom{1349}{Thế trong dù lớn hơn ngoài}{𱐭𥪞油𢀲欣外}		
+\qngnom{1350}{Trước hàm sư tử gửi người đằng la}{𠓀頷獅子𠳚𠊛藤𦲿}		
+\qngnom{1351}{Cúi đầu luồn xuống mái nhà}{儈頭𢳳𫴋𠃅茹}		
+\qngnom{1352}{Dấm chua lại tội bằng ba lửa nồng}{𨡉䣷吏罪平𠀧焒燶}		
+\qngnom{1353}{Ở trên còn có nhà thông}{於𨕭羣固茄樋}		
+\qngnom{1354}{Lượng trên trông xuống biết lòng có thương}{量𨕭𬂙𫴋別𢚸固傷}		
+\qngnom{1355}{Sá chi liễu ngõ hoa tường}{詫之柳𡉦花墻}		
+\qngnom{1356}{Lầu xanh lại bỏ ra phường lầu xanh}{樓撑吏補𫥨坊楼撑}		
+\qngnom{1357}{Lại càng dơ dáng dại hình}{吏強𬉣樣𤵺形}		
+\qngnom{1358}{Đành thân phận thiếp ngại danh giá chàng}{仃身分妾𪿒名價払}		
+\qngnom{1359}{Thương sao cho vẹn thì thương}{傷牢朱院時傷}		
+\qngnom{1360}{Tính sao cho lọn mọi đường thì vâng”.}{并牢朱論每塘時𠳐}		
+\qngnom{1361}{Sinh rằng: "Hay nói dè chừng}{生浪𫨩呐提澄}		
+\qngnom{1362}{Lòng đây lòng đấy chưa từng hay sao}{𢚸低𢚸帝渚曾𫨩牢}		
+\qngnom{1363}{Đường xa chớ ngại Ngô Lào}{塘賒𠤆𪿒吳𠈭}		
+\qngnom{1364}{Trăm điều hãy cứ trông vào một ta}{𤾓條唉據𬂙𠓨𱥺些}		
+\qngnom{1365}{Đã gần chi có điều xa}{㐌𧵆之固條賒}		
+\qngnom{1366}{Đá vàng đã quyết phong ba cũng liều".}{跢鐄㐌決風波拱料}		
+\qngnom{1367}{Cùng nhau căn vặn đến điều}{共𠑬根紊旦條}		
+\qngnom{1368}{Chỉ non thề bể nặng gieo đến lời}{指𡽫誓𣷭𥘀招旦𠳒}		
+\qngnom{1369}{Nỉ non đêm vắn tình dài}{𠰚𡽫𣎀𥐆情𨱽}		
+\qngnom{1370}{Ngoài hiên thỏ đã non đoài ngậm gương}{外軒兔㐌𡽫兑唅𦎛}		
+\qngnom{1371}{Mượn điều trúc viện thừa lương}{摱條竹院乘涼}		
+\qngnom{1372}{Rước về hãy tạm giấu nàng một nơi}{逴𧗱唉暫𨁪娘𱥺坭}		
+\qngnom{1373}{Chiến hoà rắp sẵn hai bài}{戰和拉産𠄩排}		
+\qngnom{1374}{Cậy tay thầy thợ mượn người dò la}{𢚁𢬣柴𠏲摱𠊛𠻀𱺵}		
+\qngnom{1375}{Bắn tin đến mặt Tú Bà}{𢏑𱓞旦𩈘秀𱙘}		
+\qngnom{1376}{Thua cơ mụ cũng cầu hoà dám sao}{輸機𠋦拱求和監牢}		
+\qngnom{1377}{Rõ ràng của dẫn tay trao}{𤑟𤉜𧵑引𢬣𢭂}		
+\qngnom{1378}{Hoàn lương một thiếp thân vào cửa công}{還良𱥺妾申𠓨𲈾公}		
+\qngnom{1379}{Công tư hai nhẽ đều xong}{公私𠄩𨤰調双}		
+\qngnom{1380}{Gót tiên phút đã thoát vòng trần ai}{𨃴仙丿㐌脱𨦩塵埃}		
+\qngnom{1381}{Một nhà sum họp trúc mai}{𱥺茄森合竹梅}		
+\qngnom{1382}{Càng sâu nghĩa bể càng dài tình sông}{強漊義𣷭強𨱽情滝}		
+\qngnom{1383}{Hương càng đượm, lửa càng nồng}{香強󰣭焒強濃}		
+\qngnom{1384}{Càng xôi vẻ ngọc càng lồng màu sen}{強𥺏𨤔玉強篭牟蓮}		
+\qngnom{1385}{Nửa năm hơi tiếng vừa quen}{姅𢆥唏㗂皮悁}		
+\qngnom{1386}{Sân ngô cành biếc đã chen lá vàng}{𡑝梧梗碧㐌擅𦲿鐄}		
+\qngnom{1387}{Giậu thu vừa nảy chồi sương}{𥵙秋皮扔𣑳霜}		
+\qngnom{1388}{Cổi yên đã thấy xuân đường đến nơi}{𢶒鞍㐌𧡊椿堂旦坭}		
+\qngnom{1389}{Phong lôi một trận bời bời}{風雷𱥺陣排排}		
+\qngnom{1390}{Nặng lòng e ấp tính bài phân chia}{𱴸𢚸𠲖邑并排分𢺹}		
+\qngnom{1391}{Quyết ngay biện bạch một bề}{決𣦍辨白𱥺皮}		
+\qngnom{1392}{Dạy cho má phấn lại về lầu xanh}{𠰺朱𦟐粉吏𧗱楼撑}		
+\qngnom{1393}{Thấy lời nghiêm huấn rành rành}{𧡊𠳒嚴訓伶伶}		
+\qngnom{1394}{Đánh liều sinh mới lấy tình nài kêu}{打料生買𥙩情奈呌}		
+\qngnom{1395}{Rằng: "Con biết tội đã nhiều}{浪𡥵別罪㐌𡗉}		
+\qngnom{1396}{Dẫu rằng sấm sét búa rìu cũng cam}{酉浪𩆐𩄰鈽鐐拱甘}		
+\qngnom{1397}{Trót vì tay đã nhúng chàm}{啐爲𢬣㐌𢴞藍}		
+\qngnom{1398}{Dại rồi còn biết khôn làm sao đây}{𤵺耒群別坤爫牢低}		
+\qngnom{1399}{Cùng nhau vả tiếng một ngày}{共𠑬𡲤㗂𱥺𣈗}		
+\qngnom{1400}{Ôm cầm ai nỡ dứt dây cho đành}{揞琴埃𡝖𢴑𦀊朱仃}		
+\qngnom{1401}{Lượng trên dù chẳng thương tình}{量𨕭油拯傷情}		
+\qngnom{1402}{Bạc đen thôi có tiếc mình làm chi”.}{萡顛催固惜命爫之}		
+\qngnom{1403}{Thấy lời sắt đá tri tri}{𧡊𠳒鉄跢知知}		
+\qngnom{1404}{Sốt gan ông mới thân quì cửa công}{焠肝翁買申跪𲈾公}		
+\qngnom{1405}{Đất bằng nổi sóng đùng đùng}{坦平浽㳥同同}		
+\qngnom{1406}{Phủ đường sai lá phiếu hồng thôi tra}{府堂差𦲿票紅催查}		
+\qngnom{1407}{Cùng nhau theo gót sai nha}{共𠑬蹺𨃴差衙}		
+\qngnom{1408}{Song song vào trước sân hoa díu quì}{双双𠓨𠓀𡑝花𢬢跪}		
+\qngnom{1409}{Trông lên mặt sắt đen sì}{𬂙𨖲𩈘鉄顛仕}		
+\qngnom{1410}{Lập nghiêm trước đã ra uy nặng lời:}{立嚴𠓀㐌𫥨威𥘀𠳒}		
+\qngnom{1411}{"Gã kia dại nết chơi bời}{𡥚箕𤵺󰞺𨔈排}		
+\qngnom{1412}{Mà con người thế ra người đong đưa}{麻𡥵𠊛世𫥨𠊛𨒟迻}		
+\qngnom{1413}{Tuồng gì hoa thải hương thừa}{傱咦花汰香乘}		
+\qngnom{1414}{Mượn màu son phấn đánh lừa con đen}{摱牟𣘈粉打𩢬𡥵顛}		
+\qngnom{1415}{Suy trong tình trạng nguyên đơn}{推𥪞情狀原单}		
+\qngnom{1416}{Bề nào thì cũng chưa an bề nào}{皮芇時拱渚安皮芇}		
+\qngnom{1417}{Phép công chiếu án luận vào}{法公照案論𠓨}		
+\qngnom{1418}{Có hai đường ấy muốn sao mặc mình}{固𠄩塘意悶牢默命}		
+\qngnom{1419}{Một là cứ phép gia hình}{𱥺𱺵據法加刑}		
+\qngnom{1420}{Một là lại cứ lầu xanh phó về".}{𱥺𱺵吏據楼撑付𧗱}		
+\qngnom{1421}{Nàng rằng: "Đã quyết một bề}{娘浪㐌決𱥺皮}		
+\qngnom{1422}{Nhện này vương lấy tơ kia mấy lần}{蝒尼王𥙩絲箕𱥯吝}		
+\qngnom{1423}{Đục trong thân cũng là thân}{濁𤄯身拱𱺵身}		
+\qngnom{1424}{Yếu thơ vâng chịu trước sân lôi đình".}{要疎𠳐𠹾𠓀𡑝雷霆}		
+\qngnom{1425}{ Dạy rằng: "Cứ phép gia hình".}{𠰺浪據法加刑}		
+\qngnom{1426}{Ba cây đóng chặt một cành mẫu đơn}{𠀧𣘃埬秩𱥺梗牡丹}		
+\qngnom{1427}{Phận đành chi dám kêu oan}{分仃之監呌冤}		
+\qngnom{1428}{Đào nhăn nhíu má liễu tan tác mày}{桃𤶑疚𦟐柳散作眉}		
+\qngnom{1429}{Một sân lầm cát dã dày}{𱥺𡑝淋洁也苔}		
+\qngnom{1430}{Gương lờ nước thuỷ mai gày vóc xương}{𦎛矑渃水梅𤷍𦄾𩩫}		
+\qngnom{1431}{Nghĩ tình chàng Thúc mà thương}{𢪀情払束麻傷}		
+\qngnom{1432}{Nẻo xa trông thấy lòng càng xót xa}{𡑩賒𬂙𧡊𢚸強㤕沙}		
+\qngnom{1433}{Khóc rằng: “Oan khổ vì ta}{哭浪寃苦爲些}		
+\qngnom{1434}{Có nghe lời trước chẳng đà luỵ sau}{固𦖑𠳒𠓀拯它累𡢐}		
+\qngnom{1435}{Cạn lòng chẳng biết nghĩ sâu}{𣴓𢚸拯別𢪀溇}		
+\qngnom{1436}{Để ai trăng tủi hoa sầu vì ai".}{底埃𦝄𢣃花愁爲埃}		
+\qngnom{1437}{Phủ đường nghe thoảng vào tai}{府堂𦖑倘𠓨𦖻}		
+\qngnom{1438}{Sụt sùi chàng mới thưa ngay}{湥洡払買𠽔𣦍}		
+\qngnom{1439}{Đầu đuôi kể lại sự ngày cầu thân}{頭𡳪計吏事𣈗求親}		
+\qngnom{1440}{Động lòng lại gạn đến lời riêng tây}{動𢚸吏𠲟旦𠳒𥢅西}		
+\qngnom{1441}{"Nàng đà tính hết xa gần}{娘佗并歇賒𧵆}		
+\qngnom{1442}{Từ xưa nàng đã biết thân có rày}{自𠸗娘㐌別身固𣈙}		
+\qngnom{1443}{Tại tôi hứng lấy một tay}{在碎𢷲𥙩𱥺𢬣}		
+\qngnom{1444}{Để nàng cho đến nỗi này vì tôi".}{抵娘朱旦餒尼爲碎}		
+\qngnom{1445}{Nghe lời nói cũng thương lời}{𦖑𠳒呐拱傷𠳒}		
+\qngnom{1446}{Dẹp uy mới dạy mở bài giải vi}{擛威買𠰺𨷑排解𡆫}		
+\qngnom{1447}{Rằng: "Như hẳn có thế thì}{浪如罕固世時}		
+\qngnom{1448}{Trăng hoa song cũng thị phi biết điều".}{𦝄花双拱是非別條}		
+\qngnom{1449}{Sinh rằng: "Chút phận bọt bèo}{生浪𡭧分浡䕯}		
+\qngnom{1450}{Theo đòi vả cũng ít nhiều bút nghiên".}{蹺𠾕𡲤拱𠃣𡗉筆研}		
+\qngnom{1451}{Cười rằng: "Đã thế thì nên}{唭浪㐌世時𢧚}		
+\qngnom{1452}{Mộc già hãy thử một thiên trình nghề”.}{木枷唉此𱥺篇呈藝}		
+\qngnom{1453}{Nàng vâng bút cất tay đề}{娘𠳐筆拮𢬣題}		
+\qngnom{1454}{Tiên hoa trình trước án phê xem tường}{箋花呈𠓀案批䀡詳}		
+\qngnom{1455}{Khen rằng: “Giá lợp thịnh Đường}{𠸦哴價笠盛唐}		
+\qngnom{1456}{Tài này sắc ấy nghìn vàng chưa cân}{才尼色意𠦳鐄渚斤}		
+\qngnom{1457}{Thực là tài tử giai nhân}{寔𱺵才子佳人}		
+\qngnom{1458}{Châu Trần lại có Châu Trần nào hơn.}{朱陳吏固朱陳芇欣}		
+\qngnom{1459}{Thôi đừng rước dữ cưu hờn}{催𣫲逴𭁈鳩𢤞}		
+\qngnom{1460}{Làm chi lỡ nhịp cho đàn ngang cung}{爫之呂堞朱彈昂宮}		
+\qngnom{1461}{Đã đưa đến trước cửa công}{㐌迻旦𠓀𲈾公}		
+\qngnom{1462}{Dẫu ngoài là phép song trong là tình}{酉外𱺵法双𥪞𱺵情}		
+\qngnom{1463}{Dâu con trong đạo gia đình}{妯𡥵𥪞道家庭}		
+\qngnom{1464}{Thôi thì dẹp nỗi bất bình là xong".}{催時揲餒不平𱺵双}		
+\qngnom{1465}{Kíp truyền sắm sửa lễ công}{急傳攕𢯢礼公}		
+\qngnom{1466}{Kiệu hoa chen gió đuốc hồng điểm sao}{轎花羶𩙌𤒘紅點𣋀}		
+\qngnom{1467}{Bày hàng cổ xuý xôn xao}{排行鼓吹𠮿嗃}		
+\qngnom{1468}{Song song đưa tới trướng đào sánh đôi}{双双迻細帳桃聘堆}		
+\qngnom{1469}{Thương vì nết trọng vì tài}{傷爲󰞺重爲才}		
+\qngnom{1470}{Thúc ông thôi cũng dẹp lời phong ba}{束翁催拱揲𠳒風波}		
+\qngnom{1471}{Huệ lan sực nức một nhà}{蕙蘭𠶗𠽋𱥺茄}		
+\qngnom{1472}{Từng cay đắng lại mặn mà hơn xưa}{曾𠹽䔲吏𪉽麻欣𠸗}		
+\qngnom{1473}{Mảng vui rượu sớm trà trưa}{莽𢝙𨢇𣋽茶𬁑}		
+\qngnom{1474}{Đào đà phai thắm, sen vừa nảy xanh}{桃它派𧺀蓮皮扔撐}		
+\qngnom{1475}{Trướng hồ vắng vẻ đêm thanh}{帳湖永𨤔𣎀清}		
+\qngnom{1476}{E tình nàng mới bày tình riêng chung}{𠲖情娘買排情𥢅終}		
+\qngnom{1477}{“Phận bồ từ vẹn chữ tòng}{分蒲自援𡨸從}		
+\qngnom{1478}{Đổi thay nhạn yến đã hòng đầy niên}{𢬭𠊝雁燕㐌𠸣𣹓年}		
+\qngnom{1479}{Tin nhà ngày một vắng tin}{信茄𣈗𱥺永信}		
+\qngnom{1480}{Mặn tình cát luỹ lạt nguyền tao khang}{𪉽情㵧藟𤁕願糟糠}		
+\qngnom{1481}{Nghĩ ra thật cũng nên dường}{𢪀𫥨寔拱𢧚𱻌}		
+\qngnom{1482}{Tăm hơi ai dễ giữ giàng cho ta}{沁唏埃易𡨹𢬥朱些}		
+\qngnom{1483}{Trộm nghe kẻ cả trong nhà}{濫𦖑几奇𥪞茄}		
+\qngnom{1484}{Ở vào khuôn phép nói ra mối giường}{於𠓨囷法呐𫥨䋦𦀚}		
+\qngnom{1485}{E thay những dạ phi thường}{𠲖台仍胣非常}		
+\qngnom{1486}{Dễ dò rốn bể khôn lường đáy sông}{易𠻀󰟱𣷭坤量底滝}		
+\qngnom{1487}{Mà ta chót một năm ròng}{麻些啐𱥺𢆥𠖿}		
+\qngnom{1488}{Thế nào cũng chẳng giấu xong được nào}{世芇拱拯𨁪双特芇}		
+\qngnom{1489}{Bấy chầy chưa tỏ âm hao}{闭迡渚𤍊音耗}		
+\qngnom{1490}{Hoặc là trong có làm sao chăng là}{或𱺵𥪞固爫牢庄𱺵}		
+\qngnom{1491}{Xin chàng kíp liệu lại nhà}{吀払急料吏茄}		
+\qngnom{1492}{Trước người đẹp ý sau ta biết tình}{𠓀𠊛惵意𡢐些別情}		
+\qngnom{1493}{Ví bằng giữ mực giấu quanh}{啻朋𡨹墨𨁪𨒺}		
+\qngnom{1494}{Rày lần mai lữa như hình chưa thông".}{𣈙吝𣈕呂如形渚通}		
+\qngnom{1495}{Nghe lời khuyên nhủ thong dong}{𦖑𠳒勸啂從容}		
+\qngnom{1496}{Đành lòng chàng mới quyết lòng hồi trang}{忊𢚸払買決𢚸回裝}		
+\qngnom{1497}{Sáng ra gửi đến xuân đường}{𤏬𫥨𠳚旦椿堂}		
+\qngnom{1498}{Thúc ông cũng vội giục chàng ninh gia}{束翁拱倍𠽖払寧家}		
+\qngnom{1499}{Tiễn đưa một chén quan hà}{餞迻𱥺𱔩𬮦河}		
+\qngnom{1500}{Xuân đình thoắt đã dạo ra cao đình}{春亭脱㐌𨄹𫥨皋亭}		
+\qngnom{1501}{Sông Tần một dải trong xanh}{滝秦𱥺𧞊𤄯撑}		
+\qngnom{1502}{Loi thoi bờ liễu mấy cành Dương quan}{𡀂𡀰坡柳𱥯梗陽𬮦}		
+\qngnom{1503}{Cầm tay dài thở vắn than}{扲𢬣𨱽咀𥐆嘆}		
+\qngnom{1504}{Chia phôi ngừng chén, hợp tan nghẹn lời}{𢺹配凝𱔩合散喭𠳒}		
+\qngnom{1505}{Nàng rằng: "Non nước xa khơi}{娘浪𡽫渃賒𣾺}		
+\qngnom{1506}{Sao cho trong ấm thì ngoài mới êm}{牢朱𥪞廕時外買淹}		
+\qngnom{1507}{Dễ mà ép xẩm luồn kim}{易麻壓𱳗𢳳金}		
+\qngnom{1508}{Làm chi bưng mắt bắt chim khó lòng}{爫之𢬄眜扒𪀄庫𢚸}		
+\qngnom{1509}{Đôi ta chút nghĩa đèo bòng}{堆些𡭧𱻊㧅𢸚}		
+\qngnom{1510}{Đến nhà trước liệu nói sòng cho minh}{旦茄𠓀料呐𠼾朱明}		
+\qngnom{1511}{Dẫu khi sóng gió bất tình}{酉欺㳥𫗄不情}		
+\qngnom{1512}{Cả ra uy cả tôi đành phận tôi}{奇𫥨威奇碎忊分碎}		
+\qngnom{1513}{Hơn điều giấu ngược giấu xuôi}{欣條𨁪虐𨁪吹}		
+\qngnom{1514}{Lại mang những việc tày trời đến sau}{吏忙仍𭛣齊𡗶旦𡢐}		
+\qngnom{1515}{Thương nhau xin nhớ lời nhau}{傷𠑬吀𢖵𠳒𠑬}		
+\qngnom{1516}{Năm chầy cũng chẳng đi đâu mà chầy}{𢆥迡拱拯𠫾兜麻迡}		
+\qngnom{1517}{Chén đưa nhớ bữa hôm nay}{𱔩迻𢖵𩛷𣋚𫢩}		
+\qngnom{1518}{Chén mừng xin đợi bữa này năm sau”.}{𱔩𢜠吀待𩛷尼𢆥𡢐}		
+\qngnom{1519}{Người lên ngựa, kẻ chia bâu}{𠊛𨖲馭几𢺹袍}		
+\qngnom{1520}{Rừng phong thu đã nhuốm màu quan san}{棱楓秋㐌染牟𬮦山}		
+\qngnom{1521}{Dặm hồng bụi cuốn chinh [an/yên]}{𨤵紅𣻃捲征鞍}		
+\qngnom{1522}{Trông người đã khuất mấy ngàn dâu xanh}{𬂙𠊛㐌屈𱥯岸橷撑}		
+\qngnom{1523}{Người về chiếc bóng năm canh}{𠊛𧗱隻𩃳𠄼更}		
+\qngnom{1524}{Kẻ đi muôn dặm một mình xa xôi}{几𠫾𬮙𨤵𱥺命賒吹}		
+\qngnom{1525}{Vừng trăng ai xẻ làm đôi}{暈𦝄埃仕爫堆}		
+\qngnom{1526}{Nửa in gối chiếc nửa soi dặm trường}{姅印襘隻姅𤐝𨤵長}		
+\qngnom{1527}{Kể chi những sự dọc đường}{計之仍事唷塘}		
+\qngnom{1528}{Buồng trong này nỗi chủ trương ở nhà}{𢩣𥪞尼餒主張於茄}		
+\qngnom{1529}{Vốn dòng họ Hoạn danh gia}{本𣳔户宦名家}		
+\qngnom{1530}{Con quan lại bộ tên là Hoạn Thư}{昆官吏部𠸜𱺵宦姐}		
+\qngnom{1531}{Duyên Đằng sớm thuận gió đưa}{緣騰𣋽順𫗄迻}		
+\qngnom{1532}{Cùng chàng kết tóc xe tơ những ngày}{共払結𩯀車絲仍𣈗}		
+\qngnom{1533}{Ở ăn thì nết cũng hay}{於咹時󰞺拱𫨩}		
+\qngnom{1534}{Nói điều dàm buộc thì tay cũng già}{呐條緘𥾾時𢬣拱𦓅}		
+\qngnom{1535}{Từ nghe vườn mới thêm hoa}{自𦖑園買添花}		
+\qngnom{1536}{Miệng người đã lắm tin nhà còn không}{𠱄𠊛㐌𡗋信茄群空}		
+\qngnom{1537}{Lửa tâm càng lấp càng nồng}{焒心強垃強燶}		
+\qngnom{1538}{Trách người đen bạc ra lòng trăng hoa}{責𠊛顛萡𦋦𢚸𦝄花}		
+\qngnom{1539}{Ví bằng thú thực cùng ta}{啻朋首寔共些}		
+\qngnom{1540}{Cũng dung kẻ dưới mới là người trên}{共容几𤲂買𱺵𠊛𨕭}		
+\qngnom{1541}{Dại gì chẳng giữ lấy nền}{𤵺咦拯𡨹𥙩𡋂}		
+\qngnom{1542}{Tốt gì mà rước tiếng ghen vào mình}{卒咦麻卓㗂慳𠓨命}		
+\qngnom{1543}{Lại còn bưng bít giấu quanh}{吏群𢬄捌𨁪𨒺}		
+\qngnom{1544}{Làm chi những thói trẻ ranh nực cười}{爫之仍𩘬𥘷𩳊𠽋唭}		
+\qngnom{1545}{Tính rằng cách mặt khuất lời}{并浪隔𩈘屈𠳒}		
+\qngnom{1546}{Giấu ta ta cũng liệu bài giấu cho}{𨁪些些拱料排𨁪朱}		
+\qngnom{1547}{Lo gì việc ấy mà lo}{𢗼咦𭛣意麻𢗼}		
+\qngnom{1548}{Kiến trong miệng chén lại bò đi đâu}{蜆𥪞𠰘𱔩吏𨆶𠫾兜}		
+\qngnom{1549}{Làm cho nhìn chẳng được nhau}{爫朱𥆾拯特𠑬}		
+\qngnom{1550}{Làm cho đầy đoạ cất đầu chẳng lên}{爫朱𣹓墮拮頭拯𨖲}		
+\qngnom{1551}{Làm cho trông thấy nhỡn tiền}{爫朱𬂙𧡊眼前}		
+\qngnom{1552}{Cho người tham ván bán thuyền biết tay}{朱𠊛貪板半船別𢬣}		
+\qngnom{1553}{Nỗi lòng kín chẳng ai hay}{餒𢚸謹拯埃𫨩}		
+\qngnom{1554}{Ngoài tai để mặc gió bay mái ngoài}{外𦖻底默𫗄𢒎𠃅外}		
+\qngnom{1555}{Tuần sau bỗng có hai người}{旬𡢐俸固𠄩𠊛}		
+\qngnom{1556}{Mách tin rắp cũng liệu bài tâng công}{𫫗信㕸拱料排新功}		
+\qngnom{1557}{Tiểu thư nổi giận đùng đùng}{小姐浽恨同同}		
+\qngnom{1558}{"Gớm tay thêu dệt ra lòng trêu ngươi}{𡃍𢬣絩𦄅𫥨𢚸撩𤽗}		
+\qngnom{1559}{Chồng tao nào phải như ai}{𫯳𠋺芇沛如埃}		
+\qngnom{1560}{Điều này hẳn miệng những người thị phi".}{條尼罕𠰘仍𠊛是非}		
+\qngnom{1561}{Vội vàng làm dữ ra uy}{倍傍爫𭁈𦋦威}		
+\qngnom{1562}{Đứa thì vả miệng đứa thì bẻ răng}{𠀲時抯𠰘𠀲時𢯏𪘵}		
+\qngnom{1563}{Trong ngoài kín mít như bưng}{𥪞外謹櫗如𢬄}		
+\qngnom{1564}{Nào ai còn dám nói năng một lời}{芇埃群監呐能𱥺𠳒}		
+\qngnom{1565}{Buồng thêu khuya sớm thảnh thơi}{𢩣絩𣅙𣋽請台}		
+\qngnom{1566}{Ra vào một mực nói cười như không}{𫥨𠓨𱥺墨呐唭如空}		
+\qngnom{1567}{Đêm ngày lòng những dặn lòng}{𣎀𣈗𢚸仍吲𢚸}		
+\qngnom{1568}{Sinh đà về đến lầu hồng, xuống yên}{生它𧗱旦楼紅𫴋鞍}		
+\qngnom{1569}{Lời tan hợp, nỗi hàn huyên}{𠳒散合餒寒暄}		
+\qngnom{1570}{Chữ tình càng mặn chữ duyên càng nồng}{𡨸情強𪉽𡨸緣強燶}		
+\qngnom{1571}{Tẩy trần vui chén thong dong}{洗塵𢝙𱔩從容}		
+\qngnom{1572}{Nỗi lòng ai ở trong lòng mà ra}{餒𢚸埃於𥪞𢚸麻𫥨}		
+\qngnom{1573}{Chàng về xem ý tứ nhà}{払𧗱䀡意思茄}		
+\qngnom{1574}{Sự mình cũng rắp lân la giãi bày}{事命拱㕸鄰𱺵𤉒排}		
+\qngnom{1575}{Mấy phen cười tỉnh nói say}{𱥯番唭醒呐醝}		
+\qngnom{1576}{Tóc tơ bất động mảy may sự tình}{𩯀絲不動𡮳枚事情}		
+\qngnom{1577}{Nghĩ đà bưng kín miệng bình}{𢪀它𢬄謹𠰘瓶}		
+\qngnom{1578}{Nào ai có khảo mà mình đã xưng}{芇埃固考麻命㐌稱}		
+\qngnom{1579}{Những là e ấp dùng dằng}{仍𱺵𠲖邑用浪}		
+\qngnom{1580}{Rút dây sợ nữa động rừng lại thôi}{捽𦀊𢜝女動棱吏催}		
+\qngnom{1581}{Có khi vui chuyện mua cười}{固欺𢝙傳模唭}		
+\qngnom{1582}{Tiểu thư lại giở những lời đâu đâu}{小姐吏𱠎仍𠳒兜兜}		
+\qngnom{1583}{Rằng: "Trong ngọc đá vàng thau}{浪𥪞玉跢鐄鍮}		
+\qngnom{1584}{Mười phần ta đã tin nhau cả mười}{𨑮分些㐌信𠑬奇𨑮}		
+\qngnom{1585}{Gớm cho những miệng dông dài}{𡃍朱仍𠰘容𨱽}		
+\qngnom{1586}{Bướm ong lại đặt những lời nọ kia}{𧊉螉吏噠仍𠳒怒箕}		
+\qngnom{1587}{Thiếp dầu vụng chẳng hay suy}{妾油唪拯能推}		
+\qngnom{1588}{Đã nhơ bụng nghĩ lại bia miệng cười”.}{㐌洳䏾𢪀吏碑𠱄唭}		
+\qngnom{1589}{Thấy lời thủng thỉnh như chơi}{𧡊𠳒統請如𨔈}		
+\qngnom{1590}{Thuận lời chàng cũng nói xuôi đỡ đòn}{順𠳒払拱呐吹拖杶}		
+\qngnom{1591}{Những là cười phấn cợt son}{仍𱺵唭粉𠹳𣘈}		
+\qngnom{1592}{Đèn khuya chung bóng, trăng tròn sánh vai}{畑𣅘鍾𩃳𦝄𡈺聘𦠘}		
+\qngnom{1593}{Thú quê thuần hức bén mùi}{趣圭蓴䱛𤊰味}		
+\qngnom{1594}{Giếng vàng đã rụng một vài lá ngô}{汫鐄㐌用𱥺𠄽𦲿梧}		
+\qngnom{1595}{Chạnh niềm nhớ cảnh giang hồ}{擲念𢖵景江湖}		
+\qngnom{1596}{Một màu quan tái mấy mùa gió trăng}{𱥺牟𬮦塞𱥯務𫗄𦝄}		
+\qngnom{1597}{Tình riêng chưa dám hở răng}{情𥢅渚監𠼯𪘵}		
+\qngnom{1598}{Tiểu thư trước đã liệu chừng nhủ qua}{小姐𠓀㐌料澄啂戈}		
+\qngnom{1599}{“Cách năm mây bạc xa xa}{隔𢆥𩄲泊賒賒}		
+\qngnom{1600}{Lâm Tri cũng phải tính mà thần hôn".}{臨淄拱沛并麻晨昏}		
+\qngnom{1601}{Được lời như mở tấc son}{特𠳒如𨷑𡬷𣘈}		
+\qngnom{1602}{Vó câu thẳng ruổi nước non quê người}{𨀒駒𥊢𲃲渃𡽫圭𠊛}		
+\qngnom{1603}{Long lanh đáy nước in trời}{𱯚玲底渃印𡗶}		
+\qngnom{1604}{Thành xây khói biếc non phơi bóng vàng}{城磋𤌋碧𡽫披𩃳鐄}		
+\qngnom{1605}{Roi câu vừa gióng dặm trường}{檑駒皮𢶢𨤵長}		
+\qngnom{1606}{Xe hương thư cũng thuận đường quy ninh}{車香姐拱順塘歸寧}		
+\qngnom{1607}{Thưa nhà huyên hết mọi tình}{𠽔茄萱歇每情}		
+\qngnom{1608}{Nỗi chàng ở bạc nỗi mình chịu đen}{餒払於萡餒命𠹾顛}		
+\qngnom{1609}{"Nghĩ rằng ngứa ghẻ hờn ghen}{𢪀浪𤻭𤴪𪬡慳}		
+\qngnom{1610}{Xấu chàng mà có ai khen chi mình}{醜払麻固埃𠸦之命}		
+\qngnom{1611}{Vậy nên ngoảnh mặt làm thinh}{丕𢧚𥋓𩈘爫清}		
+\qngnom{1612}{Mưu cao vốn đã rắp ranh những ngày}{謀高本㐌㕸名仍𣈗}		
+\qngnom{1613}{Lâm Tri đường bộ tháng chầy}{臨淄塘步𣎃迡}		
+\qngnom{1614}{Mà đường hải đạo sang ngay thì gần}{麻塘海道𨖅𣦍時𧵆}		
+\qngnom{1615}{Dọn thuyền lựa mặt gia nhân}{𢶿船攄𩈘家人}		
+\qngnom{1616}{Hãy đem dây xích buộc chân nàng về}{唉	\đem  𦀊𦀗𫃚蹎娘𧗱}	
+\qngnom{1617}{Làm cho cho dại cho mê}{爫朱朱𤵺朱迷}		
+\qngnom{1618}{Làm cho đau đớn ê chề cho coi}{爫朱𤴬疸𠲖𠽮朱𥋳}		
+\qngnom{1619}{Trước cho bõ ghét những người}{𠓀朱哺恄仍𠊛}		
+\qngnom{1620}{Sau cho để một trò cười về sau".}{𡢐朱底𱥺𠻀唭𧗱𡢐}		
+\qngnom{1621}{Phu nhân khen chước rất mầu}{夫人𠸦斫窒牟}		
+\qngnom{1622}{Chiều con mới dạy mặc dầu ra tay}{朝𡥵買𠰺默油𫥨𢬣}		
+\qngnom{1623}{Sửa sang buồm gió lèo mây}{𢯢𨖅帆𫗄橑𩄲}		
+\qngnom{1624}{Khuyển, Ưng lại chọn một bầy côn quang}{犬鷹吏撰𱥺𠍣棍桄}		
+\qngnom{1625}{Dặn dò hết các mọi đường}{吲𠻀歇各每塘}		
+\qngnom{1626}{Thuận phong một lá vượt sang bể Tề}{順風𱥺𦲿𣾼𨖅𣷭齊}		
+\qngnom{1627}{Nàng từ chiếc bóng song the}{娘自隻𩃳窗𦂛}		
+\qngnom{1628}{Đường kia nỗi nọ như chia mối sầu}{塘箕餒怒如𢺹䋦愁}		
+\qngnom{1629}{Bóng dâu đã xế ngang đầu}{𩃳橷㐌熾昂頭}		
+\qngnom{1630}{Biết đâu ấm lạnh biết đâu ngọt bùi}{別兜廕冷別兜𠮾𫬍}		
+\qngnom{1631}{Tóc thề đã chấm ngang vai}{𩯀誓㐌譖昂𦠘}		
+\qngnom{1632}{Nào lời non nước nào lời sắt son}{芇𠳒𡽫渃芇𠳒鉄𣘈}		
+\qngnom{1633}{Sắn bìm chút phận con con}{𦼛𦹴𡭧分𡥵𡥵}		
+\qngnom{1634}{Khuôn duyên biết có vuông tròn cho chăng}{囷緣別固𣃱𡃋朱庄}		
+\qngnom{1635}{Thân sao nhiều nỗi bất bằng}{身牢𡗉餒不平}		
+\qngnom{1636}{Liều như Ả tố cung trăng nghĩ nào}{料如妸嫊宮𦝄𢪀芇}		
+\qngnom{1637}{Đêm thu gió lọt song đào}{𣎀秋𫗄𢯰窻桃}		
+\qngnom{1638}{Nửa vành trăng khuyết ba sao giữa trời}{姅鑅𦝄鈌𠀧𬁖𡧲𡗶}		
+\qngnom{1639}{Nén hương đến trước phật đài}{𤓢香旦𠓀𫢋臺}		
+\qngnom{1640}{Nỗi lòng khấn chửa cạn lời vân vân}{餒𢚸𭝫渚𣴓𠳒云云}		
+\qngnom{1641}{Dưới hoa dậy lũ ác nhân}{𤲂花𧻭𠎪惡人}		
+\qngnom{1642}{Ầm ầm khốc quỉ kinh thần nhẩy ra}{喑喑哭鬼驚神𧿆𫥨}		
+\qngnom{1643}{Đầy sân gươm tuốt sáng loà}{𣹓𡑝鎌捽𤏬𤍶}		
+\qngnom{1644}{Thất kinh nàng chửa biết là làm sao}{失驚娘渚別𱺵爫牢}		
+\qngnom{1645}{Thuốc mê đâu đã rẩy vào}{茦迷兜㐌𢱓𠓨}		
+\qngnom{1646}{Mơ màng như giấc chiêm bao biết gì}{𢠩忙如聀占包別咦}		
+\qngnom{1647}{Đặt ngay lên ngựa tức thì}{達𣦍𨖲馭即時}		
+\qngnom{1648}{Phòng thêu viện sách bốn bề lửa dong}{房𬘏院冊𦊚皮焒炵}		
+\qngnom{1649}{Sẵn thây vô chủ bên sông}{産尸無主边滝}		
+\qngnom{1650}{Đem vào để đánh lận sòng ai hay}{\đem  𠓨底打吝𠼾埃𫨩}	
+\qngnom{1651}{Tôi đòi phách lạc hồn bay}{碎𠾕魄落魂𢒎}		
+\qngnom{1652}{Xông pha bụi cỏ gốc cây ẩn mình}{衝坡蓓𦹵㭲𣘃隱命}		
+\qngnom{1653}{Thúc ông nhà cũng gần quanh}{束翁茄拱𧵆𨒺}		
+\qngnom{1654}{Chợt trông ngọn lửa thất kinh rụng rời}{秩𬂙𦰟焒失驚用移}		
+\qngnom{1655}{Tớ thầy chạy thẳng đến nơi}{伵柴𧼋𥊢旦坭}		
+\qngnom{1656}{Tơi bời tưới lửa tìm người lao xao}{𥯒排𢱓焒尋𠊛劳敲}		
+\qngnom{1657}{Gió cao ngọn lửa càng cao}{𫗄高𦰟焒強高}		
+\qngnom{1658}{Tôi đòi tìm đủ nàng nào thấy đâu}{碎𠾕尋𲄋娘芇𧡊兜}		
+\qngnom{1659}{ Hớt hơ hớt hải nhìn nhau}{𠖯虚𠖯海𥆾𠑬}		
+\qngnom{1660}{Giếng sâu bụi rậm trước sau tìm quàng}{汫溇蓓葚𠓀𡢐尋咣}		
+\qngnom{1661}{Chạy vào chốn cũ phòng hương}{𧼋𠓨准𡳵房香}		
+\qngnom{1662}{Trong than thấy một đống xương cháy tàn}{𥪞炭𧡊𱥺埬𩩫𤈜殘}		
+\qngnom{1663}{Ngay tình ai biết mưu gian}{𣦍情埃別謀奸}		
+\qngnom{1664}{Hẳn nàng thôi lại có bàn rằng ai}{罕娘催吏固盤浪埃}		
+\qngnom{1665}{Thúc ông rơi giọt vắn dài}{束翁洡湥𥐆𨱽}		
+\qngnom{1666}{Nghĩ con vắng vẻ thương người nết na}{𢪀𡥵永𨤔傷𠊛󰞺那}		
+\qngnom{1667}{Di hài nhặt sắp về nhà}{遺骸抇拉𧗱茄}		
+\qngnom{1668}{Nào là khâm liệm nào là tang trai}{芇𱺵衾殮芇𱺵喪齋}		
+\qngnom{1669}{Lễ thường đã đủ một hai}{礼常㐌𲄋𱥺𠄩}		
+\qngnom{1670}{Lục trình chàng cũng đến nơi bấy giờ}{陆程払拱旦坭闭𣇞}		
+\qngnom{1671}{Bước vào chốn cũ lầu thư}{𨀈𠓨准𡳵楼書}		
+\qngnom{1672}{Tro than một đống, nắng mưa bốn tường}{烣炭𱥺埬𣌝湄𦊚墻}		
+\qngnom{1673}{Sang nhà cha tới trung đường}{𨖅茄吒細中堂}		
+\qngnom{1674}{Linh sàng bài vị thờ nàng ở trên}{灵床牌位蜍娘於𨕭}		
+\qngnom{1675}{Hỡi ôi! Nói hết sự duyên}{唉喂呐歇事緣}		
+\qngnom{1676}{Tơ tình đứt ruột lửa phiền cháy gan}{絲情𠞹𦛌焒煩𤈜肝}		
+\qngnom{1677}{Gieo mình vật vã khóc than}{招命勿𡳎哭嘆}		
+\qngnom{1678}{"Con người thế ấy thác oan thế này}{𡥵𠊛世意𣨰冤世尼}		
+\qngnom{1679}{Chắc rằng mai trúc lại vầy}{質浪梅竹吏圍}		
+\qngnom{1680}{Ai hay vĩnh quyết là ngày đưa nhau".}{埃𫨩永訣𱺵𣈗迻𠑬}		
+\qngnom{1681}{Thương càng nghĩ, nghĩ càng đau}{傷強𢪀𢪀強𤴬}		
+\qngnom{1682}{Đoạn trường ai có qua cầu mới hay}{断腸埃固戈橋買𫨩}		
+\qngnom{1683}{Gần miền nghe có một thầy}{𧵆沔𦖑固𱥺柴}		
+\qngnom{1684}{Phi phù trí quỉ cao tay thông huyền}{飛符致鬼高𢬣通玄}		
+\qngnom{1685}{Trên Tam đảo, dưới Cửu tuyền}{𨕭三島𤲂九泉}		
+\qngnom{1686}{Tìm đâu thì cũng biết tin rõ ràng}{尋兜時拱別信𤑟𤉜}		
+\qngnom{1687}{Sắm sanh lễ vật rước sang}{攕生礼物逴𨖅}		
+\qngnom{1688}{Xin tìm cho thấy mặt nàng hỏi han}{吀尋朱𧡊𩈘娘𠳨𠻃}		
+\qngnom{1689}{Đạo nhân phục trước tịnh đàn}{道人伏𠓀淨壇}		
+\qngnom{1690}{Xuất thần giây phút chưa tàn nén hương}{出神𦀊丿猪殘𤓢香}		
+\qngnom{1691}{Trở về minh bạch nói tường}{阻𧗱明白呐詳}		
+\qngnom{1692}{"Mặt nàng chẳng thấy việc nàng đã tra}{𩈘娘拯𧡊𭛣娘㐌查}		
+\qngnom{1693}{Người này nặng nghiệp oan gia}{𠊛尼𥘀業寃家}		
+\qngnom{1694}{Còn nhiều nợ lắm sao đà thác cho}{群𡗉𡢻𡗋牢它𣨰朱}		
+\qngnom{1695}{Bột cung đương mắc nạn to}{孛宮當𢹇難蘇}		
+\qngnom{1696}{Một năm nữa mới thăm dò được tin}{𱥺𢆥女買𠶀𠻀特信}		
+\qngnom{1697}{Hai bên giáp mặt nhiều phen}{𠄩边夾𩈘𡗉番}		
+\qngnom{1698}{Muốn nhìn mà chẳng dám nhìn, lạ thay".}{闷𥆾麻拯監𥆾𨓐台}		
+\qngnom{1699}{Điều đâu nói lạ dường này}{條兜呐𨓐羕尼}		
+\qngnom{1700}{Sự nàng đã thế lời thầy dám tin}{事娘㐌世𠳒柴監信}		
+\qngnom{1701}{Chẳng qua đồng cốt quàng xiên}{拯戈僮傦光𠉟}		
+\qngnom{1702}{Người đâu mà lại thấy trên cõi trần}{𠊛兜麻吏𧡊𨕭𡎝塵}		
+\qngnom{1703}{Tiếc hoa những ngậm ngùi xuân}{惜花仍唅𠿯春}		
+\qngnom{1704}{Thân này dễ lại mấy lần gặp tiên}{身尼易吏𱥯吝﨤仙}		
+\qngnom{1705}{Đành rằng nàng đã cửu nguyên}{仃浪娘㐌九原}		
+\qngnom{1706}{Hay đâu địa ngục ở miền nhân gian}{𫨩兜地獄於沔人間}		
+\qngnom{1707}{Khuyển, Ưng đã đắt mưu gian}{犬鷹㐌𠿲謀奸}		
+\qngnom{1708}{Đem nàng đưa xuống để yên dưới thuyền}{	\đem   娘 迻𫴋底安𤲂船}	
+\qngnom{1709}{Buồm cao lèo thẳng cánh suyền}{帆高繚𥊢𦑃遄}		
+\qngnom{1710}{Đè chừng vô Tích băng miền vượt sang}{提澄無錫氷沔𣾼𨖅}		
+\qngnom{1711}{Giã đò, lên trước sảnh đường}{也艔𨖲𠓀廳堂}		
+\qngnom{1712}{Khuyển, Ưng hai đứa nộp nàng dâng công}{犬鷹𠄩𠀲納娘𤼸功}		
+\qngnom{1713}{Đem nàng bỏ xuống cửa phòng}{\đem   娘 補𫴋𲈾房}	
+\qngnom{1714}{Hãy còn thiếp phút giấc nồng chưa phai}{唉群帖丿聀燶渚派}		
+\qngnom{1715}{Mơ màng chợt tỉnh hồn mai}{𢠩忙秩醒魂梅}		
+\qngnom{1716}{Cửa nhà đâu tá lâu đài nào đây}{𲈾茄兜佐楼臺芇低}		
+\qngnom{1717}{Bàng hoàng dở tỉnh dở say}{徬徨𱠎醒𱠎醝}		
+\qngnom{1718}{Sảnh đường mảng tiếng đòi ngay lên hầu}{廳堂𠻵㗂𠾕𣦍𨖲侯}		
+\qngnom{1719}{Liễu hoàn lên xuống giục mau}{了鬟𨖲𫴋𠽖㕰}		
+\qngnom{1720}{Hãi hùng nàng mới theo sau mọi người}{駭雄娘買蹺𡢐每𠊛}		
+\qngnom{1721}{Ngước trông toà rộng dãy dài}{𥈴𬂙座𢌌圯𨱽}		
+\qngnom{1722}{Thiên quan trủng tể có bài treo trên}{天官冢宰固牌撩𨕭}		
+\qngnom{1723}{Ban ngày sáp thắp đôi bên}{班𣈗蠟𤏧堆边}		
+\qngnom{1724}{Giữa giường Thất bảo ngồi lên một bà}{𡨌床七宝𡓮𨖲𱥺𱙘}		
+\qngnom{1725}{Gạn gùng ngọn hỏi ngành tra}{𠲟𠴛𦰟𠳨梗查}		
+\qngnom{1726}{Sự mình nàng phải cứ mà gửi thưa}{事命娘沛據麻𠳚𠽔}		
+\qngnom{1727}{Bất tình nổi trận mây mưa}{不情浽陣𩄲湄}		
+\qngnom{1728}{Mắng rằng: “giống khéo bơ thờ quen thân}{𠻵浪種窖巴蜍悁身}		
+\qngnom{1729}{Con này chẳng phải thiện nhân}{𡥵尼拯沛善人}		
+\qngnom{1730}{Chẳng phường trốn chúa thì quân lộn chồng}{拯坊遁主時軍論𫯳}		
+\qngnom{1731}{Ra tuồng mèo mả gà đồng}{𫥨傱猫𡏢𪃴同}		
+\qngnom{1732}{Ra tuồng lúng túng chẳng xong bề nào}{𦋦傱𨻫縱拯双皮芇}		
+\qngnom{1733}{Đã đem mình bán cửa tao}{㐌	\đem  命半𲈾𠋺}	
+\qngnom{1734}{Lại còn khủng khỉnh làm cao thế này}{吏群孔頃爫高世尼}		
+\qngnom{1735}{Nào là gia pháp nọ bay}{芇𱺵家法怒𠎩}		
+\qngnom{1736}{Hãy cho ba chục biết tay một lần".}{唉朱𠀧𨔿別𢬣𱥺吝}		
+\qngnom{1737}{Liễu hoàn trên dưới dạ rân}{了鬟𨕭𤲂㖡噒}		
+\qngnom{1738}{Dẫu rằng trăm miệng khôn phân nhẽ nào}{酉浪𤾓𠱄坤分𨤰芇}		
+\qngnom{1739}{ Trúc côn ra sức dập vào}{竹棍𫥨飭拉𠓨}		
+\qngnom{1740}{Thịt nào chẳng nát gan nào chẳng kinh}{𦧘芇拯󰞺肝芇拯驚}		
+\qngnom{1741}{Xót thay đào lý một cành}{㤕台桃李𱥺梗}		
+\qngnom{1742}{Một phen mưa gió tan tành một phen}{𱥺番湄𫗄散情𱥺番}		
+\qngnom{1743}{Hoa Nô truyền dạy đổi tên}{花奴傳𠰺𢬭𠸜}		
+\qngnom{1744}{Buồng the dạy ép vào phiên thị tì}{𢩣𦂛𠰺𠶟𠓨番侍婢}		
+\qngnom{1745}{Ra vào theo lũ thanh y}{𫥨𠓨蹺𠎪青衣}		
+\qngnom{1746}{Dãi dầu tóc rối da chì quản bao}{𤋵油𩯀𦇒䏧鈘管包}		
+\qngnom{1747}{Quản gia có một mụ nào}{管家固𱥺𠋦芇}		
+\qngnom{1748}{Thấy người thấy nết ra vào mà thương}{𧡊𠊛𧡊󰞺𫥨𠓨麻傷}		
+\qngnom{1749}{Khi trà chén, khi thuốc thang}{欺茶𡃹欺茦湯}		
+\qngnom{1750}{Giúp lời phương tiện mở đường hiếu sinh}{𠢞𠳒方便𨷑塘好生}		
+\qngnom{1751}{Dạy rằng: "May rủi đã đành}{𠰺浪枚𡂳㐌仃}		
+\qngnom{1752}{Liễu bồ mình giữ lấy mình cho hay}{柳蒲命𡨹𥙩命朱𫨩}		
+\qngnom{1753}{Cũng là oan nghiệp chi đây}{拱𱺵寃業之低}		
+\qngnom{1754}{Sa cơ mới đến thế này chẳng dưng}{沙機買旦世尼庄仍}		
+\qngnom{1755}{Ở đây tai vách mạch dừng}{於低𦖻壁脈棱}		
+\qngnom{1756}{Thấy ai quen thuộc cũng đừng nhìn chi}{𧡊埃悁屬拱𣫲𥆾之}		
+\qngnom{1757}{Kẻo khi sấm sét bất kì}{矯欺𩆐𩄰不期}		
+\qngnom{1758}{Con sâu cái kiến kêu gì được oan”.}{𡥵溇丐蜆呌咦特冤}		
+\qngnom{1759}{Nàng càng giọt ngọc như chan}{娘強湥玉如滇}		
+\qngnom{1760}{Nỗi lòng luống những bàn hoàn niềm tây}{餒𢚸𨻫仍盤桓念西}		
+\qngnom{1761}{Phong trần kiếp chịu đã đầy}{風塵刧𠹾㐌𣹓}		
+\qngnom{1762}{Lầm than lại có thứ này bằng hai}{淋炭吏固次尼平𠄩}		
+\qngnom{1763}{Phận sao bạc chẳng vừa thôi}{分牢薄拯皮催}		
+\qngnom{1764}{Khăng khăng buộc mãi lấy người hồng nhan}{康康𥾾買𥙩𠊛紅顔}		
+\qngnom{1765}{Đã đành túc trái tiền oan}{㐌仃夙債前寃}		
+\qngnom{1766}{Cũng liều ngọc nát hoa tàn mà chi}{拱料玉󰞺花殘麻之}		
+\qngnom{1767}{Những là nương náu qua thì}{仍𱺵𢭗搙戈時}		
+\qngnom{1768}{Tiểu thư phải buổi mới về ninh gia}{小姐沛𣇜買𧗱寧家}		
+\qngnom{1769}{Mẹ con trò chuyện lân la}{媄𡥵𠻀傳鄰𱺵}		
+\qngnom{1770}{Phu nhân lại gọi nàng ra dạy lời}{夫人吏噲娘𫥨𠰺𠳒}		
+\qngnom{1771}{Tiểu thư dưới trướng thiếu người}{小姐𤲂帳少𠊛}		
+\qngnom{1772}{Cho về bên ấy theo đòi lầu trang}{朱𧗱边意蹺𠾕楼粧}		
+\qngnom{1773}{Lĩnh lời nàng mới theo sang}{領𠳒娘買蹺𨖅}		
+\qngnom{1774}{Biết đâu địa ngục thiên đàng là đâu}{別兜地獄天堂𱺵兜}		
+\qngnom{1775}{Sớm khuya khăn mặt, lược đầu}{𣋽𣅘巾𩈘略頭}		
+\qngnom{1776}{Phận con hầu giữ con hầu dám sai}{分𡥵侯𡨹𡥵侯監差}		
+\qngnom{1777}{Có khi êm ả chiều trời}{固欺淹妸朝𡗶}		
+\qngnom{1778}{Trúc tơ hỏi đến nghề chơi mọi ngày}{竹絲𠳨旦藝𨔈每𣈗}		
+\qngnom{1779}{Lĩnh lời nàng mới lựa dây}{領𠳒娘買攄𦀊}		
+\qngnom{1780}{Nỉ non thánh thót dễ say lòng người}{𠰚𡽫𡃑説易醝𢚸𠊛}		
+\qngnom{1781}{Tiểu thư xem cũng thương tài}{小姐䀡拱傷才}		
+\qngnom{1782}{Khuôn uy dường cũng bớt vài bốn phân}{囷威羕拱扒𠄽𦊚分}		
+\qngnom{1783}{Cửa người đầy đoạ chút thân}{𲈾𠊛𣹓墮𡭧身}		
+\qngnom{1784}{Sớm than thở bóng, khuya năn nỉ lòng}{𣋽嘆咀𩃳𣅘𢟒𢘝𢚸}		
+\qngnom{1785}{Lâm Tri chút nghĩa đèo bòng}{臨淄𡭧義㧅𣠑}		
+\qngnom{1786}{Nước bèo để chữ tương phùng kiếp sau}{渃䕯底𡨸相逢刧𡢐}		
+\qngnom{1787}{Bốn phương mây trắng một màu}{𦊚方𩄲𤽸𱥺牟}		
+\qngnom{1788}{Trông vời cố quốc biết đâu là nhà}{𬂙撝故國別兜𱺵茄}		
+\qngnom{1789}{Lần lần tháng trọn ngày qua}{吝吝𣎃論𣈗戈}		
+\qngnom{1790}{Nỗi gần nào biết đường xa thế này}{餒𧵆芇別塘賒世尼}		
+\qngnom{1791}{Lâm Tri từ thuở uyên bay}{臨淄自課鴛𢒎}		
+\qngnom{1792}{Phòng không thương kẻ tháng ngày chiếc thân}{房空傷几𣎃𣈗隻身}		
+\qngnom{1793}{Mày ai trăng mới in ngần}{𪵟埃𦝄買印痕}		
+\qngnom{1794}{Phấn thừa hương cũ bội phần xót xa}{粉乘香𡳵倍分㤕沙}		
+\qngnom{1795}{Sen tàn cúc lại chiếng hoa}{蓮殘菊吏𦭒花}		
+\qngnom{1796}{Sầu dài ngày vắn đông đà sang xuân}{愁𨱽𣈗𥐆冬它𨖅春}		
+\qngnom{1797}{Tìm đâu cho thấy cố nhân}{尋兜朱𧡊故人}		
+\qngnom{1798}{Lấy câu vận mệnh khuây dần nhớ thương}{𥙩勾運命𢚹寅𢖵傷}		
+\qngnom{1799}{Chạnh niềm nhớ cảnh gia hương}{𢤜念𢖵景家鄕}		
+\qngnom{1800}{Nhớ quê chàng lại tìm đường thăm quê}{𢖵圭払吏尋塘𠶀圭}		
+\qngnom{1801}{Tiểu thư đón cửa giã dề}{小姐迍𲈾啫題}		
+\qngnom{1802}{Hàn huyên vừa cạn mọi bề gần xa}{寒暄皮𠲟每皮𧵆賒}		
+\qngnom{1803}{Nhà hương cao cuốn bức là}{茄香高捲幅𬗢}		
+\qngnom{1804}{Phòng trong truyền gọi nàng ra lạy mừng}{房𥪞傳噲娘𫥨𥛉𢜠}		
+\qngnom{1805}{Bước ra một bước một dừng}{𨀈𫥨𱥺𨀈𱥺𨀊}		
+\qngnom{1806}{Trông xa nàng đã tỏ chừng nẻo xa}{𬂙賒娘㐌𤍊澄𡑩賒}		
+\qngnom{1807}{Phải rằng nắng quáng đèn loà}{沛浪𣌝𤈛畑𤍶}		
+\qngnom{1808}{Rõ ràng ngồi đó chăng là Thúc Sinh}{𤑟𤉜𡓮妬庄𱺵束生}		
+\qngnom{1809}{Bây giờ tình mới tỏ tình}{悲𣇞情買𤍊情}		
+\qngnom{1810}{Thôi thôi đã mắc vào vành chẳng sai}{催催㐌𢹇𠓨鑅拯差}		
+\qngnom{1811}{Chước đâu có chước lạ đời}{斫兜固斫𨓐𠁀}		
+\qngnom{1812}{Người đâu mà lại có người tinh ma}{𠊛兜麻吏固𠊛精魔}		
+\qngnom{1813}{Rõ ràng thiệt lứa đôi ta}{𤑟𤉜舌侶堆些}		
+\qngnom{1814}{Làm ra con ở chủ nhà đôi nơi}{爫𫥨𡥵於主茄堆坭}		
+\qngnom{1815}{Bề ngoài thơn thớt nói cười}{皮外𡃿𡃿呐唭}		
+\qngnom{1816}{Mà trong nham hiểm giết người không dao}{麻𥪞岩險𱥘𠊛空刀}		
+\qngnom{1817}{Bây giờ đất thấp trời cao}{悲𣇞坦濕𡗶高}		
+\qngnom{1818}{Ăn làm sao nói làm sao bây giờ}{咹爫牢呐爫牢悲𣇞}		
+\qngnom{1819}{Càng trông mặt càng ngẩn ngơ}{強𬂙𩈘強謹魚}		
+\qngnom{1820}{Ruột tằm đòi đoạn như tơ rối bời}{𦛌蚕𠾕段如絲𦇒排}		
+\qngnom{1821}{Sợ oai dám chẳng vâng lời}{𢜝威監拯𠳐𠳒}		
+\qngnom{1822}{Cúi đầu nép xuống sân mai một chiều}{儈頭納𫴋𡑝梅𱥺朝}		
+\qngnom{1823}{Sinh đà phách lạc hồn xiêu}{生它魄落魂漂}		
+\qngnom{1824}{Thương ôi nọ chẳng nàng Kiều ở đây}{傷喂怒拯娘翹於低}		
+\qngnom{1825}{Nhân làm sao đến thế này}{因爫牢旦世尼}		
+\qngnom{1826}{Thôi thôi ta đã mắc tay ai rồi}{催催些㐌𢹇𢬣埃耒}		
+\qngnom{1827}{Sợ quen dám ngỏ ra lời}{𢜝悁監吘𫥨𠳒}		
+\qngnom{1828}{Khôn ngăn giọt ngọc sụt sùi nhỏ sa}{坤垠湥玉湥洡㳶沙}		
+\qngnom{1829}{Tiểu thư trông mặt hỏi tra}{小姐𬂙𩈘𠳨查}		
+\qngnom{1830}{"Mới về có việc chi mà động dung".}{買𧗱固𭛣之麻動容}		
+\qngnom{1831}{Sinh rằng: "Hiếu phục vừa xong}{生浪孝服皮双}		
+\qngnom{1832}{Suy lòng trắc dĩ đau lòng chung thiên”.}{推𢚸陟𡵆𤴬𢚸終天}		
+\qngnom{1833}{Khen rằng: "Hiếu tử đã nên}{𠸦浪孝子㐌𢧚}		
+\qngnom{1834}{Tẩy trần mượn chén giải phiền đêm thu".}{洗塵摱𱔩解煩𣎀秋}		
+\qngnom{1835}{Vợ chồng chén tạc chén thù}{𡞕𫯳𱔩酢𱔩酬}		
+\qngnom{1836}{Bắt nàng rót rượu chực hầu đôi nơi}{扒娘淬𨢇直侯堆坭}		
+\qngnom{1837}{Bắt khoan bắt nhặt đến lời}{扒寬扒日旦𠳒}		
+\qngnom{1838}{Bắt quỳ tận mặt bắt mời tận tay}{扒跪羨𩈘扒𠶆羨𢬣}		
+\qngnom{1839}{Sinh càng như dại như ngây}{生強如𤵺如𬏝}		
+\qngnom{1840}{Giọt dài giọt vắn chén đầy chén vơi}{湥𨱽湥𥐆𱔩𣹓𱔩潙}		
+\qngnom{1841}{Ngoảnh đi chợt nói chợt cười}{𥋓𠫾秩呐秩唭}		
+\qngnom{1842}{Cáo say chàng đã dạm bài lảng ra}{告醝払㐌𡃞排𨃹𫥨}		
+\qngnom{1843}{Tiểu thư vội thét: "Con Hoa}{小姐倍𠯦𡥵花}		
+\qngnom{1844}{Khuyên chàng chẳng cạn thì ta có đòn".}{𡅳払拯𣴓時些固杶}		
+\qngnom{1845}{Sinh càng nát ruột tan hồn}{生強󰞺𦛌散魂}		
+\qngnom{1846}{Chén mời phải ngậm bồ hòn ráo ngay}{𱔩𠶆沛唅蒲丸燥𣦍}		
+\qngnom{1847}{Tiểu thư cười tỉnh nói say}{小姐唭醒呐醝}		
+\qngnom{1848}{Chưa xong cuộc rượu lại bày trò chơi}{渚双局𨢇吏排𠻀𨔈}		
+\qngnom{1849}{Rằng: "Hoa Nô đủ mọi tài}{浪花奴𲄋每才}		
+\qngnom{1850}{Bản đàn thử dạo một bài chàng nghe".}{板弹此𨄹𱥺排払𦖑}		
+\qngnom{1851}{Nàng đà choáng váng tê mê}{娘它𤶏𤷮𤺳迷}		
+\qngnom{1852}{Vâng lời ra trước bình the vặn đàn}{𠳐𠳒𫥨𠓀屏𦂛紊弹}		
+\qngnom{1853}{Bốn dây như khóc như than}{𦊚𦀊如哭如嘆}		
+\qngnom{1854}{Khiến người trên tiệc cũng tan nát lòng}{遣𠊛𨕭席拱散󰞺𢚸}		
+\qngnom{1855}{Cùng chung một tiếng tơ đồng}{共終𱥺㗂絲桐}		
+\qngnom{1856}{Người ngoài cười nụ người trong khóc ngầm}{𠊛外唭𦵚𠊛𥪞哭吟}		
+\qngnom{1857}{Hạt châu lã chã khôn cầm}{曷珠𣳮𣾻坤扲}		
+\qngnom{1858}{Cúi đầu chàng những gạt thầm giọt tương}{儈頭払仍拔󰠐湥湘}		
+\qngnom{1859}{Tiểu thư lại thét lấy nàng:}{小姐吏𠯦𥙩娘}		
+\qngnom{1860}{"Cuộc vui gảy khúc đoạn tràng ấy chi}{局𢝙𢭮曲断腸意之}		
+\qngnom{1861}{Sao chẳng biết ý tứ gì}{牢拯別意思咦}		
+\qngnom{1862}{Cho chàng buồn bã tội thì tại ngươi".}{朱払𢞂把罪時在󰎡}		
+\qngnom{1863}{Sinh càng thảm thiết bồi hồi}{生強慘切徘徊}		
+\qngnom{1864}{Vội vàng nói nói cười cười cho qua}{倍傍呐呐唭唭朱戈}		
+\qngnom{1865}{Giọt rồng canh đã điểm ba}{湥𧏵更㐌點𠀧}		
+\qngnom{1866}{Tiểu thư nhìn mặt dường đà cam tâm}{小姐𥆾𩈘羕它甘心}		
+\qngnom{1867}{Lòng riêng tấp tểnh mừng thầm}{𢚸𥢅㕸𢜫𢜠󰠐}		
+\qngnom{1868}{Đêm này đã bõ đau ngầm lâu nay}{𣎀𫢩㐌𡀨𤴬吟𥹰𫢩}		
+\qngnom{1869}{Sinh càng gan héo ruột đầy}{生強肝𤉗𦛌𣹓}		
+\qngnom{1870}{Nỗi lòng càng nghĩ càng cay đắng lòng}{餒𢚸強𢪀強𠹽𢚸𢚸}		
+\qngnom{1871}{Người vào chung gối loan phòng}{𠊛𠓨終襘鵉房}		
+\qngnom{1872}{Nàng ra tựa bóng đèn chong canh dài}{娘𫥨𢭸𩃳畑𤍑更𨱽}		
+\qngnom{1873}{Bây giờ mới rõ tăm hơi}{悲𣇞買𤑟沁唏}		
+\qngnom{1874}{Máu ghen đâu có lạ đời nhà ghen}{𧖱悭兜固𨓐𠁀茄悭}		
+\qngnom{1875}{Chước đâu rẽ thuý chia uyên}{斫兜𢩽翠𢺺鴛}		
+\qngnom{1876}{Ai ra đường Ấy ai nhìn được ai}{埃𫥨塘意埃𥆾特埃}		
+\qngnom{1877}{Bây giờ một vực một trời}{悲𣇞𱥺域𱥺𡗶}		
+\qngnom{1878}{Hết điều khinh trọng, hết lời thị phi}{歇條輕重歇𠳒是非}		
+\qngnom{1879}{Nhẹ như bấc, nặng như chì}{弭如苝𥘀如鈘}		
+\qngnom{1880}{Gỡ cho ra nợ còn gì là duyên}{𱠆朱𫥨𡢻群咦𱺵緣}		
+\qngnom{1881}{Lỡ làng chút phận thuyền quyên}{𢙲廊𡭧分婵娟}		
+\qngnom{1882}{Bể sâu sóng cả có toàn được vay}{𣷭漊㳥奇固全特噅}		
+\qngnom{1883}{Một mình âm ỷ đêm chầy}{𱥺命陰倚𣎀迡}		
+\qngnom{1884}{Đĩa dầu vơi nước mắt đầy năm canh}{𥒃油潙渃眜𣹓𠄼更}		
+\qngnom{1885}{Sớm khuya hầu hạ đài doanh}{𣋽𣅘侯下臺楹}		
+\qngnom{1886}{Tiểu thư chạm mặt đè tình hỏi tra}{小姐𪮻𩈘提情𠳨查}		
+\qngnom{1887}{Lựa lời nàng mới thưa qua}{攄𠳒娘買疎戈}		
+\qngnom{1888}{Phải khi mình lại xót xa nỗi mình}{沛欺命吏㤕車餒命}		
+\qngnom{1889}{Tiểu thư hỏi lại Thúc Sinh}{小姐𠳨吏束生}		
+\qngnom{1890}{Cậy chàng tra lấy thật tình cho nao}{𢚁払查𥙩寔情朱㝹}		
+\qngnom{1891}{Sinh đà rát ruột như bào}{生它戛𦛌如胞}		
+\qngnom{1892}{Nói ra chẳng tiện, trông vào chẳng đang}{呐𫥨拯便𬂙𠓨拯當}		
+\qngnom{1893}{Những e lại luỵ đến nàng}{仍𠲖吏累旦娘}		
+\qngnom{1894}{Lấy lòng mới sẽ lựa đường hỏi tra}{𥙩𢚸買仕攄塘𠳨查}		
+\qngnom{1895}{Cúi đầu quỳ trước sân hoa}{儈頭跪𠓀𡑝花}		
+\qngnom{1896}{Thân cung nàng mới thảo qua một tờ}{申供娘買草戈𱥺詞}		
+\qngnom{1897}{Diện tiền trình với tiểu thư}{面前呈貝小姐}		
+\qngnom{1898}{Thoắt xem dường cũng ngẩn ngơ chút tình}{脱䀡羕拱謹魚𡭧情}		
+\qngnom{1899}{Liền tay trao lại Thúc Sinh}{連𢬣𢭂吏束生}		
+\qngnom{1900}{Rằng: "Tài nên trọng mà tình nên thương}{浪才𢧚重麻情𢧚傷}		
+\qngnom{1901}{Ví chăng có số giàu sang}{啻庄固数𢀭𢀨}		
+\qngnom{1902}{Giá này dẫu đúc nhà vàng cũng nên}{價尼酉𨯹茄鐄拱𢧚}		
+\qngnom{1903}{Bể trần chìm nổi thuyền quyên}{𣷭塵沉浽婵娟}		
+\qngnom{1904}{Hữu tài thương nỗi vô duyên lạ đời".}{有才傷餒無緣𨓐𠁀}		
+\qngnom{1905}{Sinh rằng: “Thiệt có như lời}{生浪舌固如𠳒}		
+\qngnom{1906}{Hồng nhan bạc mệnh một người nào vay}{紅顔薄命𱥺𠊛芇噅}		
+\qngnom{1907}{Nghìn xưa âu cũng thế này}{𠦳𠸗歐拱世尼}		
+\qngnom{1908}{Từ bi âu liệu bớt tay mới vừa".}{慈悲歐料扒𢬣買皮}		
+\qngnom{1909}{Tiểu thư rằng: "Ý trong tờ}{小姐浪意𥪞詞}		
+\qngnom{1910}{Rắp đem mệnh bạc xin nhờ cửa Không}{㕸	\đem  命薄吀𢘾𲈾空}	
+\qngnom{1911}{Thôi thôi thôi cũng chiều lòng}{催催催拱朝𢚸}		
+\qngnom{1912}{Cũng cho cho nghỉ trong vòng bước ra}{拱朱朱𠉝𥪞𨦩𨀈𫥨}		
+\qngnom{1913}{Sẵn Quan Âm các vườn ta}{産觀音閣園些}		
+\qngnom{1914}{Có cây trăm thước, có hoa bốn mùa}{固𣘃𤾓𡱩固花𦊚務}		
+\qngnom{1915}{Có thảo thụ, có sơn hồ}{固草樹固山湖}		
+\qngnom{1916}{Cho nàng ra đó giữ chùa chép kinh”.}{朱娘𫥨妬𡨹廚劄經}		
+\qngnom{1917}{Tâng tâng trời mới bình minh}{曾曾𡗶買平明}		
+\qngnom{1918}{Hương hoa ngũ cúng sắm sanh lễ thường}{香花五供攕生礼常}		
+\qngnom{1919}{Đưa nàng đến trước Phật đường}{迻娘旦𠓀𫢋堂}		
+\qngnom{1920}{Tam quy ngũ giới cho nàng xuất gia}{三皈五戒朱娘出家}		
+\qngnom{1921}{Áo xanh đổi bức cà sa}{襖撑𢬭幅袈裟}		
+\qngnom{1922}{Pháp danh lại đổi tên ra Trạc Tuyền}{法名吏𢬭𠸜𫥨濯泉}		
+\qngnom{1923}{Sớm khuya tính đủ dầu đèn}{𣋽𣅙并𲄋油畑}		
+\qngnom{1924}{Xuân, Thu cắt sẵn hai tên hương trà}{春秋割産𠄩𠸜香茶}		
+\qngnom{1925}{Nàng từ lánh dấu vườn hoa}{娘自另𨁪園花}		
+\qngnom{1926}{Dường gần rừng tía dường xa bụi hồng}{羕𧵆棱紫羕賒𣻃紅}		
+\qngnom{1927}{Nhân duyên đâu nữa mà mong}{因緣兜女麻懞}		
+\qngnom{1928}{Khỏi điều thẹn phấn tủi hồng thì thôi}{塊條𢢆粉𢣃紅時催}		
+\qngnom{1929}{Phật tiền thảm lấp sầu vùi}{𫢋前慘垃愁𱠩}		
+\qngnom{1930}{Ngày pho thủ tự đêm nồi tâm hương}{𣈗鋪手字𣎀㘨心香}		
+\qngnom{1931}{Mát thay giọt nước cành dương}{沫台湥渃梗楊}		
+\qngnom{1932}{Tro lòng rẩy tắt mọi đường trần duyên}{烣𢚸𢱓𤎕每塘塵緣}		
+\qngnom{1933}{Nâu sồng từ trở màu thiền}{𣘽𣙩自阻牟禅}		
+\qngnom{1934}{Sân thu trăng đã và phen đứng đầu}{𡑝秋𦝄㐌𢽼番𥪸頭}		
+\qngnom{1935}{Cửa thiền then nhặt lưới mau}{𬮌禅杄日䋥毛}		
+\qngnom{1936}{Nói lời trước mặt rơi châu vắng người}{呐𠳒𠓀𩈘淶珠永𠊛}		
+\qngnom{1937}{Gác kinh viện sách đôi nơi}{搁經院册堆坭}		
+\qngnom{1938}{Trong gang tấc lại gấp mười quan san}{𥪞𡬼𡬷吏𠍭𨑮𬮦山}		
+\qngnom{1939}{Những là ngậm thở nuốt than}{仍𱺵唅咀𠺶嘆}		
+\qngnom{1940}{Tiểu thư phải buổi vấn an về nhà}{小姐沛𣇜問安𧗱茄}		
+\qngnom{1941}{Thừa cơ Sinh mới lẻn ra}{乘機生買𨇍𫥨}		
+\qngnom{1942}{Xăm xăm đến mé vườn hoa với nàng}{侵侵旦𠃅園花貝娘}		
+\qngnom{1943}{Sụt sùi giở nỗi đoạn trường}{𠸂𠱤𠶁餒断腸}		
+\qngnom{1944}{Giọt châu tầm tã ướt tràng áo xanh}{湥珠潯瀉㵣𧛇襖撑}		
+\qngnom{1945}{"Đã cam chịu bạc với tình}{㐌甘𠹾萡貝情}		
+\qngnom{1946}{Chúa xuân để tội một mình cho hoa}{主春底罪𱥺命朱花}		
+\qngnom{1947}{Thấp cơ thua trí đàn bà}{濕機輸智彈𱙘}		
+\qngnom{1948}{Trông vào đau ruột nói ra ngại lời}{𬂙𠓨𤴬𦛌呐𫥨礙𠳒}		
+\qngnom{1949}{Vì ta cho luỵ đến người}{為些朱累旦𠊛}		
+\qngnom{1950}{Cát lầm ngọc trắng thiệt thòi xuân xanh}{㵧淋玉𤽸舌𠻓春撑}		
+\qngnom{1951}{Quản chi lên gác xuống ghềnh}{管之𨖲𣴜𫴋涼}		
+\qngnom{1952}{Cũng toan sống thác với tình cho xong}{拱算𤯨𣨰貝情朱双}		
+\qngnom{1953}{Tông đường chút chửa cam lòng}{宗堂𡭧渚甘𢚸}		
+\qngnom{1954}{Cắn răng bẻ một chữ đồng làm hai}{哏𪘵𢯏𱥺𡨸同爫𠄩}		
+\qngnom{1955}{Thẹn mình đá nát vàng phai}{𢢆命跢󰞺鐄派}		
+\qngnom{1956}{Trăm thân dễ chuộc một lời được sao".}{𤾓身易贖𱥺𠳒特牢}		
+\qngnom{1957}{Nàng rằng: “Chiếc bách sóng đào}{娘浪隻柏㳥濤}		
+\qngnom{1958}{Nổi chìm cũng mặc lúc nào rủi may}{浽沉拱默𣅶芇󰇀枚}		
+\qngnom{1959}{Chút thân quằn quại vũng lầy}{𡭧身𠹴𠶔淎洡}		
+\qngnom{1960}{Sống thừa còn tưởng đến rày nữa sao}{𤯨乘群想旦𣈙女牢}		
+\qngnom{1961}{Cũng liều một giọt mưa rào}{拱料𱥺湥湄𩆋}		
+\qngnom{1962}{Mà cho thiên hạ trông vào cũng hay}{麻朱天下𬂙𠓨拱𫨩}		
+\qngnom{1963}{Trót vì cầm đã bén dây}{啐為琴㐌𤊰𦀊}		
+\qngnom{1964}{Chẳng trăm năm cũng một ngày duyên ta}{拯𤾓𢆥拱𱥺𣈗緣些}		
+\qngnom{1965}{Liệu bài mở cửa cho ra}{料排𨷑𲈾朱𫥨}		
+\qngnom{1966}{Ấy là tình nặng ấy là ân sâu".}{意𱺵情𥘀意𱺵恩溇}		
+\qngnom{1967}{Sinh rằng: "Riêng tưởng bấy lâu}{生浪𥢅想閉𥹰}		
+\qngnom{1968}{Lòng người nham hiểm biết đâu mà lường}{𢚸𠊛岩險別兜麻量}		
+\qngnom{1969}{Sợ khi giông tố phụ phàng}{𢜝欺𬲄𬲃負傍}		
+\qngnom{1970}{Thiệt riêng đấy cũng lại càng cực đây}{舌𥢅帝拱吏強極低}		
+\qngnom{1971}{Liệu mà xa chạy cao bay}{料麻賒𧼋高𢒎}		
+\qngnom{1972}{Ái ân ta có ngần này mà thôi}{愛恩些固垠尼麻催}		
+\qngnom{1973}{Bây giờ kẻ ngược người xuôi}{悲𣇞几虐𠊛吹}		
+\qngnom{1974}{Biết bao giờ lại nối lời nước non}{別包𣇞吏綏𠳒渃𡽫}		
+\qngnom{1975}{Dẫu rằng sông cạn đá mòn}{酉浪滝𣴓跢𱱊}		
+\qngnom{1976}{Con tằm đến thác cũng còn vương tơ".}{昆蚕旦𣨰拱群王絲}		
+\qngnom{1977}{Cùng nhau kể lể sau xưa}{共𠑬計𠲥𡢐𠸗}		
+\qngnom{1978}{Nói rồi lại nói lời chưa hết lời}{呐耒吏呐𠳒猪歇𠳒}		
+\qngnom{1979}{Mặt trông tay chẳng nỡ dời}{𩈘𬂙𢬣拯𡝖移}		
+\qngnom{1980}{Hoa tì đã động tiếng người nẻo xa}{花婢㐌動㗂𠊛𡑩賒}		
+\qngnom{1981}{Nhịn ngừng nuốt tủi đứng ra}{忍𱐁𠺶𢣃𥪸𫥨}		
+\qngnom{1982}{Tiểu thư đâu đã rẽ hoa bước vào}{小姐兜㐌𥘶花𨀈𠓨}		
+\qngnom{1983}{Cười cười nói nói ngọt ngào}{唭唭呐呐𠮾嗷}		
+\qngnom{1984}{Hỏi chàng mới ở chốn nào lại chơi}{𠳨払買於准芇吏𨔈}		
+\qngnom{1985}{Dối quanh Sinh mới liệu lời}{嚉𨒺生買料𠳒}		
+\qngnom{1986}{Tìm hoa quá bước xem người viết kinh}{尋花過𨀈䀡𠊛曰經}		
+\qngnom{1987}{Khen rằng: "Bút pháp đã tinh}{𠸦浪筆法㐌精}		
+\qngnom{1988}{So vào với thiếp Lan Đình nào thua}{搊𠓨貝帖蘭亭芇輸}		
+\qngnom{1989}{Tiếc thay lưu lạc giang hồ}{惜台流洛江湖}		
+\qngnom{1990}{Nghìn vàng thật cũng nên mua lấy tài".}{𠦳鐄舌拱𢧚模𥙩才}		
+\qngnom{1991}{Thuyền trà cạn chén hồng mai}{婵茶𣴓𱔩紅梅}		
+\qngnom{1992}{Thong dong nối gót thư trai cùng về}{從容綏𨃴書齋共𧗱}		
+\qngnom{1993}{Nàng càng e lệ ủ ê}{娘強𠲖唳塢醯}		
+\qngnom{1994}{Kề tai hỏi lại hoa tì trước sau}{掑𦖻𠳨吏花婢𠓀𡢐}		
+\qngnom{1995}{Hoa rằng: "Bà đến đã lâu}{花浪𱙘旦㐌𥹰}		
+\qngnom{1996}{Dừng chân đứng lại độ đâu nửa giờ}{𥩯蹎𥪸吏度兜姅𣇞}		
+\qngnom{1997}{Rành rành kẽ tóc chân tơ}{伶伶技𩯀蹎絲}		
+\qngnom{1998}{Mấy lời nghe hết đã dư tỏ tường}{𱥯𠳒𦖑歇㐌餘𤍊詳}		
+\qngnom{1999}{Bao nhiêu đoạn khổ tình thương}{包饒段苦情傖}		
+\qngnom{2000}{Nỗi ông vật vã nỗi nàng thở than}{餒翁勿𡳎餒娘咀嘆}		
+\qngnom{2001}{Ngăn tôi đứng lại một bên}{垠碎𥪸吏𱥺边}		
+\qngnom{2002}{Chán tai rồi mới bước lên trên lầu".}{𱔩𦖻耒買𨀈𨖲𨕭楼}		
+\qngnom{2003}{Nghe thôi kinh hãi xiết đâu}{𦖑催驚駭挈兜}		
+\qngnom{2004}{Đàn bà thế ấy thấy âu một người}{弹𱙘世意𧡊歐𱥺𠊛}		
+\qngnom{2005}{Ấy mấy gan, ấy mấy tài}{意𱥯肝意𱥯才}		
+\qngnom{2006}{Nghĩ càng thêm nỗi sởn gai rụng rời}{𢪀強添餒𤺲荄用移}		
+\qngnom{2007}{Người đâu sâu sắc nước đời}{𠊛兜溇色渃𠁀}		
+\qngnom{2008}{Mà chàng Thúc phải ra người bó tay}{麻払束沛𫥨𠊛抪𢬣}		
+\qngnom{2009}{Thật tang bắt được dường này}{寔賍扒特𱻌尼}		
+\qngnom{2010}{Máu ghen ai cũng chau mày nghiến răng}{𧖱悭埃拱𠺾眉哯𪘵}		
+\qngnom{2011}{Thế mà im chẳng đãi đằng}{世麻淹拯待騰}		
+\qngnom{2012}{Chào mời vui vẻ nói năng dịu dàng}{嘲𠶆𢝙𨤔呐能妙𢬥}		
+\qngnom{2013}{Giận dầu ra dạ thế thường}{恨𠱋𫥨胣世常}		
+\qngnom{2014}{Cười dầu mới thiệt khôn lường hiểm sâu}{唭𠱋買舌坤量險溇}		
+\qngnom{2015}{Thân ta ta phải lo âu}{身些些沛𢗼歐}		
+\qngnom{2016}{Miệng hùm nọc rắn ở đâu chốn này}{𠱄𤞻蝳𧋻於兜准尼}		
+\qngnom{2017}{Ví chăng chắp cánh cao bay}{啻庄执𦑃高𢒎}		
+\qngnom{2018}{Rào cây lâu cũng có ngày bẻ hoa}{樔𣘃𥹰拱固𣈗𢯏花}		
+\qngnom{2019}{Phận bèo bao quản nước sa}{分䕯包管渃沙}		
+\qngnom{2020}{Lênh đênh đâu nữa cũng là lênh đênh}{泠汀兜女拱𱺵泠汀}		
+\qngnom{2021}{Chỉn e quê khách một mình}{診𠲖圭客𱥺命}		
+\qngnom{2022}{Tay không chưa dễ tìm vành ấm no}{𢬣空渚易尋鑅廕𩛂}		
+\qngnom{2023}{Nghĩ đi nghĩ lại quanh co}{𢪀𠫾𢪀吏𨒺孤}		
+\qngnom{2024}{Phật tiền sẵn có mọi đồ kim ngân}{𫢋前産固每圖金銀}		
+\qngnom{2025}{Bên mình giắt để hộ thân}{边命㩫底𫉚身}		
+\qngnom{2026}{Lần nghe canh đã một phần trống ba}{吝𦖑更㐌𱥺份𪔠𠀧}		
+\qngnom{2027}{Cất mình qua ngọn tường hoa}{拮命戈𦰟墻花}		
+\qngnom{2028}{Lần đường theo bóng trăng tà về tây}{𨁮塘蹺𩃳𦝄斜𧗱西}		
+\qngnom{2029}{Mịt mù dặm cát đồi cây}{𩆪霧𨤵㵧頽𣘃}		
+\qngnom{2030}{Tiếng gà điếm nguyệt dấu giầy cầu sương}{㗂𬷤店月𨁪𩌂捄霜}		
+\qngnom{2031}{Canh khuya thân gái dặm trường}{更𣅘身𡛔𨤵長}		
+\qngnom{2032}{Phần e đường sá phần thương dãi dầu}{份𠲖塘舍份傷𤋵油}		
+\qngnom{2033}{Trời đông vừa rạng ngàn dâu}{𡗶東皮𠓁岸橷}		
+\qngnom{2034}{Bơ vơ nào đã biết đâu là nhà}{巴為芇㐌別兜𱺵茄}		
+\qngnom{2035}{Chùa đâu trông thấy nẻo xa}{廚兜𬂙𧡊𡑩賒}		
+\qngnom{2036}{Rành rành Chiêu Ẩn Am ba chữ bài}{伶伶招隱庵𠀧𡨸排}		
+\qngnom{2037}{Xăm xăm gõ mái cửa ngoài}{侵侵𢮭𠃅𬮌外}		
+\qngnom{2038}{Trụ trì nghe tiếng rước mời vào trong}{住持𦖑㗂逴𠶆𠓨𥪞}		
+\qngnom{2039}{Thấy màu ăn mặc nâu sồng}{𧡊牟咹𧞾𣘽𣙩}		
+\qngnom{2040}{Giác Duyên sư trưởng lành lòng liền thương}{𮗓緣師張𫅜𢚸連傷}		
+\qngnom{2041}{Gạn gùng ngành ngọn cho tường}{𠴞𠴛梗𦰟朱詳}		
+\qngnom{2042}{Lạ lùng nàng hãy tìm đường nói quanh}{𨓐𨓡娘唉尋塘呐𨒺}		
+\qngnom{2043}{Tiểu thiền quê ở Bắc Kinh}{小禅圭於北京}		
+\qngnom{2044}{Quy sư quy Phật tu hành bấy lâu}{皈師皈佛脩行闭𥹰}		
+\qngnom{2045}{Bản sư rồi cũng đến sau}{本師耒拱旦𡢐}		
+\qngnom{2046}{Dạy đưa pháp bảo sang hầu sư huynh}{𠰺迻法宝𨖅侯師兄}		
+\qngnom{2047}{Rày vâng diện hiến rành rành}{𣈙𠳐面献伶伶}		
+\qngnom{2048}{Chuông vàng khánh bạc bên mình giở ra}{鍾鐄磬鉑边命𢷣𫥨}		
+\qngnom{2049}{Xem rồi sư mới dạy qua:}{䀡耒師買𠰺戈}		
+\qngnom{2050}{“Phải ni Hằng Thuỷ là ta hậu tình}{沛尼恒水𱺵些厚情}		
+\qngnom{2051}{Chỉn e đường sá một mình}{診𠵱塘舍𱥺命}		
+\qngnom{2052}{Ở đây chờ đợi sư huynh ít ngày”.}{於低除待師兄𠃣𣈗}		
+\qngnom{2053}{Gửi thân được chốn am mây}{𢭮身特准庵𩄲}		
+\qngnom{2054}{Muối dưa đắp đổi tháng ngày thong dong}{𪉥荼塔𢬭𣎃𣈗從容}		
+\qngnom{2055}{Kệ kinh câu cũ thuộc lòng}{偈經勾𡳵屬𢚸}		
+\qngnom{2056}{Hương đèn việc cũ trai phòng quen tay}{香畑𭛣𡳵齋房悁𢬣}		
+\qngnom{2057}{Sớm khuya lá bối phướn mây}{𣋽𣅙𦲿貝旛𩄲}		
+\qngnom{2058}{Ngọn đèn khêu nguyệt tiếng chày nện sương}{𦰟畑挑月㗂𣖖𱠻霜}		
+\qngnom{2059}{Thấy nàng thông tuệ khác thường}{𧡊娘聰慧恪常}		
+\qngnom{2060}{Sư càng nể mặt nàng càng vững chân}{師強𢘝𩈘娘強凭蹎}		
+\qngnom{2061}{Cửa thiền vừa buổi cuối xuân}{𲈾禅皮𣇜𡳜春}		
+\qngnom{2062}{Bóng hoa rợp đất vẻ ngân ngang trời}{𩃳花𩄓坦𨤔銀昂𡗶}		
+\qngnom{2063}{Gió quang mây tạnh thảnh thơi}{𫗄光𩄲凈請台}		
+\qngnom{2064}{Có người đàn việt lên chơi cửa già}{固𠊛𣐙越𨖲𨔈𲈾伽}		
+\qngnom{2065}{Giở đồ chuông khánh xem qua}{𱠎圖鍾磬䀡戈}		
+\qngnom{2066}{Khen rằng: “Khéo giống của nhà Hoạn nương”.}{𠸦浪窖種𧵑茄宦娘}		
+\qngnom{2067}{Giác Duyên thực ý lo lường}{𮗓緣寔意𢗼量}		
+\qngnom{2068}{Đêm thanh mới hỏi lại nàng trước sau}{𣎀清買𠳨吏娘𠓀𡢐}		
+\qngnom{2069}{Nghĩ rằng khôn nỗi giấu mầu}{𢪀浪坤餒𨁪牟}		
+\qngnom{2070}{Sự mình nàng mới gót đầu bày ngay}{事命娘買𨃴頭排𣦍}		
+\qngnom{2071}{Bây giờ sự đã dường này}{悲𣇞事㐌𱻌尼}		
+\qngnom{2072}{Phận hèn dầu rủi dầu may tại người}{分𠍦油磊油枚在𠊛}		
+\qngnom{2073}{Giác Duyên nghe nói rụng rời}{𮗓緣𦖑呐用移}		
+\qngnom{2074}{Nửa thương nửa sợ bồi hồi chẳng xong}{姅傷姅𢜝徘徊庄双}		
+\qngnom{2075}{Rỉ tai mới kể sự lòng:}{𠯇𦖻買計事𢚸}		
+\qngnom{2076}{"Ở đây cửa Phật là không hẹp gì}{於低𲈾𫢋𱺵空狹咦}		
+\qngnom{2077}{E chăng những sự bất kì}{𠲖庄仍事不期}		
+\qngnom{2078}{Để nàng cho đến nỗi thì cũng thương}{底娘朱旦餒時拱傷}		
+\qngnom{2079}{Lánh xa trước liệu tìm đường}{另賒𠓀料尋塘}		
+\qngnom{2080}{Ngồi chờ nước đến bằng dường còn quê}{𡓮除渃旦朋𱻌群圭}		
+\qngnom{2081}{Có nhà họ Bạc bên kia}{固茄户薄边箕}		
+\qngnom{2082}{Am mây quen lối đi về dầu hương}{庵𩄲悁𫮇𠫾𧗱油香}		
+\qngnom{2083}{Nhắn sang dặn hết mọi đường}{𠴍𨖅吲歇每塘}		
+\qngnom{2084}{Dọn nhà hãy tạm cho nàng chứa chân”.}{𢮪茄唉暫朱娘躇蹎}		
+\qngnom{2085}{Những mừng được chốn an thân}{仍𢜠特准安身}		
+\qngnom{2086}{Vội vàng nào kịp tính gần tính xa}{倍傍芇及并𧵆并賒}		
+\qngnom{2087}{Nào ngờ cũng tổ bợm già}{芇𪟽拱祖姂𦓅}		
+\qngnom{2088}{Bạc Bà học với Tú Bà đồng môn}{薄𱙘𭓇貝秀𱙘同門}		
+\qngnom{2089}{Thấy nàng mặn phấn tươi son}{𧡊娘󰚷粉鮮𣘈}		
+\qngnom{2090}{Mừng thầm được mối bán buôn có lời}{𢜠忱特䋦半奔固利}		
+\qngnom{2091}{Hư không đặt để nên lời}{虚空達底𢧚𠳒}		
+\qngnom{2092}{Nàng đà nhớn nhác rụng rời lắm phen}{娘它𢀲落用移𡗋番}		
+\qngnom{2093}{Mụ càng xua giục cho liền}{𠋦強摳𠽖朱連}		
+\qngnom{2094}{Lấy lời hung hiểm ép duyên Châu Trần}{𥙩𠳒凶險押緣朱陳}		
+\qngnom{2095}{Rằng: “Nàng muôn dặm một thân}{浪娘𬮙𨤵𱥺身}		
+\qngnom{2096}{Lại mang lấy tiếng dữ gần lành xa}{吏忙𥙩㗂𭁈𧵆𫅜賒}		
+\qngnom{2097}{Giống oan gia, của phá gia}{𥠭冤家𧵑破家}		
+\qngnom{2098}{Còn ai dám chứa vào nhà nữa đây}{群埃監躇𠓨茄女低}		
+\qngnom{2099}{Kíp toan kiếm chốn xe dây}{急算劍准車𦀊}		
+\qngnom{2100}{Không dưng chưa dễ mà bay đường trời}{空仍渚易麻𢒎塘𡗶}		
+\qngnom{2101}{Nơi gần thì chẳng tiện nơi}{坭𧵆時拯便坭}		
+\qngnom{2102}{Nơi xa thì chẳng có người nào xa}{坭賒時拯固𠊚芇賒}		
+\qngnom{2103}{Có chàng Bạc Hạnh cháu nhà}{固払薄倖𡥙茄}		
+\qngnom{2104}{Cũng trong thân thích ruột rà chẳng ai}{拱𥪞親戚𦛌𦓅拯埃}		
+\qngnom{2105}{Cửa hàng buôn bán Châu Thai}{𲈾行奔半州台}		
+\qngnom{2106}{Thật thà có một đơn sai chẳng hề}{舌他固𱥺单差拯兮}		
+\qngnom{2107}{Thế nào nàng cũng phải nghe}{世芇娘拱沛𦖑}		
+\qngnom{2108}{Thành thân rồi sẽ liệu về Châu Thai}{成親耒仕料𧗱州台}		
+\qngnom{2109}{Bấy giờ ai lại biết ai}{闭𣇞埃吏別埃}		
+\qngnom{2110}{Dầu lòng bể rộng sông dài thênh thênh}{油𢚸𣷭𢌌滝𨱽清清}		
+\qngnom{2111}{Nàng dù quyết chẳng thuận tình}{娘油決拯順情}		
+\qngnom{2112}{Trái lời nẻo trước luỵ mình đến sau".}{債𠳒𡑩𠓀累命旦𡢐}		
+\qngnom{2113}{Nàng càng mặt ủ mày chau}{娘強𩈘塢眉咮}		
+\qngnom{2114}{Càng nghe mụ nói càng đau như dần}{強𦖑𠋦呐強𤴬如𢴍}		
+\qngnom{2115}{Nàng càng mặt ủ mày chau}{娘強𩈘塢眉咮}		
+\qngnom{2116}{Thế cùng nàng mới xa gần thở than}{世󰠃娘買賒𧵆咀嘆}		
+\qngnom{2117}{"Thiếp như con én lạc đàn}{妾如𡥵燕落弹}		
+\qngnom{2118}{Phải cung rày đã sợ làn cây cong}{沛弓𣈙㐌𢜝欄𣘃𢏢}		
+\qngnom{2119}{Cùng đường dù tính chữ tòng}{󰠃塘油并𡨸從}		
+\qngnom{2120}{Biết người biết mặt biết lòng làm sao}{別𠊛別𩈘別𢚸爫牢}		
+\qngnom{2121}{Sợ khi muôn một thế nào}{𢜝欺閍𱥺世芇}		
+\qngnom{2122}{Bán hùm buôn sói chắc vào lưng đâu}{半𤞻奔𤢿𠺵𠓨𦡟兜}		
+\qngnom{2123}{Dù ai lòng có sở cầu}{油埃𢚸固所求}		
+\qngnom{2124}{Tâm minh xin quyết với nhau một lời}{心盟吀決貝𠑬𱥺𠳒}		
+\qngnom{2125}{Chứng minh có đất có trời}{証明固坦固𡗶}		
+\qngnom{2126}{Bấy giờ vượt bể ra khơi quản gì”.}{閉𣇞𢵼𣷭𫥨𣾺管咦}		
+\qngnom{2127}{Được lời mụ mới ra đi}{特𠳒𠋦買𦋦𠫾}		
+\qngnom{2128}{Mách tin họ Bạc tức thì sắm sanh}{𠼽信户薄即時攕生}		
+\qngnom{2129}{Một nhà dọn dẹp lanh chanh}{𱥺茄撰揲灵爭}		
+\qngnom{2130}{Quét sân đặt trác rửa bình thắp hương}{𢭯𡑝達桌𣳮瓶𤏧香}		
+\qngnom{2131}{Bạc sinh quỳ xuống vội vàng}{薄生跪𫴋倍傍}		
+\qngnom{2132}{Quá lời nguyện hết Thành hoàng, Thổ công}{過𠳒願歇城隍土公}		
+\qngnom{2133}{Ngoài sân lòng đã tỏ lòng}{外𡑝𢚸㐌𤏣𢚸}		
+\qngnom{2134}{Trong màn làm lễ tơ hồng kết duyên}{𥪞幔爫礼絲紅結緣}		
+\qngnom{2135}{Thành thân mới rước xuống thuyền}{成親買逴𫴋船}		
+\qngnom{2136}{Thuận buồm một lá xuôi miền Châu Thai}{順帆𱥺𦲿吹沔州台}		
+\qngnom{2137}{Thuyền vừa đỗ bến thảnh thơi}{船皮杜𣷷請台}		
+\qngnom{2138}{Bạc sinh lên trước tìm nơi mọi ngày}{薄生𨖲𠓀尋坭每𣈗}		
+\qngnom{2139}{ Cũng nhà hành viện xưa nay}{拱茄行院𠸗󰅒}		
+\qngnom{2140}{Cũng phường bán thịt cũng tay buôn người}{拱坊半𦧘拱𢬣奔𠊛}		
+\qngnom{2141}{Xem người định giá vừa rồi}{䀡𠊛定價皮耒}		
+\qngnom{2142}{Mối hàng một đã ra mười thì buôn}{䋦行沒㐌𫥨𨑮時奔}		
+\qngnom{2143}{Mượn người thuê kiệu rước nàng}{摱𠊛𠾔轎逴娘}		
+\qngnom{2144}{Bạc đem mặt bạc kiếm đường cho xa}{薄	\đem  𩈘薄劍塘朱賒}	
+\qngnom{2145}{Kiệu hoa đặt trước thềm hoa}{轎花達𠓀㙴花}		
+\qngnom{2146}{Bên trong thấy một mụ ra vội vàng}{边𥪞𧡊𱥺𠋦𫥨倍傍}		
+\qngnom{2147}{Đưa nàng vào lạy gia đường}{迻娘𠓨𥛉家堂}		
+\qngnom{2148}{Cũng thần mày trắng cũng phường lầu xanh}{拱神眉𤽸拱坊樓撑}		
+\qngnom{2149}{Thoắt trông nàng đã biết tình}{脱𬂙娘㐌別情}		
+\qngnom{2150}{Chim lồng khôn nhẽ cất mình bay cao}{𪀄篭坤𨤰拮命𢒎高}		
+\qngnom{2151}{Chém cha cái số hoa đào}{㓠吒丐数花桃}		
+\qngnom{2152}{Gỡ ra rồi lại buộc vào như chơi}{𱠎𫥨耒吏𥾾𠓨如𨔈}		
+\qngnom{2153}{Nghĩ đời mà ngán cho đời}{𢪀𠁀麻喭朱𠁀}		
+\qngnom{2154}{Tài tình chi lắm cho trời đất ghen}{才情之𡗋朱𡗶坦慳}		
+\qngnom{2155}{Tiếc thay nước đã đánh phèn}{惜台渃㐌打礬}		
+\qngnom{2156}{Mà cho bùn lại vẩn lên mấy lần}{麻朱𡎛吏沕𨖲𱥯吝}		
+\qngnom{2157}{Hồng quân với khách hồng quần}{洪鈞貝客紅裙}		
+\qngnom{2158}{Đã xoay đến thế còn vần chưa tha}{㐌搓旦世群運渚他}		
+\qngnom{2159}{Lỡ từ lạc bước bước ra}{呂自渃𨀈𨀈𫥨}		
+\qngnom{2160}{Cái thân liệu những từ nhà liệu đi}{丐身料仍自茄料𠫾}		
+\qngnom{2161}{Đầu xanh đã tội tình gì}{頭撑㐌罪情咦}		
+\qngnom{2162}{Má hồng đền quá nửa thì chưa thôi}{𦟐紅𡊰過姅時渚催}		
+\qngnom{2163}{Biết thân chạy chẳng khỏi trời}{別身𧼋拯塊𡗶}		
+\qngnom{2164}{Cũng liều mặt phấn cho rồi ngày xanh}{拱料𩈘粉朱耒𣈗撑}		
+\qngnom{2165}{Lần lừa gió mát trăng thanh}{吝驢𫗄沫𦝄清}		
+\qngnom{2166}{Bỗng đâu có khách biên đình sang chơi}{俸兜固客边庭𨖅𨔈}		
+\qngnom{2167}{Râu hùm hàm én mày ngài}{𩭶𤞻𦛜燕眉𧍋}		
+\qngnom{2168}{Vai năm tấc rộng, thân mười thước cao}{𦠘𠄼𡬷𢌌身𨑮𡱩高}		
+\qngnom{2169}{Đường đường một đấng anh hào}{堂堂𱥺𠎬英豪}		
+\qngnom{2170}{Côn quyền hơn sức, lược thao gồm tài}{棍拳欣飭畧韜𠁟才}		
+\qngnom{2171}{Đội trời đạp đất ở đời}{隊𡗶踏坦於𠁀}		
+\qngnom{2172}{Họ Từ tên Hải vốn người Việt Đông}{户徐𠸜海本𠊛越東}		
+\qngnom{2173}{Giang hồ quen thú vẫy vùng}{江湖悁趣捤摓}		
+\qngnom{2174}{Gươm đàn nửa gánh, non sông một chèo}{鎌弹姅挭𡽫滝𱥺棹}		
+\qngnom{2175}{Qua chơi nghe tiếng nàng Kiều}{戈𨔈𦖑㗂娘翹}		
+\qngnom{2176}{Tấm lòng nhi nữ dễ xiêu anh hùng}{𬌓𢚸兒女易漂英雄}		
+\qngnom{2177}{Thiếp danh đưa đến lầu hồng}{帖名迻旦楼紅}		
+\qngnom{2178}{Hai bên cùng liếc hai lòng cùng ưa}{𠄩边共𥆁𠄩𢚸共𢛨}		
+\qngnom{2179}{Từ rằng: “Tâm phúc tương [cờ/kì]}{徐浪心腹相期}		
+\qngnom{2180}{Phải người trăng gió vật vờ hay sao}{沛𠊛𦝄𩙌勿噅𫨩牢}		
+\qngnom{2181}{Bấy lâu nghe tiếng má đào}{闭𥹰𦖑㗂𦟐桃}		
+\qngnom{2182}{Mắt xanh chẳng để ai vào, có không}{眜撑拯底埃𠓨固空}		
+\qngnom{2183}{Một đời được mấy anh hùng}{𱥺𠁀特𱥯英䧺}		
+\qngnom{2184}{Bõ chi cá chậu chim lồng mà chơi".}{𡀨之𩵜𡊱𪀄篭麻𨔈}		
+\qngnom{2185}{Nàng rằng: "Người dạy quá lời}{娘浪𠊛𠰺過𠳒}		
+\qngnom{2186}{Thân này còn dám xem ai làm thường}{身尼群監䀡埃爫常}		
+\qngnom{2187}{Chút riêng chọn đá thử vàng}{𡭧𥢅𢮪跢此鐄}		
+\qngnom{2188}{Biết đâu mà gửi can tràng vào đâu}{別兜麻𢭮肝腸𠓨兜}		
+\qngnom{2189}{Còn như vào trước ra sau}{群如𠓨𠓀𫥨𡢐}		
+\qngnom{2190}{Ai cho kén chọn vàng thau tại mình".}{埃朱挸𢮪鐄鍮在命}		
+\qngnom{2191}{Từ rằng: "Lời nói hữu tình}{徐浪𠳒呐有情}		
+\qngnom{2192}{Khiến người lại nhớ câu Bình Nguyên Quân}{遣𠊛吏𢖵勾平原君}		
+\qngnom{2193}{Lại đây xem lại cho gần}{吏低䀡吏朱𧵆}		
+\qngnom{2194}{Phỏng tin được một vài phần hay không”.}{倣信特𱥺𠄽份𫨩空}		
+\qngnom{2195}{Thưa rằng: "Lượng cả bao dung}{𠽔浪量奇包容}		
+\qngnom{2196}{Tấn Dương được thấy mây rồng có phen}{晉陽特𧡊𩄲𧏵固番}		
+\qngnom{2197}{Rộng thương cỏ nội hoa hèn}{𢌌傷𦹵内花𠍦}		
+\qngnom{2198}{Chút thân bèo bọt dám phiền mai sau".}{𡭧身䕯浡𪾋煩𣈕𡢐}		
+\qngnom{2199}{Nghe lời vừa ý gật đầu}{𦖑𠳒皮意𩠓頭}		
+\qngnom{2200}{Cười rằng: "Tri kỉ thấy âu mấy người?}{唭浪知己𧡊歐𱥯𠊛}		
+\qngnom{2201}{Khen cho con mắt tinh đời}{𠸦朱𡥵眜精𠁀}		
+\qngnom{2202}{Anh hùng biết giữa trần ai mới già}{英䧺別𡧲塵埃買𦓅}		
+\qngnom{2203}{Một lời đã biết đến ta}{𱥺𠳒㐌別旦些}		
+\qngnom{2204}{Muôn chung nghìn tứ cũng là có nhau”.}{𬮙鍾𠦳駟拱𱺵固𠑬}		
+\qngnom{2205}{Hai bên ý hợp tâm đầu}{𠄩边意合心投}		
+\qngnom{2206}{Khi thân chẳng lọ là cầu mới thân}{欺親拯路𱺵求買親}		
+\qngnom{2207}{Sự lòng ngỏ với băng nhân}{事𢚸吘貝冰人}		
+\qngnom{2208}{Hai trăm lại cứ nguyên ngân chiếu hoàn}{𠄩𤾓吏據原銀照还}		
+\qngnom{2209}{Buồng riêng sửa chốn thanh nhàn}{𢩣𥢅𢯢准清閒}		
+\qngnom{2210}{Đặt giường Thất bảo vây màn Bát tiên}{達床七宝圍幔八仙}		
+\qngnom{2211}{Trai anh hùng, gái thuyền quyên}{𱰼英䧺𡛔婵娟}		
+\qngnom{2212}{Phỉ nguyền bói phượng đẹp duyên cưỡi rồng}{匪願𧴤鳳惵緣騎𧏵}		
+\qngnom{2213}{Nửa năm hương lửa đang nồng}{姅𢆥香焒當濃}		
+\qngnom{2214}{Trượng phu thoắt đã động lòng bốn phương}{丈夫脱㐌動𢚸𦊚方}		
+\qngnom{2215}{Trông vời trời bể mênh mang}{𬂙撝𡗶𣷭溟茫}		
+\qngnom{2216}{Thanh gươm yên ngựa lên đường thẳng giong}{青鎌鞍馭𨖲塘𥊢𨀐}		
+\qngnom{2217}{Nàng rằng: "Phận gái chữ tòng}{娘浪分𡛔𡨸從}		
+\qngnom{2218}{Chàng đi thiếp cũng quyết lòng xin đi”.}{払𠫾妾拱決𢚸吀𠫾}		
+\qngnom{2219}{Từ rằng: “Tâm phủ tương tri}{徐浪心腑相知}		
+\qngnom{2220}{Sao chưa thoát khỏi nữ nhi thường tình}{牢渚脱塊女兒常情}		
+\qngnom{2221}{Bao giờ mười vạn tinh binh}{包𣇞𨑮萬精兵}		
+\qngnom{2222}{Tiếng bề dậy đất bóng tinh rợp đường}{㗂鼙𠰺坦𩃳旌𩄓塘}		
+\qngnom{2223}{Làm cho rõ mặt phi thường}{爫朱𤑟𩈘非常}		
+\qngnom{2224}{Bấy giờ ta sẽ rước nàng nghi gia}{闭𣇞些仕逴娘宜家}		
+\qngnom{2225}{Bằng nay bốn bể không nhà}{朋𫢩𦊚𣷭空茄}		
+\qngnom{2226}{Theo càng thêm bận biết là đi đâu}{蹺強添絆別𱺵𠫾兜}		
+\qngnom{2227}{Đành lòng chờ đó ít lâu}{忊𢚸除妬𠃣𥹰}		
+\qngnom{2228}{Chầy chăng là một năm sau vội gì".}{迡庄𱺵𱥺𢆥𡢐倍咦}		
+\qngnom{2229}{Quyết lời dứt áo ra đi}{決𠳒𠞹襖𫥨𠫾}		
+\qngnom{2230}{Gió đưa bằng tiện đã lìa dặm khơi}{𫗄迻鵬便㐌離𨤵𣾺}		
+\qngnom{2231}{Nàng từ chiếc bóng song mai}{娘自隻𩃳窻梅}		
+\qngnom{2232}{Đêm thâu đằng đẵng nhặt cài then mây}{𣎀輸鄧鄧日掑杄𩄲}		
+\qngnom{2233}{Sân rêu chẳng vẽ dấu giày}{𡑝𦼔拯𦘧𨁪𩌂}		
+\qngnom{2234}{Cỏ cao hơn thước liễu gầy vài phân}{𦹵高欣𡱩柳𤷍𠄽分}		
+\qngnom{2235}{Đoái trông muôn dặm tử phần}{兑𬂙𬮙𨤵梓枌}		
+\qngnom{2236}{Hồn quê theo ngọn mây Tần xa xa}{魂圭蹺𦰟𩄲秦賒賒}		
+\qngnom{2237}{Xót thay huyên cỗi xuân già}{㤕台萱𦓊椿𦓅}		
+\qngnom{2238}{Tấm lòng thương nhớ biết là có nguôi}{𬌓𢚸傷𢖵別𱺵固𢢯}		
+\qngnom{2239}{Chốc là mười mấy năm trời}{祝𱺵𨑮𱥯𢆥𡗶}		
+\qngnom{2240}{Còn ra khi đã da mồi tóc sương}{群𫥨欺㐌䏧瑁𩯀霜}		
+\qngnom{2241}{Tiếc thay chút nghĩa cũ càng}{惜台𡭧義𡳵強}		
+\qngnom{2242}{Dẫu lìa ngó ý còn vương tơ lòng}{酉離𦬶意群王絲𢚸}		
+\qngnom{2243}{Duyên em dầu nối chỉ hồng}{緣㛪油綏𥿗紅}		
+\qngnom{2244}{Lẽ ra khi đã tay bồng tay mang}{理𫥨欺㐌𢬣𢸚𢬣𫼳}		
+\qngnom{2245}{Tấc lòng cố quốc tha hương}{𡬷𢚸故國他鄕}		
+\qngnom{2246}{Đường kia nỗi nọ ngổn ngang bời bời}{塘箕餒怒滾昂排排}		
+\qngnom{2247}{Cánh hồng bay bổng tuyệt vời}{𦑃鴻𢒎俸絶撝}		
+\qngnom{2248}{Đã mòn con mắt phương trời đăm đăm}{㐌𱱊𡥵眜方𡗶㴷㴷}		
+\qngnom{2249}{Đêm ngày luống những âm thầm}{𣎀𣈗𨻫仍陰忱}		
+\qngnom{2250}{Lửa binh đâu đã ầm ầm một phương}{焒兵兜㐌喑喑𱥺方}		
+\qngnom{2251}{Ngất trời sát khí mơ màng}{𡴯𡗶殺氣𢠩忙}		
+\qngnom{2252}{Đầy sông kình ngạc chật đường giáp binh}{𣹓滝鯨鰐秩塘甲兵}		
+\qngnom{2253}{Người quen thuộc, kẻ chung quanh}{𠊛悁属几終𨒺}		
+\qngnom{2254}{Nhủ nàng hãy tạm lánh mình một nơi}{啂娘唉暫另命𱥺坭}		
+\qngnom{2255}{Nàng rằng: "Trước đã hẹn lời}{娘浪𠓀㐌限𠳒}		
+\qngnom{2256}{Dẫu trong nguy hiểm dám rời ước xưa".}{酉𥪞危險監移約𠸗}		
+\qngnom{2257}{Còn đang dùng dắng ngẩn ngơ}{群當用賸菫魚}		
+\qngnom{2258}{Mái ngoài đã thấy bóng cờ tiếng la}{𠃅外㐌𧡊𩃳旗㗂𬫤}		
+\qngnom{2259}{Giáp binh kéo đến quanh nhà}{甲兵捁旦𨒺茄}		
+\qngnom{2260}{Đồng thanh cùng gởi nào là phu nhân}{同声共𠳚芇𱺵夫人}		
+\qngnom{2261}{Hai bên mười vị tướng quân}{𠄩边𨑮位將軍}		
+\qngnom{2262}{Đặt gươm cởi giáp trước sân khấu đầu}{達鎌𢶷甲𠓀𡑝叩頭}		
+\qngnom{2263}{Cung nga thể nữ theo sau}{宮娥彩女蹺𡢐}		
+\qngnom{2264}{Rằng: “Vâng lệnh chỉ rước chầu vu quy”.}{浪𠳐令旨逴𠎫于歸}		
+\qngnom{2265}{Sẵn sàng phượng liễn loan nghi}{産床鳳輦鵉儀}		
+\qngnom{2266}{Hoa quan giấp giới hà y rỡ ràng}{花冠𤎒𤈪霞衣焒𤉜}		
+\qngnom{2267}{Dựng cờ nổi trống lên đường}{孕旗浽𪔠𨖲唐}		
+\qngnom{2268}{Trúc tơ dậy trước kiệu vàng kéo sau}{竹絲𧻭𠓀轎鐄捁𡢐}		
+\qngnom{2269}{Hoả bài tiền lộ ruổi mau}{火牌前路𲃲毛}		
+\qngnom{2270}{Nam đình nghe động trống chầu đại doanh}{南庭𦖑動𤿰𠎫大营}		
+\qngnom{2271}{Kéo cờ luỹ, phát súng thành}{捁旗壘發銃城}		
+\qngnom{2272}{Từ công ra ngựa thân nghênh cửa ngoài}{徐公𫥨馭親迎𲈾外}		
+\qngnom{2273}{Rỡ mình là vẻ cân đai}{焒命𱺵𨤔巾帶}		
+\qngnom{2274}{Hãy còn hàm én mày ngài như xưa}{唉群頷燕眉蛾如𠸗}		
+\qngnom{2275}{Cười rằng: "Cá nước duyên ưa}{唭浪𩵜渃緣𢛨}		
+\qngnom{2276}{Nhớ lời nói những bao giờ hay không}{𢖵𠳒呐仍包𣇞𫨩空}		
+\qngnom{2277}{Anh hùng mới biết anh hùng}{英䧺買別英䧺}		
+\qngnom{2278}{Rày xem phỏng đã cam lòng ấy chưa".}{𣈙䀡倣㐌甘𢚸意猪}		
+\qngnom{2279}{Nàng rằng: "Chút phận ngây thơ}{娘浪𡭧分𬏝𠽔}		
+\qngnom{2280}{Cũng may dây cát được nhờ bóng cây}{拱枚𦀊葛特𢖵𩃳𣘃}		
+\qngnom{2281}{Đến bây giờ mới thấy đây}{旦悲𣇞買𧡊低}		
+\qngnom{2282}{Mà lòng đã chắc những ngày một hai}{麻𢚸㐌質仍𣈗𱥺𠄩}		
+\qngnom{2283}{Cùng nhau trông mặt cả cười}{共𠑬𬂙𩈘奇唭}		
+\qngnom{2284}{Dan tay về chốn trướng mai tự tình}{攔𢬣𧗱准帳梅敘情}		
+\qngnom{2285}{Tiệc bày thưởng tướng khao binh}{席排賞將犒兵}		
+\qngnom{2286}{Ầm thùng trống trận rập rình nhạc quân}{喑㗰𤿰陣㕸𠴔楽軍}		
+\qngnom{2287}{Vinh hoa bõ lúc phong trần}{榮花𡀨𣅶風塵}		
+\qngnom{2288}{Chữ tình ngày một thêm xuân một ngày}{𡨸情𣈗𱥺添春𱥺𣈗}		
+\qngnom{2289}{Trung quân nhân lúc vui vầy}{中軍因𣅶𢝙圍}		
+\qngnom{2290}{Thong dong mới kể chuyện ngày hàn vi}{從容買計傳𣈗寒微}		
+\qngnom{2291}{“Khi Vô Tích, khi Lâm Tri}{欺無錫欺臨淄}		
+\qngnom{2292}{Nơi thì lừa đảo nơi thì xót thương}{坭時𩢬倒坭時㤕傷}		
+\qngnom{2293}{Tấm thân rày đã nhẹ nhàng}{𬌓身𣈙㐌弭羕}		
+\qngnom{2294}{Chút còn ân oán đôi đường chưa xong".}{𡭧群恩怨堆塘渚双}		
+\qngnom{2295}{Từ công nghe nói thuỷ chung}{徐公𦖑呐始終}		
+\qngnom{2296}{Bất bình nổi trận đùng đùng sấm vang}{不平浽陣同同𩆐㘇}		
+\qngnom{2297}{Nghiêm quân chọn tướng sẵn sàng}{嚴軍撰將産床}		
+\qngnom{2298}{Dưới cờ một lệnh vội vàng ruổi sao}{𤲂旗𱥺令倍傍𲃲𣋀}		
+\qngnom{2299}{Ba quân chỉ ngọn cờ đào}{𠀧軍指𦰟旗桃}		
+\qngnom{2300}{Đạo ra Vô Tích đạo vào Lâm Tri}{道𫥨無錫道𠓨臨淄}		
+\qngnom{2301}{Mấy người phụ bạc xưa kia}{𱥯𠊛負薄𠸗箕}		
+\qngnom{2302}{Chiếu danh truy nã đem về hỏi tra}{照名追拿	\đem  𧗱𠳨查}	
+\qngnom{2303}{Lại sai lệnh tiễn truyền ra}{吏差令箭傳𫥨}		
+\qngnom{2304}{Giữ gìn họ Thúc một nhà cho yên}{𡨹𢷹户束𱥺茄朱安}		
+\qngnom{2305}{Mụ quản gia, vãi Giác Duyên}{𠋦管家娓覺緣}		
+\qngnom{2306}{Cũng sai lệnh tiễn đem tin rước mời}{拱差令箭	\đem  信逴𠶆}	
+\qngnom{2307}{Thệ sư kể hết mọi lời}{誓師計歇每𠳒}		
+\qngnom{2308}{Lòng lòng cũng giận, người người chấp uy}{𢚸𢚸拱恨𠊛𠊛執威}		
+\qngnom{2309}{Đạo trời báo phục chỉn ghê}{道𡗶报復診𠺳}		
+\qngnom{2310}{Chia đi mọi ngả tóm về đòi nơi}{𢺹𠫾每我縿𧗱𠾕坭}		
+\qngnom{2311}{Quân trung gươm lớn giáo dài}{軍中鎌𢀲槊𨱽}		
+\qngnom{2312}{Vệ trong thị lập cơ ngoài song phi}{衛𥪞侍立奇外双披}		
+\qngnom{2313}{Sẵn sàng tề chỉnh uy nghi}{産床齊整威儀}		
+\qngnom{2314}{Bác đồng chật đất tinh kỳ rợp sân}{博銅秩坦旌旗𩄓𡑝}		
+\qngnom{2315}{Trướng hùm mở giữa trung quân}{帳𤞻𨷑𡧲中軍}		
+\qngnom{2316}{Từ công sánh với phu nhân cùng ngồi}{徐公𠁔貝夫人共𡓮}		
+\qngnom{2317}{Tiên nghiêm trống chửa dứt hồi}{先嚴𪔠渚𢴑回}		
+\qngnom{2318}{Điểm danh trước dẫn chực ngoài cửa viên}{點名𠓀引直外𲈾轅}		
+\qngnom{2319}{Từ rằng: “Ân oán đôi bên}{徐浪恩怨堆边}		
+\qngnom{2320}{Mặc nàng xử quyết báo đền cho minh".}{墨娘處決报𡊰朱明}		
+\qngnom{2321}{Nàng rằng: “muôn cậy oai linh}{娘浪閍𢚁威灵}		
+\qngnom{2322}{Hãy xin báo đáp ân tình cho phu}{唉吀报答恩情朱孚}		
+\qngnom{2323}{Báo ân rồi sẽ trả thù".}{报恩耒仕者讎}		
+\qngnom{2324}{Từ rằng việc ấy để cho mặc nàng}{徐浪役意底朱默娘}		
+\qngnom{2325}{Sổ tên trước xướng Thúc lang}{數𠸜𠓀唱束郎}		
+\qngnom{2326}{Mặt như chàm đổ mình dường giẽ run}{𩈘如藍睹命羕 \giẽ \run}  %\giẽrun} %󰚔󰠖 
+\qngnom{2327}{Nàng rằng: “Nghĩa nặng nghìn non}{娘浪𱻊𥘀𠦳𡽫}		
+\qngnom{2328}{Lâm Tri người cũ chàng còn nhớ không}{臨淄𠊛𡳵払群𢖵空}		
+\qngnom{2329}{Sâm Thương chẳng vẹn chữ tòng}{參商拯院𡨸從}		
+\qngnom{2330}{Tại ai, há dám phụ lòng cố nhân}{在埃𧯶監負𢚸故人}		
+\qngnom{2331}{Gấm trăm cuốn, bạc nghìn cân}{錦𤾓綣鉑𠦳斤}		
+\qngnom{2332}{Tạ lòng dễ xứng báo ân gọi là}{謝𢚸易稱报恩噲𱺵}		
+\qngnom{2333}{Vợ chàng quỷ quái tinh ma}{𡞕払鬼怪精魔}		
+\qngnom{2334}{Phen này kẻ cắp bà già gặp nhau}{番尼几𠎨𱙘𦓅﨤𠑬}		
+\qngnom{2335}{Kiến bò miệng chén chưa lâu}{蜆𨆶𠱄𡃹渚𥹰}		
+\qngnom{2336}{Mưu sâu đành trả nghĩa sâu cho vừa”.}{謀漊忊者𱻊溇朱皮}		
+\qngnom{2337}{Thúc Sinh trông mặt bấy giờ}{束生𬂙𩈘閉𣇞}		
+\qngnom{2338}{Mồ hôi chàng đã như mưa ướt đầm}{蒲灰払㐌如湄㵣潭}		
+\qngnom{2339}{Lòng riêng mừng sợ khôn cầm}{𢚸𥢅𢜠𢜝坤扲}		
+\qngnom{2340}{Sợ thay mà lại mừng thầm cho ai}{𢜝𠊝麻吏𢜠󰠐朱埃}		
+\qngnom{2341}{Mụ già, sư trưởng thứ hai}{𠋦𦓅師長次𠄩}		
+\qngnom{2342}{Thoắt đưa đến trước vội mời lên trên}{脱迻旦𠓀倍𠶆𨖲𨕭}		
+\qngnom{2343}{Dắt tay mở mặt cho nhìn}{𦄵𢬣𨷑𩈘朱𥆾}		
+\qngnom{2344}{"Hoa Nô kia với Trạc Tuyền cũng tôi}{花奴箕貝濯泉拱碎}		
+\qngnom{2345}{Nhớ khi lỡ bước sẩy vời}{𢖵欺𢙲𨀈侈撝}		
+\qngnom{2346}{Non vàng chưa dễ đền bồi tấm thương}{𡽫鐄渚易𡊰賠𬌓傷}		
+\qngnom{2347}{Nghìn vàng gọi chút lễ thường}{𠦳鐄噲𡭧礼常}		
+\qngnom{2348}{Mà lòng Phiếu mẫu mấy vàng cho cân”.}{麻𢚸漂母𱥯鐄朱斤}		
+\qngnom{2349}{Hai người trông mặt tần ngần}{𠄩𠊛𬂙𩈘秦垠}		
+\qngnom{2350}{Nửa phần khiếp sợ nửa phần mừng vui}{姅份怯𢜝姅份𢜠𢝙}		
+\qngnom{2351}{Nàng rằng: "Xin hãy rốn ngồi}{娘浪吀唉󰟱𡓮}		
+\qngnom{2352}{Xem cho rõ mặt biết tôi báo thù".}{䀡朱𤑟𩈘別碎报讎}		
+\qngnom{2353}{Kíp truyền chư tướng hiến phù}{急傳諸將献俘}		
+\qngnom{2354}{Lại đem các tích phạm tù hậu tra}{吏	\đem  各跡犯囚候查}	
+\qngnom{2355}{Dưới cờ gươm tuốt hộp ra}{𤲂旗鎌捽匣𫥨}		
+\qngnom{2356}{Chính danh thủ phạm tên là Hoạn Thư}{正名首犯𠸜𱺵宦姐}		
+\qngnom{2357}{Xa trông nàng đã chào thưa}{賒𬂙娘㐌嘲𠽔}		
+\qngnom{2358}{“Tiểu thư cũng có bi giờ đến đây}{小姐拱固碑𣇞旦低}		
+\qngnom{2359}{Đàn bà dễ có mấy tay}{弹𱙘易固𱥯𢬣}		
+\qngnom{2360}{Đời xưa mấy mặt đời này mấy gan}{𠁀𠸗𱥯𩈘𠁀尼𱥯肝}		
+\qngnom{2361}{Dễ dàng là thói hồng nhan}{易𢬥𱺵腿紅顔}		
+\qngnom{2362}{Càng gây nghiệt lắm càng oan trái nhiều”.}{強𨢟孽𡗋強冤債饒}		
+\qngnom{2363}{Hoạn Thư phách lạc hồn xiêu}{宦姐魄落魂漂}		
+\qngnom{2364}{Khấu đầu dưới trướng lựa điều kêu ca}{叩頭𤲂帳攄條呌𰙔}		
+\qngnom{2365}{Rằng: “Tôi chút dạ đàn bà}{浪碎𡭧胣弹𱙘}		
+\qngnom{2366}{Ghen tuông thì cũng người ta thường tình}{悭𢣆時拱𠊛些常情}		
+\qngnom{2367}{Nghĩ cho khi các viết kinh}{𢪀朱欺閣曰京}		
+\qngnom{2368}{Với khi khỏi cửa dứt tình chẳng theo}{貝欺塊𲈾𢴑情拯蹺}		
+\qngnom{2369}{Lòng riêng riêng cũng kính yêu}{𢚸𥢅𥢅拱敬腰}		
+\qngnom{2370}{Chồng chung chưa dễ ai chiều cho ai}{𫯳終渚易埃朝朱埃}		
+\qngnom{2371}{Trót đà gây việc chông gai}{啐它𨢟役蔠荄}		
+\qngnom{2372}{Còn nhờ lượng bể thương bài nào chăng".}{群𢘾量𣷭傷排芇庄}		
+\qngnom{2373}{“Khen cho khéo đã nên rằng}{𠸦朱窖㐌𢧚浪}		
+\qngnom{2374}{Khôn ngoan đến mực, nói năng phải lời}{坤頑旦墨呐能沛𠳒}		
+\qngnom{2375}{Tha ra thì cũng may đời}{他𫥨時拱枚𠁀}		
+\qngnom{2376}{Làm ra thì cũng ra người nhỏ nhen}{爫𫥨時拱𫥨𠊛𡮈𡮫}		
+\qngnom{2377}{Đã lòng tri quá thì nên}{㐌𢚸知過時𢧚}		
+\qngnom{2378}{Truyền quân lệnh xuống, trướng tiền tha ngay".}{傳軍令𫴋帳前他𬆄}		
+\qngnom{2379}{Tạ lòng lạy trước sân mây}{謝𢚸𥛉𠓀𡑝𩄲}		
+\qngnom{2380}{Cửa hiên lại dắt một dây dẫn vào}{𲈾軒吏𦄵𱥺𦀊引𠓨}		
+\qngnom{2381}{Nàng rằng: "Lồng lộng trời cao}{娘浪弄弄𡗶高}		
+\qngnom{2382}{Hại nhân nhân hại sự nào tại ta}{害人人害事芇在些}		
+\qngnom{2383}{Nào là Bạc Hạnh, Bạc Bà}{芇𱺵萡幸萡𱙘}		
+\qngnom{2384}{Nào là Ưng, Khuyển, nào là Sở Khanh}{芇𱺵鷹犬芇𱺵楚卿}		
+\qngnom{2385}{Tú Bà với Mã Giám Sinh}{秀𱙘貝馬監生}		
+\qngnom{2386}{Nào là Ưng, Khuyển, nào là Sở Khanh}{芇𱺵鷹犬芇𱺵楚卿}		
+\qngnom{2387}{Lệnh quân truyền xuống khai đao}{令軍傳𫴋𫔭刀}		
+\qngnom{2388}{Thề sao thì lại cứ sao gia hình}{誓牢時吏據牢加刑}		
+\qngnom{2389}{Máu rơi thịt nát tan tành}{𧖱淶䏦𡐘散情}		
+\qngnom{2390}{Ai ai trông thấy hồn kinh phách rời}{埃埃𬂙𧡊魂驚魄移}		
+\qngnom{2391}{Cho hay muôn sự tại trời}{朱𫨩𬮙事在𡗶}		
+\qngnom{2392}{Phụ người chẳng bõ khi người phụ ta}{負𠊛拯𡀨欺𠊛負些}		
+\qngnom{2393}{Mấy người bạc ác tinh ma}{𱥯𠊛萡惡精魔}		
+\qngnom{2394}{Mình làm mình chịu kêu mà ai thương}{命爫命𠹾呌麻埃傷}		
+\qngnom{2395}{Ba quân đông mặt pháp trường}{𠀧軍冬𩈘法場}		
+\qngnom{2396}{Thanh thiên bạch nhật rõ ràng cho coi}{青天白日𤑟𤉜朱𥋳}		
+\qngnom{2397}{Việc nàng báo phục vừa rồi}{役娘报復皮耒}		
+\qngnom{2398}{Giác Duyên vội đã gửi lời từ quy}{𮗓緣倍㐌𠳚𠳒辞歸}		
+\qngnom{2399}{Nàng rằng: "Thiên tải nhất thì}{娘浪千載一時}		
+\qngnom{2400}{Cố nhân đã dễ mấy khi bàn hoàn}{故人㐌易𱥯欺盤桓}		
+\qngnom{2401}{Rồi đây bèo hợp mây tan}{耒低䕯合𩄲散}		
+\qngnom{2402}{Biết đâu hạc nội mây ngàn là đâu".}{別兜鶴内𩄲岸𱺵兜}		
+\qngnom{2403}{Sư rằng: “Cũng chẳng bao lâu}{師浪拱拯包𥹰}		
+\qngnom{2404}{Trong năm năm lại gặp nhau đó mà}{𥪞𠄼𢆥吏﨤𠑬妬麻}		
+\qngnom{2405}{Nhớ ngày hành cước phương xa}{𢖵𣈗行腳方賒}		
+\qngnom{2406}{Gặp sư Tam Hợp vốn là tiên tri}{﨤師三合本𱺵先知}		
+\qngnom{2407}{Bảo cho hội ngộ chi kỳ}{𠶓朱會遇之期}		
+\qngnom{2408}{Năm nay là một, nữa thì năm năm}{𢆥󰅒𱺵𱥺女時𠄼𢆥}		
+\qngnom{2409}{Mới hay tiền định chẳng lầm}{買𫨩前定拯啉}		
+\qngnom{2410}{Đã tin điều trước ắt nhằm việc sau}{㐌信條𠓀乙𥄮役𡢐}		
+\qngnom{2411}{Còn nhiều ân nghĩa với nhau}{群𡗉恩𱻊貝𠑬}		
+\qngnom{2412}{Cơ duyên nào đã hết đâu vội gì”.}{機緣芇㐌歇兜倍咦}		
+\qngnom{2413}{Nàng rằng: "Tiền định tiên tri}{娘浪前定先知}		
+\qngnom{2414}{Lời sư đã dạy ắt thì chẳng sai}{𠳒師㐌𠰺乙時拯差}		
+\qngnom{2415}{Hoạ bao giờ có gặp người}{禍包𣇞固﨤𠊛}		
+\qngnom{2416}{Vì tôi cậy hỏi một lời chung thân".}{為碎𢚁𠳨𱥺𠳒終身}		
+\qngnom{2417}{Giác Duyên vâng dặn ân cần}{𮗓緣𠳐吲殷勤}		
+\qngnom{2418}{Tạ từ thoắt đã dời chân cõi ngoài}{謝辞脱㐌移蹎𡎝外}		
+\qngnom{2419}{Nàng từ ân oán rạch ròi}{娘自恩怨攊𢬗}		
+\qngnom{2420}{Bể oan dường đã vơi vơi cạn lòng}{𣷭冤𱻌㐌潙潙𣴓𢚸}		
+\qngnom{2421}{Tạ ân lạy trước Từ Công}{謝恩𥛉𠓀徐公}		
+\qngnom{2422}{“Chút thân bồ liễu nào mong có rày}{𡭧身蒲柳芇懞固𣈙}		
+\qngnom{2423}{Trộm nhờ sấm sét ra tay}{𠑈𢘾𩆐𩄰𫥨𢬣}		
+\qngnom{2424}{Tấc riêng như cất gánh đầy đổ đi}{𡬷𥢅如拮挭𣹓睹𠫾}		
+\qngnom{2425}{Chạm xương chép dạ xiết chi}{湛𩩫劄胣挈之}		
+\qngnom{2426}{Dễ đem gan óc đền nghì trời mây".}{易	\đem  肝腛𡊰𱻊𡗶𩄲}	
+\qngnom{2427}{Từ rằng: “Quốc sĩ xưa nay}{徐浪國士𠸗󰅒}		
+\qngnom{2428}{Chọn người tri kỉ một ngày được chăng}{𢮪𠊛知己𱥺𣈗特庄}		
+\qngnom{2429}{Anh hùng tiếng đã gọi rằng}{英䧺㗂㐌噲浪}		
+\qngnom{2430}{Giữa đường khi thấy bất bằng mà tha}{𡧲塘欺𧡊不平麻他}		
+\qngnom{2431}{Huống chi việc cũng việc nhà}{況之𭛣拱𭛣茄}		
+\qngnom{2432}{Lọ là thâm tạ mới là tri ân}{路𱺵深謝買𱺵知恩}		
+\qngnom{2433}{Xót nàng còn chút song thân}{㤕娘群𡭧双親}		
+\qngnom{2434}{Bấy lâu kẻ Việt người Tần cách xa}{悲𥹰几越𠊛秦隔賒}		
+\qngnom{2435}{Sao cho muôn dặm một nhà}{牢朱𬮙𨤵𱥺茄}		
+\qngnom{2436}{Cho người thấy mặt là ta cam lòng".}{朱𠊛𧡊𩈘𱺵些甘𢚸}		
+\qngnom{2437}{Vội truyền sửa tiệc quân trung}{倍傳𢯢席軍中}		
+\qngnom{2438}{Muôn binh nghìn tướng hội đồng tẩy oan}{𬮙兵𠦳將會同洗冤}		
+\qngnom{2439}{Thừa cơ trúc chẻ ngói tan}{乘機竹扯瓦散}		
+\qngnom{2440}{Binh uy từ đó sấm ran trong ngoài}{兵威自妬𩆐攔𥪞外}		
+\qngnom{2441}{Triều đình riêng một góc trời}{朝廷𥢅𱥺𧣳𡗶}		
+\qngnom{2442}{Gồm hai văn võ rạch đôi sơn hà}{𠁟𠄩文武攊堆山河}		
+\qngnom{2443}{Đòi cơn gió quét mưa sa}{𠾕干𫗄𢭯湄沙}		
+\qngnom{2444}{Huyện thành đạp đổ năm toà hải nam}{縣城踏睹𠄼座海南}		
+\qngnom{2445}{Phong trần mài một lưỡi gươm}{風塵𪿥𱥺𥚇鎌}		
+\qngnom{2446}{Những loài giá áo túi cơm sá gì}{仍類架襖襊𩚵詫咦}		
+\qngnom{2447}{Nghênh ngang một cõi biên thuỳ}{迎昂𱥺𡎝边陲}		
+\qngnom{2448}{Thiếu gì cô quả Thiếu gì bá vương}{少咦孤寡少咦伯王}		
+\qngnom{2449}{Trước cờ ai dám tranh cường}{𠓀旗埃监爭強}		
+\qngnom{2450}{Năm năm hùng cứ một phương hải tần}{𠄼𢆥雄據𱥺方海瀕}		
+\qngnom{2451}{Có quan Tổng đốc trọng thần}{固官總督重臣}		
+\qngnom{2452}{Là Hồ Tông Hiến kinh luân gồm tài}{𱺵胡宗憲經綸𠁟才}		
+\qngnom{2453}{Đẩy xe vâng chỉ đặc sai}{𢩽車𠳐旨特差}		
+\qngnom{2454}{Tiện nghi phủ tiễu việc ngoài đổng nhung}{便宜撫剿𭛣外董戎}		
+\qngnom{2455}{Biết Từ là đấng anh hùng}{別徐𱺵𠎬英䧺}		
+\qngnom{2456}{Biết nàng cũng dự quân trung luận bàn}{別娘拱預軍中論盤}		
+\qngnom{2457}{Đóng quân làm chước chiêu an}{埬軍爫斫招安}		
+\qngnom{2458}{Phong thư mâm lễ sai quan thuyết hàng}{封書󰣱礼差官説降}		
+\qngnom{2459}{Lại riêng một lễ với nàng}{吏𥢅𱥺礼貝娘}		
+\qngnom{2460}{Hai tên thể nữ ngọc vàng nghìn cân}{𠄩𠸜彩女玉鐄𠦳斤}		
+\qngnom{2461}{Tin vào gởi trước trung quân}{信𠓨𠳚𠓀中軍}		
+\qngnom{2462}{Từ công riêng hãy mười phân hồ đồ}{徐公𥢅唉𨑮分糊塗}		
+\qngnom{2463}{Một tay gây dựng cơ đồ}{𱥺𢬣𨢟孕基圖}		
+\qngnom{2464}{Bấy lâu bể Sở sông Ngô tung hoành}{闭𥹰𣷭楚滝吳縱横}		
+\qngnom{2465}{Bó thân về với triều đình}{抪身𧗱貝朝廷}		
+\qngnom{2466}{Hàng thần lơ láo phận mình ra đâu}{降臣嚧咾分命𫥨兜}		
+\qngnom{2467}{Áo xiêm ràng buộc lấy nhau}{襖襜𢬥𦄾𥙩𠑬}		
+\qngnom{2468}{Vào luồn ra cúi công hầu mà chi}{𠓨倫𫥨儈公侯麻之}		
+\qngnom{2469}{Sao bằng riêng một biên thuỳ}{牢朋𥢅𱥺边陲}		
+\qngnom{2470}{Sức này đã dễ làm gì được nhau}{飭尼㐌易爫咦特𠑬}		
+\qngnom{2471}{Chọc trời quấy nước mặc dầu}{𢹅𡗶𢭴渃默油}		
+\qngnom{2472}{Dọc ngang nào biết trên đầu có ai}{育昂芇別𨕭頭固埃}		
+\qngnom{2473}{Nàng thì thiệt dạ tin người}{娘時舌胣信𠊛}		
+\qngnom{2474}{Của nhiều nói ngọt nghe lời dễ xiêu}{𧵑𡗉呐𠮾𦖑𠳒易漂}		
+\qngnom{2475}{Nghĩ mình mặt nước cánh bèo}{𢪀命𩈘渃𦑃䕯}		
+\qngnom{2476}{Đã nhiều lưu lạc lại nhiều gian truân}{㐌𡗉流落吏𡗉艱屯}		
+\qngnom{2477}{Bằng nay chịu tiếng vương thần}{朋𫢩𠹾㗂王臣}		
+\qngnom{2478}{Thênh thênh đường cái thanh vân hẹp gì}{清清塘丐青雲狹咦}		
+\qngnom{2479}{Công tư vẹn cả hai bề}{公私院奇𠄩皮}		
+\qngnom{2480}{Dần dà rồi sẽ liệu về cố hương}{寅茄耒仕料𧗱故鄕}		
+\qngnom{2481}{Cũng ngôi mệnh phụ đường đường}{拱𡾵命婦堂堂}		
+\qngnom{2482}{Nở nang mày mặt rỡ ràng mẹ cha}{𦬑囊眉𩈘焒𤉜媄吒}		
+\qngnom{2483}{Trên vì nước, dưới vì nhà}{𨕭為渃𤲂為茄}		
+\qngnom{2484}{Một là đắc hiếu hai là đắc trung}{𱥺𱺵得孝𠄩𱺵得忠}		
+\qngnom{2485}{Chẳng hơn chiếc bách giữa dòng}{拯欣隻柏𡧲𣳔}		
+\qngnom{2486}{E dè sóng vỗ hãi hùng nước sa}{𠲖𠽮㳥𢯞駭雄渃沙}		
+\qngnom{2487}{Nhân khi bàn bạc gần xa}{因欺盘萡𧵆賒}		
+\qngnom{2488}{Thừa cơ nàng mới bàn ra nói vào}{乘機娘買盘𫥨呐𠓨}		
+\qngnom{2489}{Rằng: “trong thánh trạch dồi dào}{浪𥪞聖澤𣼭𤁓}		
+\qngnom{2490}{Tưới ra đã khắp thấm vào đã sâu}{𢱓𫥨㐌泣滲𠓨㐌溇}		
+\qngnom{2491}{Bình thành công đức bấy lâu}{平成功德闭𥹰}		
+\qngnom{2492}{Ai ai cũng đội trên đầu biết bao}{埃埃拱隊𨕭頭別包}		
+\qngnom{2493}{Ngẫm từ dấy việc binh đao}{𡄎自𧻭𭛣兵刀}		
+\qngnom{2494}{Đống xương Vô Định đã cao bằng đầu}{埬𩩫無定㐌高朋頭}		
+\qngnom{2495}{Làm chi để tiếng về sau}{爫之底㗂𧗱𡢐}		
+\qngnom{2496}{Ngàn năm ai có khen đâu Hoàng Sào}{𠦳𢆥埃固𠸦兜黃巢}		
+\qngnom{2497}{Sao bằng lộc trọng quyền cao}{牢朋祿重權高}		
+\qngnom{2498}{Công danh ai dứt lối nào cho qua}{功名埃𠞹𡓃芇朱戈}		
+\qngnom{2499}{Nghe lời nàng nói mặn mà}{𦖑𠳒娘呐𪉽麻}		
+\qngnom{2500}{Thế công Từ mới trở ra thế hàng}{𱐭攻徐買阻𫥨𱐭降}		
+\qngnom{2501}{Chỉnh nghi tiếp sứ vội vàng}{整儀接使倍傍}		
+\qngnom{2502}{Hẹn kỳ thúc giáp quyết đường giải binh}{𭉑期束甲決塘解兵}		
+\qngnom{2503}{Tin lời thành hạ yêu minh}{信𠳒城下要盟}		
+\qngnom{2504}{Ngọn cờ ngơ ngác trống canh trễ tràng}{𦰟旗魚萼𪔠更雉長}		
+\qngnom{2505}{Việc binh bỏ chẳng giữ giàng}{𭛣兵補拯𡨹𢬥}		
+\qngnom{2506}{Vương sư dòm đã tỏ tường thực hư}{王師𥉰㐌𤍊詳寔虚}		
+\qngnom{2507}{Hồ công quyết kế thừa cơ}{胡公決計乘機}		
+\qngnom{2508}{Lễ tiên binh hậu khắc cờ tập công}{礼先兵后刻期襲攻}		
+\qngnom{2509}{Kéo cờ chiêu phủ tiên phong}{捁旗招撫先鋒}		
+\qngnom{2510}{Lễ nghi dàn trước bác đồng phục sau}{礼儀攔𠓀博銅伏𡢐}		
+\qngnom{2511}{Từ công hờ hững biết đâu}{徐公哬𠾿別兜}		
+\qngnom{2512}{Đại quan lễ phục ra đầu cửa viên}{大冠礼服𫥨投𲈾轅}		
+\qngnom{2513}{Hồ công ám hiệu trận tiền}{胡公暗號陣前}		
+\qngnom{2514}{Ba bề phát súng bốn bên kéo cờ}{𠀧皮發銃𦊚边捁旗}		
+\qngnom{2515}{Đang khi bất ý ai ngờ,}{登欺不意埃𪟽}		
+\qngnom{2516}{Hùm thiêng khi đã sa cơ cũng hèn}{𤞻𤍌欺㐌沙機拱𠍦}		
+\qngnom{2517}{Tử sinh liều giữa trận tiền}{死生料𡧲陣前}		
+\qngnom{2518}{Dạn dày cho biết gan liền tướng quân}{惮𠫅朱別肝連將軍}		
+\qngnom{2519}{Khí thiêng khi đã về thần}{氣𤍌欺㐌𧗱神}		
+\qngnom{2520}{Nhơn nhơn còn đứng chôn chân giữa vòng}{然然群𥪸墫蹎𡧲𨦩}		
+\qngnom{2521}{Trơ như đá, cứng như đồng}{猪如跢𠠊如銅}		
+\qngnom{2522}{Ai lay chẳng chuyển ai rung chẳng rời}{埃𢯦拯轉埃搈拯移}		
+\qngnom{2523}{Quan quân thừa thế đuổi dài}{官軍乘𱐭𨆏𨱽}		
+\qngnom{2524}{Ù ù sát khí ngất trời ai đang}{㗀㗀殺氣𩁶𡗶埃當}		
+\qngnom{2525}{Trong hào ngoài luỹ tan hoang}{𥪞濠外壘散荒}		
+\qngnom{2526}{Loạn quân vừa dắt tay nàng đến nơi}{乱軍皮𢴑𢬣娘旦坭}		
+\qngnom{2527}{Trong vòng tên đá bời bời}{𥪞𨦩𥏌跢排排}		
+\qngnom{2528}{Thấy Từ còn đứng giữa trời trơ trơ}{𧡊徐群𥪸𡧲𡗶猪猪}		
+\qngnom{2529}{Khóc rằng: "Trí dũng có thừa}{哭浪智勇固乘}		
+\qngnom{2530}{Bởi nghe lời thiếp đến cơ hội này}{𤳄𦖑𠳒妾旦機會尼}		
+\qngnom{2531}{Mặt nào trông thấy nhau đây}{𩈘芇𬂙𧡊𠑬低}		
+\qngnom{2532}{Thà liều sống chết một ngày với nhau".}{他料𤯨𣨰𱥺𣈗貝𠑬}		
+\qngnom{2533}{Dòng thu như giội cơn sầu}{𣳔秋如澮干愁}		
+\qngnom{2534}{Dứt lời nàng cũng gieo đầu một bên}{𢴑𠳒娘拱招頭𱥺边}		
+\qngnom{2535}{Lạ thay oan khí tương triền}{𨓐台冤氣相纏}		
+\qngnom{2536}{Nàng vừa phục xuống Từ liền ngã ra}{娘皮伏𫴋徐連我𫥨}		
+\qngnom{2537}{Quan quân kẻ lại người qua}{官軍几吏𠊛戈}		
+\qngnom{2538}{Xót nàng sẽ lại dắt ra dần dần}{㤕娘仕吏㩫𫥨寅寅}		
+\qngnom{2539}{Dẫn vào đến trước trung quân}{引𠓨旦𠓀中軍}		
+\qngnom{2540}{Hồ công thấy mặt ân cần hỏi han}{胡公𧡊𩈘殷勤𠳨𠻃}		
+\qngnom{2541}{Rằng: "Nàng chút phận hồng nhan}{浪娘𡭧分紅顔}		
+\qngnom{2542}{Gặp cơn binh cách nhiều nàn cũng thương}{﨤干兵革𡗉難拱傷}		
+\qngnom{2543}{Đã hay thành toán miếu đường}{㐌𫨩成算廟堂}		
+\qngnom{2544}{Giúp công cũng có lời nàng mới nên}{𠢟功拱固𠳒娘買𢧚}		
+\qngnom{2545}{Bây giờ sự đã vạn tuyền}{悲𣇞事㐌萬全}		
+\qngnom{2546}{Mặc lòng nghĩ lấy muốn xin bề nào".}{默𢚸𢪀𥙩闷吀皮芇}		
+\qngnom{2547}{Nàng càng giọt ngọc tuôn dào}{娘強湥玉𣻆𤁓}		
+\qngnom{2548}{Ngập ngừng mới gửi thấp cao sự lòng}{𠲺𱐁買𠳚濕高事𢚸}		
+\qngnom{2549}{Rằng: "Từ là đấng anh hùng}{浪徐𱺵𠎬英雄}		
+\qngnom{2550}{Dọc ngang trời rộng vẫy vùng bể khơi}{育昂𡗶𢌌捤摓𣷭𣾺}		
+\qngnom{2551}{Tin tôi nên quá nghe lời}{信碎𢧚過𦖑𠳒}		
+\qngnom{2552}{Đem thân bách chiến làm tôi triều đình}{\đem  身百戰爫碎朝廷}	
+\qngnom{2553}{Ngỡ là phu quý phụ vinh}{𡂂𱺵夫貴婦榮}		
+\qngnom{2554}{Ai ngờ một phút tan tành thịt xương}{埃𪟽𱥺丿散晴𦧘𩩫}		
+\qngnom{2555}{Năm năm trời bể ngang tàng}{𠄼𢆥𡗶𣷭昂藏}		
+\qngnom{2556}{Thoắt đem mình bỏ chiến tràng như không}{𡁾	\đem  命補戰場如空}	
+\qngnom{2557}{Khéo khuyên kể lấy làm công}{窖𡅳計𥙩爫功}		
+\qngnom{2558}{Kể bao nhiêu lại đau lòng bấy nhiêu}{計包饒吏𤴬𢚸閉饒}		
+\qngnom{2559}{ Xét mình công ít tội nhiều}{𪹾命功𠃣罪𡗉}		
+\qngnom{2560}{Sống thừa tôi đã nên liều mình tôi}{𤯩乘碎㐌𢧚料命碎}		
+\qngnom{2561}{Xin cho thiển thổ một doi}{吀朱淺土𱥺堆}		
+\qngnom{2562}{Gọi là đắp điếm lấy người tử sinh".}{噲𱺵塔店𥙩𠊛死生}		
+\qngnom{2563}{Hồ công nghe nói thương tình}{胡公𦖑呐傷情}		
+\qngnom{2564}{Truyền cho cảo táng di hình bên sông}{傳朱稿喪遺形边滝}		
+\qngnom{2565}{Quân trung mở tiệc hạ công}{軍中𨷑席賀功}		
+\qngnom{2566}{Xôn xao tơ trúc hội đồng quân quan}{𠮿敲絲竹會同軍官}		
+\qngnom{2567}{Bắt nàng thị yến dưới màn}{扒娘侍宴𤲂幔}		
+\qngnom{2568}{Dở say lại ép vặn đàn nhặt tâu}{𢷣醝吏押紊彈日奏}		
+\qngnom{2569}{Một cung gió tủi mưa sầu}{𱥺宮𫗄𢣃湄愁}		
+\qngnom{2570}{Bốn dây nhỏ máu năm đầu ngón tay}{𦊚𦀊㳶𧖱𠄼頭𦰟𢬣}		
+\qngnom{2571}{Ve ngâm vượn hót nào tày}{蟡吟猿唿芇齊}		
+\qngnom{2572}{Lọt tai Hồ cũng nhăn mày rơi châu}{律𦖻胡拱𤶑眉淶珠}		
+\qngnom{2573}{Hỏi rằng: "Này khúc ở đâu}{𠳨浪尼曲於兜}		
+\qngnom{2574}{Nghe ra muôn oán nghìn sầu lắm thay".}{𦖑𫥨𬮙怨𠦳愁𡗋台}		
+\qngnom{2575}{Thưa rằng: "Bạc mệnh khúc này}{𠽔浪萡命曲尼}		
+\qngnom{2576}{Phổ vào đàn ấy những ngày còn thơ}{譜𠓨弹意仍𣈗群疎}		
+\qngnom{2577}{Cung cầm lựa những ngày xưa}{宮琴攄仍𣈗𠸗}		
+\qngnom{2578}{Mà gương bạc mệnh bây giờ là đây".}{麻𦎛萡命悲𣇞𱺵低}		
+\qngnom{2579}{Càng nghe Càng đắm Càng say}{強𦖑強㴷強醝}		
+\qngnom{2580}{Dẫu cho mặt sắt cũng ngây vì tình}{酉朱𩈘鉄拱𬏝為情}		
+\qngnom{2581}{Dạy rằng: "Hương lửa ba sinh}{𠰺浪香焒𠀧生}		
+\qngnom{2582}{Dây uyên xin nối cầm lành cho ai".}{𦀊鵉吀綏琴𫅜朱埃}		
+\qngnom{2583}{Thưa rằng: "Chút phận lạc loài}{𠽔浪𡭧分落類}		
+\qngnom{2584}{Trong mình nghĩ đã có người thác oan}{𥪞命𢪀㐌固𠊛托冤}		
+\qngnom{2585}{Còn chi nữa cánh hoa tàn}{群之女𦑃花殘}		
+\qngnom{2586}{Tơ lòng đã dứt dây đàn Tiểu Lân}{絲𢚸㐌𢴑𦀊彈小燐}		
+\qngnom{2587}{Rộng thương còn mảnh hồng quần}{𢌌傷群𤗖紅裙}		
+\qngnom{2588}{Hơi tàn được thấy gốc phần là may”.}{唏殘特𧡊㭲枌𱺵枚}		
+\qngnom{2589}{Hạ công chén đã quá say}{賀功𱔩㐌過醝}		
+\qngnom{2590}{Hồ công đến lúc rạng ngày nhớ ra}{胡公旦𣅶𤏬𣈗𢖵𫥨}		
+\qngnom{2591}{Nghĩ mình phương diện quốc gia}{𢪀命方面國家}		
+\qngnom{2592}{Quan trên nhắm xuống người ta trông vào}{官𨕭𥄮𫴋𠊛些𬂙𠓨}		
+\qngnom{2593}{Phải tuồng trăng gió hay sao}{沛從𦝄𫗄𫨩牢}		
+\qngnom{2594}{Sự này biết tính thế nào được đây}{事尼別并世芇特低}		
+\qngnom{2595}{Công nha vừa buổi rạng ngày}{公衙皮貝𤏬𣈗}		
+\qngnom{2596}{Quyết tình Hồ mới đoán ngay một bài}{決情胡買断𬆄𱥺排}		
+\qngnom{2597}{Lệnh quan ai dám cãi lời}{令官埃𪾋改𠳒}		
+\qngnom{2598}{Ép tình mới gán cho người thổ quan}{押情買擀朱𠊛土官}		
+\qngnom{2599}{Ông tơ thực nhé đa đoan}{翁絲寔𠰚多端}		
+\qngnom{2600}{Xe dây sao khéo vơ càn vơ xiên}{𦲿幔𢷀濕𦰟畑挑高}		
+\qngnom{2601}{Kiệu hoa áÃ¯p thẳng xuống thuyền}{轎花押𥊢𫴋船}		
+\qngnom{2602}{Lá màn rủ thấp ngọn đèn khêu cao}{𦲿幔𢷀濕𦰟畑挑高}		
+\qngnom{2603}{Nàng càng ủ liễu phai đào}{娘強塢柳派桃}		
+\qngnom{2604}{Trăm phần nào có phần nào phần tươi}{𤾓份芇固份芇份鮮}		
+\qngnom{2605}{Đành thân cát lấp sóng vùi}{忊身洁垃㳥𣼯}		
+\qngnom{2606}{Cướp công cha mẹ thiệt đời thông minh}{刧功吒媄舌𠁀聰明}		
+\qngnom{2607}{Chân trời mặt bể lênh đênh}{蹎𡗶𩈘𣷭冷汀}		
+\qngnom{2608}{Nắm xương biết gửi tử sinh chốn nào}{𢷀𩩫別𠳚死生准芇}		
+\qngnom{2609}{Duyên đâu ai dứt tơ đào}{緣兜埃𠞹絲桃}		
+\qngnom{2610}{Nợ đâu ai bỗng dắt vào tận nơi}{𡢻兜埃俸㩫𠓨羨坭}		
+\qngnom{2611}{Thân sao thân đến thế này}{身牢身旦世尼}		
+\qngnom{2612}{Còn ngày nào cũng dư ngày ấy thôi}{群𣈗芇拱餘𣈗意催}		
+\qngnom{2613}{Đã không biết sống là vui}{㐌空別𤯩𱺵𢝙}		
+\qngnom{2614}{Tấm thân nào biết thiệt rồi là thương}{𬌓身芇別舌耒𱺵傷}		
+\qngnom{2615}{Một mình cay đắng trăm đường}{𱥺命𠹽䔲𤾓塘}		
+\qngnom{2616}{Thôi thì nát ngọc tan vàng thì thôi}{催時󰞺玉散鐄時催}		
+\qngnom{2617}{Mảnh trăng đã gác non đoài}{𤗖𦝄㐌搁𡽫兑}		
+\qngnom{2618}{Một mình luống những đứng ngồi chưa xong}{𱥺命𨻫仍𥪸𡓮渚双}		
+\qngnom{2619}{Triều đâu nổi tiếng đùng đùng}{潮兜浽㗂同同}		
+\qngnom{2620}{Hỏi ra mới biết rằng sông Tiền Đường}{𠳨𫥨買別浪滝錢塘}		
+\qngnom{2621}{Nhớ lời thần mộng rõ ràng}{𢖵𠳒神夢𤑟𤉜}		
+\qngnom{2622}{Này thôi hết kiếp đoạn tràng là đây}{尼催歇刧断腸𱺵低}		
+\qngnom{2623}{Đạm Tiên nàng nhé có hay}{淡仙娘𠰚固𫨩}		
+\qngnom{2624}{Hẹn ta thì phải dưới này rước ta}{限些時沛𤲂尼逴些}		
+\qngnom{2625}{Dưới đèn sẵn bức tiên hoa}{𤲂畑産幅箋花}		
+\qngnom{2626}{Một thiên tuyệt bút gọi là để sau}{𱥺篇絶筆噲𱺵底𡢐}		
+\qngnom{2627}{Cửa bồng vội mở rèm châu}{𬮌蓬倍𨷑簾珠}		
+\qngnom{2628}{Trời cao sông rộng một màu bao la}{𡗶高滝𢌌𱥺牟包𱺵}		
+\qngnom{2629}{Rằng: "Từ công hậu đãi ta}{浪徐公厚待些}		
+\qngnom{2630}{Chút vì việc nước mà ra phụ lòng}{𡭧為役渃麻𫥨負𢚸}		
+\qngnom{2631}{Giết chồng mà lại lấy chồng}{𱥘𫯳麻吏𥙩𫯳}		
+\qngnom{2632}{Mặt nào mà lại đứng trong cõi đời}{𩈘芇麻吏𥪸𥪞𡎝𠁀}		
+\qngnom{2633}{Thôi thì một thác cho rồi}{催時𱥺𣨰朱耒}		
+\qngnom{2634}{Tấm lòng phó mặc trên trời dưới sông".}{𬌓𢚸付默𨕭𡗶𤲂滝}		
+\qngnom{2635}{Trông vời con nước mênh mông}{𬂙撝𡥵渃溟濛}		
+\qngnom{2636}{Đem mình gieo xuống giữa dòng trường giang}{\đem   命 招𫴋𡧲𣳔長江 }	
+\qngnom{2637}{Thổ quan theo vớt vội vàng}{土官蹺𢵼倍傍}		
+\qngnom{2638}{Thì đà đắm ngọc chìm hương quá rồi}{時它㴷玉沉香過耒}		
+\qngnom{2639}{Thương thay cũng một kiếp người}{傷台拱𱥺刧𠊛}		
+\qngnom{2640}{Hại thay mang lấy sắc tài làm chi}{害台𫼳𥙩色才爫之}		
+\qngnom{2641}{Những là oan khổ lưu ly}{仍𱺵冤苦流離}		
+\qngnom{2642}{Chờ cho hết kiếp còn gì là thân}{除朱歇刧群咦𱺵身}		
+\qngnom{2643}{Mười lăm năm, bấy nhiêu lần}{𨑮𠄻𢆥闭饒吝}		
+\qngnom{2644}{Làm gương cho khách hồng quần thử soi}{爫𦎛朱客紅裙此𤐝}		
+\qngnom{2645}{Đời người đến thế thì thôi}{𠁀𠊛旦𱐭時催}		
+\qngnom{2646}{Trong cơ âm cực dương hồi khôn hay}{𥪞機陰極陽回坤𫨩}		
+\qngnom{2647}{Mấy người hiếu nghĩa xưa nay}{𱥯𠊛孝義𠸗󰅒}		
+\qngnom{2648}{Trời làm chi đến lâu ngày càng thương}{𡗶爫之旦𥹰𣈗強傷}		
+\qngnom{2649}{Giác Duyên từ tiết giã nàng}{𮗓緣自節啫娘}		
+\qngnom{2650}{Đeo bầu quẩy tráp rộng đường vân du}{㧅瓢掛篋𢌌塘雲遊}		
+\qngnom{2651}{Gặp bà Tam Hợp đạo cô}{﨤𱙘三合道姑}		
+\qngnom{2652}{Thong dong hỏi hết nhỏ to sự nàng}{從容𠳨歇𡮈蘇事娘}		
+\qngnom{2653}{"Người sao hiếu nghĩa đủ đường}{𠊛牢孝義睹塘}		
+\qngnom{2654}{Kiếp sao rặt những đoạn trường thế thôi".}{刧牢逸仍断腸世催}		
+\qngnom{2655}{Sư rằng: “hoạ phúc đạo trời}{師浪禍福道𡗶}		
+\qngnom{2656}{Cội nguồn cũng ở lòng người mà ra}{檜源拱於𢚸𠊛麻𫥨}		
+\qngnom{2657}{Tại trời mà cũng tại ta}{在𡗶麻拱在些}		
+\qngnom{2658}{Tu là cỗi phúc, tình là dây oan}{脩𱺵檜福情𱺵𦀊冤}		
+\qngnom{2659}{Thuý Kiều sắc sảo khôn ngoan}{翠翹色巧坤頑}		
+\qngnom{2660}{Vô duyên là phận hồng nhan đã đành}{無緣𱺵分紅顔㐌忊}		
+\qngnom{2661}{Lại mang lấy một chữ tình}{吏𫼳𥙩𱥺𡨸情}		
+\qngnom{2662}{Khư khư mình buộc lấy mình vào trong}{墟墟命𥾾𥙩命𠓨𥪞}		
+\qngnom{2663}{Vậy nên những chốn thong dong}{丕𢧚仍准從容}		
+\qngnom{2664}{Ở không yên ổn, ngồi không vững vàng}{於空安穩𡓮空凭鐄}		
+\qngnom{2665}{Ma đưa lối, quỷ đem đường}{魔迻𡓃鬼	\đem  塘}	
+\qngnom{2666}{Lại tìm những chốn đoạn trường mà đi}{吏尋仍准断腸麻𠫾}		
+\qngnom{2667}{Hết nạn ấy đến nạn kia}{歇難意旦難箕}		
+\qngnom{2668}{Thanh lâu hai lượt thanh y một lần}{青樓𠄩𦀎青衣𱥺吝}		
+\qngnom{2669}{Giữa vòng giáo dựng gươm trần}{𡧲𨦩槊𢫡鎌陳}		
+\qngnom{2670}{Kề răng hùm sói gửi thân tôi đòi}{掑𪘵𤞻𤢿𠳚身碎𠾕}		
+\qngnom{2671}{Giữa dòng nước dẫy sóng dồi}{𡧲𣳔渃汜㳥𣼭}		
+\qngnom{2672}{Trước hàm rồng cá gieo mồi vắng tanh}{𠓀頷𧏵𩵜招𩝇永腥}		
+\qngnom{2673}{Oan kia theo mãi với tình}{寃箕蹺買貝情}		
+\qngnom{2674}{Một mình mình chịu một mình mình hay}{𱥺命命𠹾𱥺命命𫨩}		
+\qngnom{2675}{Làm cho sống đoạ thác đày}{爫朱𤯨墮𣨰𣹓}		
+\qngnom{2676}{Đoạn trường cho hết kiếp này mới thôi”.}{断腸朱歇刧尼買催}		
+\qngnom{2677}{Giác Duyên nghe nói rụng rời}{𮗓緣𦖑呐用移}		
+\qngnom{2678}{"Một đời nàng nhé thương ôi còn gì}{𱥺𠁀娘𠰚傷喂群咦}		
+\qngnom{2679}{Sư rằng: "Song chẳng hề chi}{師浪双拯兮之}		
+\qngnom{2680}{Nghiệp duyên nhắc lại cân đi còn nhiều}{業緣𢩮吏斤𠫾群𡗉}		
+\qngnom{2681}{Xét trong tội nghiệp Thuý Kiều}{𪹾𥪞罪業翠翹}		
+\qngnom{2682}{Mắc điều tình ái, khỏi điều tà dâm}{𢹇條情愛塊條邪淫}		
+\qngnom{2683}{Lấy tình thâm trả tình thâm}{𥙩情深者情深}		
+\qngnom{2684}{Bán mình đã động hiếu tâm đến trời}{半命㐌動孝心旦𡗶}		
+\qngnom{2685}{Hại một người cứu một người}{害𱥺𠊛救𱥺𠊛}		
+\qngnom{2686}{Biết đường khinh trọng biết lời phải chăng}{別塘輕重別𠳒沛庄}		
+\qngnom{2687}{Thửa công đức ấy ai bằng}{所功德意埃朋}		
+\qngnom{2688}{Túc khiên đã rửa lâng lâng rạch ròi}{夙愆㐌𣳮淩淩攊耒}		
+\qngnom{2689}{Khi nên trời cũng chiều người}{欺𢧚𡗶拱朝𠊛}		
+\qngnom{2690}{Nhẹ nhàng nợ trước, đền bồi duyên sau}{弭羕𡢻𠓀𡊰賠緣𡢐}		
+\qngnom{2691}{Giác Duyên dù nhớ nghĩa nhau}{覺緣油𢖵𱻊𠑬}		
+\qngnom{2692}{Tiền Đường thả một bè lau rước người}{錢塘且𱥺𤿤𦰤逴𠊛}		
+\qngnom{2693}{Trước sau cho vẹn một lời}{𠓀𡢐朱院沒𠳒}		
+\qngnom{2694}{Duyên ta mà cũng phúc trời chi không".}{緣些麻拱福𡗶之空}		
+\qngnom{2695}{Giác Duyên nghe nói mừng lòng}{𮗓緣𦖑呐𢜠𢚸}		
+\qngnom{2696}{Lân la tìm thú bên sông Tiền Đường}{鄰𱺵尋趣边滝錢塘}		
+\qngnom{2697}{Đánh tranh chụm nóc thảo đường}{打筝笘𡳽草堂}		
+\qngnom{2698}{Một gian nước biếc mây vàng chia đôi}{𱥺间渃碧𩄲鐄𢺺堆}		
+\qngnom{2699}{Thuê năm, ngư phủ hai người}{𠾔𢆥魚父𠄩𠊛}		
+\qngnom{2700}{Đóng thuyền chực bến, kết chài giăng sông}{㨂船直𣷷結𦄴𢬥滝}		
+\qngnom{2701}{Một lòng sá quản mấy công}{𱥺𢚸詫管𱥯功}		
+\qngnom{2702}{Khéo thay gặp gỡ cũng trong chuyển vần}{窖台﨤𨔉拱𥪞轉運}		
+\qngnom{2703}{Kiều từ gieo xuống duềnh ngân}{翹自招𫴋溋銀}		
+\qngnom{2704}{Nước xuôi bỗng đã trôi dần tận nơi}{渃𣵶俸㐌㵢寅羨坭}		
+\qngnom{2705}{Ngư ông kéo lưới vớt người}{漁翁𦀽䋥𢵼𠊛}		
+\qngnom{2706}{Ngẫm lời Tam Hợp rõ mười chẳng ngoa}{𡄎唎三合𤑟𨑮拯吪}		
+\qngnom{2707}{Trên mui lướt mướt áo là}{𨕭𦩚冽沫襖𬗢}		
+\qngnom{2708}{Dẫu dầm hơi nước chưa loà bóng gương}{酉淫唏渃渚𤍶𩃳𦎛}		
+\qngnom{2709}{Giác Duyên nhìn thiệt mặt nàng}{𮗓緣𥆾舌𩈘娘}		
+\qngnom{2710}{Nàng còn thiêm thiếp giấc vàng chưa phai}{娘群帖帖聀鐄渚派}		
+\qngnom{2711}{Mơ màng phách quế hồn mai}{𢠩忙魄桂魂梅}		
+\qngnom{2712}{Đạm Tiên thoắt đã thấy người ngày xưa}{淡仙脱㐌𧡊𠊛𣈗𠸗}		
+\qngnom{2713}{Rằng: "Tôi đã có lòng chờ}{浪碎㐌固𢚸除}		
+\qngnom{2714}{Mất công mười mấy năm thừa ở đây}{𠅎功𨑮𱥯𢆥乘於低}		
+\qngnom{2715}{Chị sao phận mỏng phúc dày}{姉牢分𤘁福𠫅}		
+\qngnom{2716}{Kiếp xưa đã vậy kiếp này dễ ai}{刧𠸗㐌丕刧尼易埃}		
+\qngnom{2717}{Tấm lòng đã thấu đến trời}{𬌓𢚸㐌透旦𡗶}		
+\qngnom{2718}{Bán mình là hiếu, cứu người là nhân}{半命𱺵孝救𠊛𱺵仁}		
+\qngnom{2719}{Một niềm vì nước vì dân}{𱥺念為渃為民}		
+\qngnom{2720}{Âm công cất một đồng cân đã già}{陰功拮𱥺銅斤㐌𦓅}		
+\qngnom{2721}{Đoạn trường sổ rút tên ra}{断腸數捽𠸜𫥨}		
+\qngnom{2722}{Đoạn trường thơ phải đưa mà trả nhau}{断腸疎沛迻麻者𠑬}		
+\qngnom{2723}{Còn nhiều hưởng thụ về lâu}{群𡗉享受𧗱𥹰}		
+\qngnom{2724}{Duyên xưa tròn trặn, phúc sau dồi dào".}{緣𠸗𡃋陣福𡢐𣼭𤁓}		
+\qngnom{2725}{Nàng còn ngơ ngẩn biết sao}{娘群魚菫別牢}		
+\qngnom{2726}{Trạc Tuyền nghe tiếng gọi vào bên tai}{濯泉𦖑㗂噲𠓨边𦖻}		
+\qngnom{2727}{Giật mình thoắt tỉnh giấc mai}{逸命脱醒聀梅}		
+\qngnom{2728}{Bâng khuâng nào đã biết ai mà nhìn}{氷傾芇㐌別埃麻𥆾}		
+\qngnom{2729}{Trong thuyền nào thấy Đạm Tiên}{𥪞船芇𧡊淡仙}		
+\qngnom{2730}{Bên mình chỉ thấy Giác Duyên ngồi kề}{边命只𧡊覺緣𡓮掑}		
+\qngnom{2731}{Thấy nhau mừng rỡ trăm bề}{𧡊𠑬𢜠𢙲𤾓皮}		
+\qngnom{2732}{Dọn thuyền mới rước nàng về thảo lư}{𢶿船買逴娘𧗱草蘆}		
+\qngnom{2733}{Một nhà chung chạ sớm trưa}{𱥺茹終乍𣋽𬁑}		
+\qngnom{2734}{Gió trăng mát mặt, muối dưa chay lòng}{𫗄𦝄沫𩈘𪉥荼齋𢚸}		
+\qngnom{2735}{Tư bề bát ngát mênh mông}{𦊛皮八咯溟濛}		
+\qngnom{2736}{Triều dâng hôm sớm, mây lồng trước sau}{潮𤼸𣋚𣋽𩄲篭𠓀𡢐}		
+\qngnom{2737}{Nạn xưa trút sạch làu làu}{難𠸗拙瀝漏漏}		
+\qngnom{2738}{Duyên xưa chưa dễ biết đâu chốn này}{緣𠸗渚易別兜准尼}		
+\qngnom{2739}{Nỗi nàng tai nạn đã đầy}{餒娘灾難㐌𣹓}		
+\qngnom{2740}{Nỗi chàng Kim Trọng bấy chầy mới thương}{餒払金重闭迡買傷}		
+\qngnom{2741}{Từ ngày muôn dặm phù tang}{自𣈗𬮙𨤵扶喪}		
+\qngnom{2742}{Nửa năm ở đất Liêu Dương lại nhà}{姅𢆥於坦遼陽吏茹}		
+\qngnom{2743}{Vội sang vườn Thuý dò la}{倍𨖅園翠𠻀𪡔}		
+\qngnom{2744}{Nhìn xem phong cảnh nay đà khác xưa}{𥆾䀡風景𫢩它恪𠸗}		
+\qngnom{2745}{Đầy vườn cỏ mọc lưa thưa}{𣹓園𦹵木盧𠽔}		
+\qngnom{2746}{Song mây quạnh quẽ vách mưa rã rời}{窻𩄲𡕷𡎝壁湄也移}		
+\qngnom{2747}{Trước sau nào thấy bóng người}{𠓀𡢐芇𧡊𩃳𠊛}		
+\qngnom{2748}{Hoa đào năm ngoái còn cười gió đông}{花桃𢆥外群唭𫗄東}		
+\qngnom{2749}{Sập sè én liệng rường không}{㕸𠱊燕翎梁空}		
+\qngnom{2750}{Cỏ lan mặt đất rêu phong dấu giày}{𦹵攔𩈘坦𦼔封𨁪𩌂}		
+\qngnom{2751}{Cuối tường gai góc mọc đầy}{𡳜墻荄𫈅木𣹓}		
+\qngnom{2752}{Đi về này những lối này năm xưa}{𠫾𧗱尼仍𡓃尼𢆥𠸗}		
+\qngnom{2753}{Chung quanh lặng ngắt như tờ}{終𨒺𣼽汔如祠}		
+\qngnom{2754}{Nỗi niềm tâm sự bây giờ hỏi ai}{餒念心事悲𣇞𠳨埃}		
+\qngnom{2755}{Láng giềng có kẻ sang chơi}{𠌇盈固几𨖅𨔈}		
+\qngnom{2756}{Lân la sẽ hỏi một hai sự tình}{鄰𱺵仕𠳨𱥺𠄩事情}		
+\qngnom{2757}{Hỏi ông, ông mắc tụng đình}{𠳨翁翁𢹇訟庭}		
+\qngnom{2758}{Hỏi nàng, nàng đã bán mình cứu cha}{𠳨娘娘㐌半命救吒}		
+\qngnom{2759}{Hỏi nhà, nhà đã dời xa}{𠳨茹茹㐌移賒}		
+\qngnom{2760}{Hỏi chàng Vương với cùng là Thuý Vân}{𠳨払王貝共𱺵翠雲}		
+\qngnom{2761}{Đều là sa sút khó khăn}{調𱺵沙率庫巾}		
+\qngnom{2762}{May thuê viết mướn kiếm ăn lần hồi}{𦁼𠾔曰𢩤劍咹吝回}		
+\qngnom{2763}{Điều đâu sét đánh lưng trời}{條兜𩄰打𦡟𡗶}		
+\qngnom{2764}{Thoạt nghe chàng thoắt rụng rời xiết bao}{𡁾𦖑払𡁾用移挈包}		
+\qngnom{2765}{Hỏi thăm di trú nơi nao}{𠳨𠶀移住坭㝹}		
+\qngnom{2766}{Kiếm đường chàng mới tìm vào tận nơi}{劍塘払買尋𠓨羨坭}		
+\qngnom{2767}{Nhà tranh vách đất tả tơi}{茹箏壁坦左哉}		
+\qngnom{2768}{Lau treo rèm thấp trúc cài phên thưa}{𦰤撩簾濕竹掑藩疎}		
+\qngnom{2769}{Một sân đất cỏ dầm mưa}{𱥺𡑝坦𦹵淫湄}		
+\qngnom{2770}{Càng ngao ngán nỗi, càng ngơ ngẩn dường}{強嗷喭餒強魚謹𱻌}		
+\qngnom{2771}{Đánh liều lên tiếng ngoài tường}{打料𨖲㗂外墻}		
+\qngnom{2772}{Chàng Vương nghe tiếng vội vàng chạy ra}{払王𦖑㗂倍傍𧼋𫥨}		
+\qngnom{2773}{Dắt tay vội rước vào nhà}{㩫𢬣倍逴𠓨茹}		
+\qngnom{2774}{Mái sau viên ngoại ông bà ra ngay}{𠃅𡢐員外翁𱙘𫥨𣦍}		
+\qngnom{2775}{Khóc than kể hết niềm tây}{哭嘆計歇念西}		
+\qngnom{2776}{"Chàng ôi! biết nỗi nước này cho chưa}{払喂別餒渃尼朱猪}		
+\qngnom{2777}{Kiều nhi phận mỏng như tờ}{翹兒分𤘁如祠}		
+\qngnom{2778}{Một lời đã lỗi tóc tơ với chàng}{𱥺𠳒㐌磊𩯀絲貝払}		
+\qngnom{2779}{Gặp cơn gia biến lạ dường}{﨤干家變𨓐𱻌}		
+\qngnom{2780}{Bán mình nó phải tìm đường cứu cha}{半命伮沛尋塘救吒}		
+\qngnom{2781}{Dùng dằng khi bước chân ra}{用浪欺𨀈蹎𫥨}		
+\qngnom{2782}{Cực trăm nghìn nỗi, dặn ba bốn lần}{極𤾓𠦳餒吲𠀧𦊚吝}		
+\qngnom{2783}{Trót lời nặng với lang quân}{啐𠳒𥘀貝郎君}		
+\qngnom{2784}{Mượn con em nó Thuý Vân thay lời}{摱昆㛪伮翠雲𠳙𠳒}		
+\qngnom{2785}{Gọi là trả chút nghĩa người}{噲𱺵者𡭧𱻊𠊛}		
+\qngnom{2786}{Tình này dằng dặc muôn đời chưa quên}{情尼弋弋閍𠁀渚𫺴}		
+\qngnom{2787}{Kiếp này duyên đã phụ duyên}{刧尼緣㐌負緣}		
+\qngnom{2788}{Dạ đài còn biết, sẽ đền lai sinh}{夜臺群別𠱊𡊰來生}		
+\qngnom{2789}{Mấy lời ký chú đinh ninh}{𱥯𠳒記註丁寧}		
+\qngnom{2790}{Gửi lòng để lại cất mình ra đi}{𠳚𢚸底吏拮命𫥨𠫾}		
+\qngnom{2791}{Phận sao bạc mấy Kiều nhi}{分牢薄𱥯翹兒}		
+\qngnom{2792}{Chàng Kim về đó, con thì đi đâu".}{払金𧗱妬𡥵時𠫾兜}		
+\qngnom{2793}{Ông bà càng nói càng đau}{翁𱙘強呐強𤴬}		
+\qngnom{2794}{Chàng càng nghe nói càng dàu như dưa}{払強𦖑呐強油如荼}		
+\qngnom{2795}{Vật mình vẫy gió tuôn mưa}{勿命浘𫗄𣻆湄}		
+\qngnom{2796}{Dầm dề giọt ngọc thẫn thờ hồn mai}{淫𣾸湥玉矧蜍魂梅}		
+\qngnom{2797}{Đau đòi đoạn, ngất đòi thôi}{𤴬𠾕段𤴥𠾕催}		
+\qngnom{2798}{Tỉnh ra lại khóc, khóc rồi lại mê}{醒𫥨吏哭哭耒吏迷}		
+\qngnom{2799}{Thấy chàng đau nỗi biệt ly}{𧡊払𤴬餒別離}		
+\qngnom{2800}{Nhịn ngừng ông mới vỗ về giải khuyên:}{忍𱥶翁買撫𧗱解𡅳}		
+\qngnom{2801}{"Bây giờ ván đã đóng thuyền}{碑𣇞板㐌埬船}		
+\qngnom{2802}{Đã đành phận bạc khôn đền tình chung}{㐌忊分萡坤𡊰情鍾}		
+\qngnom{2803}{Quá thương chút nghĩa đèo bòng}{過傷𡭧𱻊㧅𢸚}		
+\qngnom{2804}{Nghìn vàng thân ấy dễ hòng bỏ sao".}{𠦳鐄身意易𠸣補牢}		
+\qngnom{2805}{Dỗ dành khuyên giải trăm chiều}{𠴗𠯼𡅳解𤾓朝}		
+\qngnom{2806}{Lửa phiền càng dập càng khêu mối phiền}{焒煩強拉強挑䋦煩}		
+\qngnom{2807}{Thề xưa giở đến kim hoàn}{誓初𢷣旦金環}		
+\qngnom{2808}{Của xưa lại giở đến đàn với hương}{𧵑初吏𢷣旦彈貝香}		
+\qngnom{2809}{Sinh càng trông thấy càng thương}{生強𬂙𧡊強傷}		
+\qngnom{2810}{Gan càng tức tối, ruột càng xót xa}{肝強息最𦛌強㤕沙}		
+\qngnom{2811}{Rằng: “Tôi trót lỡ chân ra}{浪碎啐呂蹎𫥨}		
+\qngnom{2812}{Để cho đến nỗi trôi hoa giạt bèo}{底朱旦餒㵢花𣼸䕯}		
+\qngnom{2813}{Cùng nhau thề thốt đã nhiều}{共𠑬誓説㐌𡗉}		
+\qngnom{2814}{Những điều vàng đá, phải điều nói không}{仍條鐄跢沛條呐空}		
+\qngnom{2815}{Chưa chăn gối cũng vợ chồng}{猪𧜖襘拱𡞕𫯳}		
+\qngnom{2816}{Lòng nào mà nỡ dứt lòng cho đang}{𢚸芇麻𡝖𠞹𢚸朱當}		
+\qngnom{2817}{Bao nhiêu của, mấy ngày đường}{包饒𧵑𱥯𣈗塘}		
+\qngnom{2818}{Còn tôi, tôi một gặp nàng mới thôi".}{群碎碎𱥺﨤娘買催}		
+\qngnom{2819}{Nỗi thương nói chẳng hết lời}{餒傷呐拯歇𠳒}		
+\qngnom{2820}{Tạ từ sinh mới sụt sùi bước ra}{謝辞生買湥洡𨀈𫥨}		
+\qngnom{2821}{Vội về sửa chốn vườn hoa}{倍𧗱𢯢准園花}		
+\qngnom{2822}{Rước mời viên ngoại ông bà cùng sang}{逴𠶆員外翁𱙘共𨖅}		
+\qngnom{2823}{Thần hôn chăm chút lễ thường}{晨昏𢟙𡭧礼常}		
+\qngnom{2824}{Dưỡng thân thay tấm lòng nàng ngày xưa}{養親𠊝𬌓𢚸娘𣈗初}		
+\qngnom{2825}{Đinh ninh mài lệ chép thư}{丁寧𥓄淚劄書}		
+\qngnom{2826}{Cắt người tìm tõi đưa tờ nhắn nhe}{割𠊛尋嘬迻祠𠴍㖇}		
+\qngnom{2827}{Biết bao công mướn của thuê}{別包功𢩤𧵑𠾔}		
+\qngnom{2828}{Lâm Thanh mấy độ đi về dặm khơi}{臨清𱥯度𠫾𧗱𨤵𣾺}		
+\qngnom{2829}{Người một nơi, hỏi một nơi}{𠊛𱥺坭𠳨𱥺坭}		
+\qngnom{2830}{Mênh mông nào biết bể trời nơi nao}{溟濛芇別𣷭𡗶坭㝹}		
+\qngnom{2831}{Sinh càng thảm thiết khát khao}{生強慘切渴滈}		
+\qngnom{2832}{Như nung gan sắt như bào lòng son}{如燶肝鉄如鉋𢚸𣘈}		
+\qngnom{2833}{Ruột tằm ngày một héo don}{𦛌蚕𣈗𱥺痚𤈊}		
+\qngnom{2834}{Tuyết sương ngày một hao mòn mình ve}{雪霜𣈗𱥺耗𱱊命蟡}		
+\qngnom{2835}{Thẫn thờ lúc tỉnh lúc mê}{矧䜹𣅶醒𣅶迷}		
+\qngnom{2836}{Máu theo nước mắt, hồn lìa chiêm bao}{𧖱蹺渃眜魂離占包}		
+\qngnom{2837}{Xuân huyên lo sợ xiết sao}{椿萱𢗼𢜝挈牢}		
+\qngnom{2838}{Quá ra khi đến thế nào mà hay}{過𫥨欺旦世芇麻𫨩}		
+\qngnom{2839}{Vội vàng sắm lễ chọn ngày}{倍傍攕礼撰𣈗}		
+\qngnom{2840}{Duyên Vân sớm đã xe dây cho chàng}{緣雲𣋽㐌車𦀊朱払}		
+\qngnom{2841}{Người yểu điệu, khách văn chương}{𠊛窈窕客文章}		
+\qngnom{2842}{Trai tài gái sắc xuân đương vừa thì}{𱰺才𡛔色春當皮時}		
+\qngnom{2843}{Tuy rằng vui chữ vu quy}{雖浪𢝙𡨸于歸}		
+\qngnom{2844}{Vui này đã gác sầu kia được nào}{𢝙尼㐌挌愁箕特芇}		
+\qngnom{2845}{Khi ăn ở, lúc ra vào}{欺咹於𣅶𫥨𠓨}		
+\qngnom{2846}{Càng âu duyên mới càng dào tình xưa}{強歐緣買強𤁓情𠸗}		
+\qngnom{2847}{Nỗi nàng nhớ đến bao giờ}{餒娘𢖵旦包𣇞}		
+\qngnom{2848}{Tuôn châu đòi trận, vò tơ trăm vòng}{𣻆珠𠾕陣紆絲𤾓𨦩}		
+\qngnom{2849}{Có khi vắng vẻ thư phòng}{固欺永𨤔書房}		
+\qngnom{2850}{Đốt lò hương giở phím đồng ngày xưa}{炪爐香𢷣泛桐𣈗𠸗}		
+\qngnom{2851}{Bẻ bai rủ rỉ tiếng tơ}{𢯏𢴾𠱋𠯇㗂絲}		
+\qngnom{2852}{Trầm bay nhạt khói, gió đưa lay rèm}{沉𢒎𤁕𤐡𫗄迻𢯦簾}		
+\qngnom{2853}{Dường như bên chái trước thềm}{羕如边厔𠓀㙴}		
+\qngnom{2854}{Tiếng kiều đồng vọng bóng xiêm mơ màng}{㗂嬌同望𩃳袩𢠩忙}		
+\qngnom{2855}{Bởi lòng tạc đá ghi vàng}{𤳄𢚸鑿跢𥱬鐄}		
+\qngnom{2856}{Tưởng nàng nên lại thấy nàng về đây}{想娘𢧚吏𧡊娘𧗱低}		
+\qngnom{2857}{Những là phiền muộn đêm ngày}{仍𱺵煩悶𣎀𣈗}		
+\qngnom{2858}{Xuân thu biết đã đổi thay mấy lần}{春秋別㐌𢬭𠊝𱥯吝}		
+\qngnom{2859}{Chế khoa gặp hội trường văn}{制科﨤會場文}		
+\qngnom{2860}{Vương, Kim cùng chiếm bảng xuân một ngày}{王金共占榜春𱥺𣈗}		
+\qngnom{2861}{Cửa trời rộng mở đường mây}{𲈾𡗶𢌌𨷑塘𩄲}		
+\qngnom{2862}{Hoa chào ngõ hạnh hương bay dặm phần}{花嘲𡉦杏香𢒎𨤵枌}		
+\qngnom{2863}{Chàng Vương nhớ đến xa gần}{払王𢖵旦賒𧵆}		
+\qngnom{2864}{Sang nhà Chung lão tạ ân chu tuyền}{𨖅茹終老謝恩周全}		
+\qngnom{2865}{Tình xưa ân trả nghĩa đền}{情𠸗恩者𱻊𡊰}		
+\qngnom{2866}{Gia thân lại mới kết duyên Châu Trần}{加親吏買結緣朱陳}		
+\qngnom{2867}{Kim từ nhẹ bước thanh vân}{金自弭𨀈青雲}		
+\qngnom{2868}{Nỗi nàng càng nghĩ xa gần càng thương}{餒娘強𢪀賒𧵆強傷}		
+\qngnom{2869}{Ấy ai dặn ngọc thề vàng}{意埃吲玉誓鐄}		
+\qngnom{2870}{Bây giờ kim mã, ngọc đường với ai}{悲𣇞金馬玉堂貝埃}		
+\qngnom{2871}{Rễ bèo chân sóng lạc loài}{䓪䕯蹎㳥落類}		
+\qngnom{2872}{Nghĩ mình vinh hiển thương người lưu ly}{𢪀命榮顕傷𠊛流離}		
+\qngnom{2873}{Vâng ra ngoại nhậm Lâm Tri}{𠳐𫥨外任臨淄}		
+\qngnom{2874}{Quan san nghìn dặm, thê nhi một đoàn}{𬮦山𠦳𨤵妻兒𱥺團}		
+\qngnom{2875}{Cầm đường ngày tháng thanh nhàn}{琴堂𣈗𣎃青𫔮}		
+\qngnom{2876}{Sớm khuya tiếng hạc tiếng đàn tiêu dao}{𣋽𣅘㗂鶴㗂弹逍遙}		
+\qngnom{2877}{Đêm xuân trướng rủ hoa đào}{𣎀春帳𢷀花桃}		
+\qngnom{2878}{Nàng Vân nằm bỗng chiêm bao thấy nàng}{娘雲𬛩俸占包𧡊娘}		
+\qngnom{2879}{Tỉnh ra mới học cùng chàng}{醒𫥨買𭓇共払}		
+\qngnom{2880}{Nghe lời chàng cũng hai đường tín nghi}{𦖑𠳒払拱𠄩塘信𪟽}		
+\qngnom{2881}{Nọ Lâm Thanh với Lâm Tri}{怒臨清貝臨淄}		
+\qngnom{2882}{Khác nhau một chữ hoặc khi có lầm}{恪𠑬𱥺𫳘或欺固啉}		
+\qngnom{2883}{Trong cơ thanh khí tương tầm}{𥪞機声氣相尋}		
+\qngnom{2884}{Ở đây hoặc có giai âm chăng là}{於低或固佳音庄𱺵}		
+\qngnom{2885}{Thăng đường chàng mới hỏi tra}{升堂払買𠳨查}		
+\qngnom{2886}{Họ Đô có kẻ lại già thưa lên}{户都固几吏𦓅𠽔𨖲}		
+\qngnom{2887}{"Sự này đã ngoại mười niên}{事尼㐌外𨑮年}		
+\qngnom{2888}{Tôi đà biết mặt biết tên rành rành}{碎它別𩈘別𠸜伶伶}		
+\qngnom{2889}{Tú Bà cùng Mã Giám Sinh}{秀𱙘共馬監生}		
+\qngnom{2890}{Có mua người ở Bắc Kinh đưa về}{固模𠊛於北京迻𧗱}		
+\qngnom{2891}{Thuý Kiều sắc sảo ai bì}{翠翹色巧埃皮}		
+\qngnom{2892}{Đã nghề đàn lại đủ nghề văn thơ}{㐌藝弹吏𲄋藝文疎}		
+\qngnom{2893}{Kiên trinh chẳng phải gan vừa}{堅貞拯沛肝皮}		
+\qngnom{2894}{Liều mình thế ấy phải lừa thế kia}{料命世意沛𩢬世箕}		
+\qngnom{2895}{2895. Phong trần chịu đã ê chề}{風塵𠹾㐌醯𠽮}		
+\qngnom{2896}{Tơ duyên sau lại xe về Thúc lang}{𦀊緣𡢐吏車𧗱束郎}		
+\qngnom{2897}{Phải tay vợ cả phũ phàng}{沛𢬣𡞕奇𢰺傍}		
+\qngnom{2898}{Bắt về Vô Tích toan đường bẻ hoa}{扒𧗱無錫算塘𢯏花}		
+\qngnom{2899}{Bực mình nàng phải trốn ra}{堛命娘沛遁𫥨}		
+\qngnom{2900}{Chẳng may lại gặp một nhà Bạc kia}{拯枚吏﨤𱥺茹萡箕}		
+\qngnom{2901}{Thoắt buôn về, thoắt bán đi}{脱奔𧗱脱半𠫾}		
+\qngnom{2902}{Mây trôi bèo nổi thiếu gì là nơi}{𩄲㵢䕯浽少咦𱺵坭}		
+\qngnom{2903}{Bỗng đâu lại gặp một người}{俸兜吏﨤𱥺𠊛}		
+\qngnom{2904}{Hơn đời trí dũng nghiêng trời uy linh}{欣𠁀智勇迎𡗶威灵}		
+\qngnom{2905}{Trong tay mười vạn tinh binh}{𥪞𢬣𨑮萬精兵}		
+\qngnom{2906}{Kéo về đóng chật một thành Lâm Tri}{捁𧗱埬秩𱥺城臨淄}		
+\qngnom{2907}{Tóc tơ các tích mọi khi}{𩯀絲各跡每欺}		
+\qngnom{2908}{Oán thì trả oán ân thì trả ân}{怨時者怨恩時者恩}		
+\qngnom{2909}{Đã nên có nghĩa có nhân}{㐌𢧚固𱻊固仁}		
+\qngnom{2910}{Trước sau trọn vẹn xa gần ngợi khen}{𠓀𡢐論院賒𧵆議𠸦}		
+\qngnom{2911}{Song còn chưa biết họ tên}{双群渚別户𠸜}		
+\qngnom{2912}{Sự này hỏi Thúc Sinh viên mới tường".}{事尼𠳨束生員買詳}		
+\qngnom{2913}{Nghe lời Đô nói rõ ràng}{𦖑𠳒都呐𤑟𤉜}		
+\qngnom{2914}{Tức thì đưa thiếp mời chàng Thúc Sinh}{即時迻帖𠶆払束生}		
+\qngnom{2915}{Nỗi nàng hỏi hết phân minh}{餒娘𠳨歇分明}		
+\qngnom{2916}{"Chồng con đâu tá tính danh là gì}{𫯳𡥵兜佐姓名𱺵咦}		
+\qngnom{2917}{Thúc rằng: “Gặp lúc loạn ly}{束浪﨤𣅶乱離}		
+\qngnom{2918}{Trong quân tôi hỏi thiếu gì tóc tơ}{𥪞軍碎𠳨少咦𩯀絲}		
+\qngnom{2919}{Đại vương tên Hải, họ Từ}{大王𠸜海户徐}		
+\qngnom{2920}{Đánh quen trăm trận, sức dư muôn người}{打悁𤾓陣飭餘𬮙𠊛}		
+\qngnom{2921}{Gặp nàng thời ở Châu Thai}{﨤娘時於州台}		
+\qngnom{2922}{Lạ gì quốc sắc thiên tài phải duyên}{𨓐咦國色天才沛緣}		
+\qngnom{2923}{Vẫy vùng trong bấy nhiêu niên}{捤摓𥪞闭饒年}		
+\qngnom{2924}{Làm nên động địa kinh thiên đùng đùng}{爫𢧚動地驚天同同}		
+\qngnom{2925}{Đại đồn quân đóng cõi đông}{大屯軍埬𡎝東}		
+\qngnom{2926}{Về sau chẳng biết vân mòng làm sao”.}{𧗱𡢐拯別雲夢爫牢}		
+\qngnom{2927}{Nghe tường ngành ngọn tiêu hao}{𦖑詳梗𦰟消耗}		
+\qngnom{2928}{Lòng riêng chàng luống lao đao thẫn thờ}{𢚸𥢅払𨻫勞刀矧蜍}		
+\qngnom{2929}{Xót thay chiếc lá bơ vơ}{㤕台隻𦲿巴為}		
+\qngnom{2930}{Kiếp phong trần rũ bao giờ cho xong}{刧風塵𢷀包𣇞朱双}		
+\qngnom{2931}{Hoa theo nước chảy xuôi dòng}{花蹺渃沚𣵶𣳔}		
+\qngnom{2932}{Xót thân chìm nổi, đau lòng hợp tan}{㤕身沉浽𤴬𢚸合散}		
+\qngnom{2933}{Lời xưa đã lỗi muôn vàn}{𠳒𠸗㐌磊𬮙萬}		
+\qngnom{2934}{Mảnh gương còn đó phím đàn còn đây}{𤗖𦎛群妬泛弹群低}		
+\qngnom{2935}{Đàn cầm khéo ngẩn ngơ dây}{弹琴窖菫魚𦀊}		
+\qngnom{2936}{Lửa hương biết có kiếp này nữa thôi}{焒香別固刧尼女催}		
+\qngnom{2937}{Bình bồng còn kẻ xa xôi}{萍蓬群几賒吹}		
+\qngnom{2938}{Đỉnh chung sao nỡ ăn ngồi cho an}{鼎鍾牢𡝖咹𡓮朱安}		
+\qngnom{2939}{Rắp mong treo ấn từ quan}{㕸懞撩印辞官}		
+\qngnom{2940}{Mấy sông cũng lội, mấy ngàn cũng pha}{𱥯滝拱𣷮𱥯岸拱坡}		
+\qngnom{2941}{Dấn mình trong áng can qua}{𤄱命𥪞盎干戈}		
+\qngnom{2942}{Vào sinh ra tử hoạ là thấy nhau}{𠓨生𫥨死禍𱺵𧡊𠑬}		
+\qngnom{2943}{Lại e trời thẳm vực sâu}{吏𠲖𡗶瀋域溇}		
+\qngnom{2944}{Bóng chim tăm cá biết đâu mà nhìn}{𩃳𪀄沁𩵜別兜麻𥆾}		
+\qngnom{2945}{Những là nấn ná đợi tin}{仍𱺵拫那待信}		
+\qngnom{2946}{Nắng mưa biết đã mấy phen đổi dời}{𣌝湄別㐌𱥯番𢬭移}		
+\qngnom{2947}{Năm mây bỗng thấy chiếu trời}{𠄼𩄲俸𧡊詔𡗶}		
+\qngnom{2948}{Khâm ban sắc chỉ tới nơi rành rành}{欽頒敕旨細坭伶伶}		
+\qngnom{2949}{Kim thì cải nhậm Nam Bình}{金時改任南平}		
+\qngnom{2950}{Vương thì cũng cải nhậm thành thư Dương}{王時拱改任城雎陽}		
+\qngnom{2951}{Sắm sanh xe ngựa vội vàng}{攕生車馭倍傍}		
+\qngnom{2952}{Hai nhà cũng thuận một đường phó quan}{𠄩茹拱順𱥺塘赴官}		
+\qngnom{2953}{Xảy nghe thế giặc đã tan}{侈𦖑𱐭賊㐌散}		
+\qngnom{2954}{Sóng êm Phúc Kiến lửa tàn chiết Giang}{㳥淹福建焒殘淅江}		
+\qngnom{2955}{Được tin Kim mới rủ Vương}{特信金買𡀿王}		
+\qngnom{2956}{Tiện đường cùng lại tìm nàng sau xưa}{便塘共吏尋娘𡢐𠸗}		
+\qngnom{2957}{Hàng Châu đến đó bấy giờ}{杭州旦妬闭𣇞}		
+\qngnom{2958}{Thật tin hỏi được tóc tơ rành rành}{舌信𠳨特𩯀絲伶伶}		
+\qngnom{2959}{“Từ ngày hôm nọ giao binh}{自𣈗𣋚怒交兵}		
+\qngnom{2960}{Thất cơ Từ đã thu linh trận tiền}{失機徐㐌收灵陣前}		
+\qngnom{2961}{Nàng Kiều công cả chẳng đền}{娘翹功奇拯𡊰}		
+\qngnom{2962}{Lệnh quân lại bắt ép duyên thổ tù}{令軍吏扒押緣土酋}		
+\qngnom{2963}{Nàng đà gieo ngọc trầm châu}{娘它招玉沉珠}		
+\qngnom{2964}{Sông Tiền Đường đó ấy mồ hồng nhan".}{滝前塘妬意墓紅顔}		
+\qngnom{2965}{Thương ôi không hợp mà tan}{傷喂空合麻散}		
+\qngnom{2966}{Một nhà vinh hiển riêng oan một nàng}{𱥺茹榮顕𥢅冤𱥺娘}		
+\qngnom{2967}{Chiêu hồn thiết vị lễ thường}{招魂設位礼常}		
+\qngnom{2968}{Giải oan lập một đàn tràng bên sông}{解冤立𱥺壇場边滝}		
+\qngnom{2969}{Ngọn triều non bạc trùng trùng}{𦰟潮𡽫鉑重重}		
+\qngnom{2970}{Vời trông còn tưởng cánh hồng lúc gieo}{撝𬂙群想𦑃鴻𣅶招}		
+\qngnom{2971}{Tình thâm bể thảm lạ điều}{情深𣷭慘𨓐條}		
+\qngnom{2972}{Nào hồn Tinh Vệ biết theo chốn nào}{芇魂精𧗱別蹺准芇}		
+\qngnom{2973}{Cơ duyên đâu bỗng lạ sao}{機緣兜俸𨓐牢}		
+\qngnom{2974}{Giác Duyên đâu bỗng tìm vào tới nơi}{𮗓緣兜俸尋𠓨細坭}		
+\qngnom{2975}{Trông lên linh vị chữ bài}{𬂙𨖲灵位𡨸牌}		
+\qngnom{2976}{Thất kinh vội hỏi: “Những người đâu ta}{失驚倍𠳨仍𠊛兜些}		
+\qngnom{2977}{Với nàng thân thích gần xa}{貝娘親戚𧵆賒}		
+\qngnom{2978}{Người còn sao bỗng làm ma khóc người".}{𠊛群牢俸爫魔哭𠊛}		
+\qngnom{2979}{Nghe tin nhơ nhác rụng rời}{𦖑信洳落用移}		
+\qngnom{2980}{Xúm quanh kể lể rộn lời hỏi tra}{森𨒺計𠲥𡀷𠳒𠳨查}		
+\qngnom{2981}{"Này chồng này mẹ này cha}{尼𫯳尼媄尼吒}		
+\qngnom{2982}{Này là em ruột này là em dâu}{尼𱺵㛪𦛌尼𱺵㛪妯}		
+\qngnom{2983}{Thật tin nghe đã bấy lâu}{舌信𦖑㐌閉𥹰}		
+\qngnom{2984}{Pháp sư dạy thế sự đâu lạ dường".}{法師𠰺世事兜𨓐𱻌}		
+\qngnom{2985}{Sư rằng: "Nhân quả với nàng}{師浪因果貝娘}		
+\qngnom{2986}{Lâm Tri buổi trước Tiền Đường buổi sau}{臨淄𣇜𠓀錢塘𣇜𡢐}		
+\qngnom{2987}{Khi nàng gieo ngọc trầm châu}{欺娘招玉沉珠}		
+\qngnom{2988}{Đón nhau tôi đã gặp nhau rước về}{迍𠑬碎㐌﨤𠑬逴𧗱}		
+\qngnom{2989}{Cùng nhau nương cửa Bồ đề}{共𠑬𢭗𲈾菩提}		
+\qngnom{2990}{Thảo am đó cũng gần kề chẳng xa}{草庵妬拱𧵆掑拯賒}		
+\qngnom{2991}{Phật tiền ngày bạc lân la}{𫢋前𣈗泊鄰𱺵}		
+\qngnom{2992}{Đăm đăm nàng cũng nhớ nhà khôn khuây".}{㴷㴷娘拱𢖵茄坤𢚹}		
+\qngnom{2993}{Nghe tin nở mặt mở mày}{𦖑信𦬑𩈘𨷑眉}		
+\qngnom{2994}{Mừng nào lại quá mừng này nữa chăng}{𢜠芇吏過𢜠尼女庄}		
+\qngnom{2995}{Từ phen chiếc lá lìa rừng}{自番隻𦲿離棱}		
+\qngnom{2996}{Thăm tìm luống những liệu chừng nước mây}{𠶀尋𨻫仍料澄渃𩄲}		
+\qngnom{2997}{Rõ ràng hoa rụng hương bay}{𤑟𤉜花用香𢒎}		
+\qngnom{2998}{Kiếp sau hoạ thấy, kiếp này hẳn thôi}{刧𡢐和𧡊刧尼罕催}		
+\qngnom{2999}{Minh dương đôi ngả chắc rồi}{冥陽堆我聀耒}		
+\qngnom{3000}{Cõi trần mà lại thấy người cửu nguyên}{𡎝塵麻吏𧡊𠊛九原}		
+\qngnom{3001}{Cùng nhau bái tạ Giác Duyên}{共𠑬拜謝𮗓緣}		
+\qngnom{3002}{Bộ hành một lũ theo liền một khi}{步行𱥺𠎪蹺連𱥺欺}		
+\qngnom{3003}{Bẻ lau vạch cỏ tìm đi}{𢯏𦰤拍𦹵尋𠫾}		
+\qngnom{3004}{Tình thâm luống hãy hồ nghi nửa phần}{情深𨻫唉狐疑姅份}		
+\qngnom{3005}{Quanh co theo dải giang tân}{𨒺孤蹺𧞊江津}		
+\qngnom{3006}{Khỏi rừng lau đã tới sân Phật đường}{塊棱𦰤㐌細𡑝𫢋堂}		
+\qngnom{3007}{Giác Duyên lên tiếng gọi nàng}{𮗓緣𨖲㗂噲娘}		
+\qngnom{3008}{Buồng trong nàng đã vội vàng bước ra}{𢩣𥪞娘㐌倍傍𨀈𫥨}		
+\qngnom{3009}{Nhìn xem đủ mặt một nhà}{𥆾䀡𲄋𩈘𱥺茄}		
+\qngnom{3010}{Xuân già còn khỏe, huyên già còn tươi}{椿𦓅群跬萱𦓅群鮮}		
+\qngnom{3011}{Hai em phương trưởng hoà hai}{𠄩㛪方長和𠄩}		
+\qngnom{3012}{Nọ chàng Kim đó là người ngày xưa}{怒払金妬𱺵𠊛𣈗𠸗}		
+\qngnom{3013}{Tưởng bây giờ là bao giờ}{想悲𣇞𱺵包𣇞}		
+\qngnom{3014}{Rõ ràng mở mắt còn ngờ chiêm bao}{𤑟𤉜𨷑𬑉群𪟽占包}		
+\qngnom{3015}{Giọt châu thánh thót quẹn bào}{湥珠聖説𤷄袍}		
+\qngnom{3016}{Mừng mừng tủi tủi xiết sao là tình}{𢜠𢜠𢣃𢣃挈牢𱺵情}		
+\qngnom{3017}{Gieo mình dưới gối huyên đình}{招命𤲂𨆝萱庭}		
+\qngnom{3018}{Khóc than kể lại sự mình đầu đuôi}{哭嘆計吏事命頭𡳪}		
+\qngnom{3019}{"Từ con lưu lạc quê người}{自𡥵流落圭𠊛}		
+\qngnom{3020}{Bèo trôi sóng vỗ chốc mười lăm năm}{䕯㵢㳥𢯞祝𨑮𠄻𢆥}		
+\qngnom{3021}{Tính rằng sông nước cát lầm}{并浪滝渃洁淋}		
+\qngnom{3022}{Kiếp này ai lại còn cầm gặp đây".}{刧尼埃吏群扲﨤低}		
+\qngnom{3023}{Ông bà trông mặt cầm tay}{翁𱙘𬂙𩈘扲𢬣}		
+\qngnom{3024}{Dung quang chẳng khác chi ngày bước ra}{容光庄恪之𣈗𨀈𫥨}		
+\qngnom{3025}{Bấy chầy dãi nguyệt dầu hoa}{閉迡𤋵月油花}		
+\qngnom{3026}{Mười phần xuân có gầy ba bốn phần}{𨑮份春固𤷍𠀧𦊚份}		
+\qngnom{3027}{Nỗi mừng biết lấy chi cân}{餒𢜠別𥙩之斤}		
+\qngnom{3028}{Lời tan hợp, chuyện xa gần thiếu đâu}{𠳒散合傳賒𧵆少兜}		
+\qngnom{3029}{Hai em hỏi trước han sau}{𠄩㛪𠳨𠓀𠻃𡢐}		
+\qngnom{3030}{Đứng trông chàng cũng trở sầu làm tươi}{𥪸𬂙払拱阻愁爫鮮}		
+\qngnom{3031}{Quây nhau lạy trước Phật đài}{𢮿𠑬𥛉𠓀𫢋臺}		
+\qngnom{3032}{Tái sinh trần tạ lòng ngài từ bi}{再生陳謝𢚸𠏥慈悲}		
+\qngnom{3033}{Kiệu hoa giục giã tức thì}{轎花𠽖啫即時}		
+\qngnom{3034}{Vương ông dạy rước cùng về một nơi}{王翁𠰺逴共𧗱𱥺坭}		
+\qngnom{3035}{Nàng rằng: "Chút phận hoa rơi}{娘浪𡭧分花淶}		
+\qngnom{3036}{Nửa đời nếm trải mọi mùi đắng cay}{姅𠁀唸𣦰每味䔲𠹽}		
+\qngnom{3037}{Tính rằng mặt sóng chân mây}{并浪𩈘㳥蹎𩄲}		
+\qngnom{3038}{Lòng nào còn tưởng có rày nữa không}{𢚸芇群想固𣈙女空}		
+\qngnom{3039}{Được rày tái thế tương phùng}{特𣈙再世相逢}		
+\qngnom{3040}{Khát khao đã thoả tấm lòng lâu nay}{渴滈㐌妥𬌓𢚸𥹰𫢩}		
+\qngnom{3041}{Đã đem mình bỏ am mây}{㐌	\đem  命補庵𩄲}	
+\qngnom{3042}{Tuổi này gửi với cỏ cây cũng vừa}{歲尼𠳚貝𦹵𣘃拱皮}		
+\qngnom{3043}{Mùi thiền đã bén muối dưa}{味婵㐌𤊰𪉥荼}		
+\qngnom{3044}{Màu thiền ăn mặc đã ưa nâu sồng}{牟婵咹𧞾㐌於𣘽𣙩}		
+\qngnom{3045}{Sự đời đã tắt lửa lòng}{事𠁀㐌熄焒𢚸}		
+\qngnom{3046}{Còn chen vào chốn bụi hồng làm chi}{群𦍫𠓨准𡏧紅爫之}		
+\qngnom{3047}{Dở dang nào có hay gì}{𱠎揚芇固𫨩咦}		
+\qngnom{3048}{Đã tu tu trót, qua thì thì thôi}{㐌脩脩啐戈時時催}		
+\qngnom{3049}{Trùng sinh ân nặng bể trời}{重生恩𥘀𣷭𡗶}		
+\qngnom{3050}{Lòng nào nỡ dứt nghĩa người ra đi".}{𢚸芇𡝖悉𱻊𠊛𫥨𠫾}		
+\qngnom{3051}{Ông rằng: “Bỉ thử nhất thì}{翁浪彼此一時}		
+\qngnom{3052}{Tu hành thì cũng phải khi tòng quyền}{修行時拱沛欺從權}		
+\qngnom{3053}{Phải điều cầu Phật cầu tiên}{沛條求𫢋求仙}		
+\qngnom{3054}{Tình kia hiếu nọ ai đền cho đây}{情箕孝怒埃𡊰朱低}		
+\qngnom{3055}{Độ sinh nhớ đức cao dày}{度生𢘾德高𠫅}		
+\qngnom{3056}{Lập am rồi sẽ rước thầy ở chung".}{立庵耒仕逴柴於終}		
+\qngnom{3057}{Nghe lời nàng phải chiều lòng}{𦖑𠳒娘沛朝𢚸}		
+\qngnom{3058}{Giã sư giã cảnh đều cùng bước ra}{啫師啫景調共𨀈𫥨}		
+\qngnom{3059}{Một đoàn về đến công nha}{𱥺團𧗱旦公衙}		
+\qngnom{3060}{Đoàn viên vội mở tiệc hoa vui vầy}{團圓倍𨷑席花𢝙圍}		
+\qngnom{3061}{Tàng tàng chén cúc dở say}{藏藏𱔩菊𱠎醝}		
+\qngnom{3062}{Đứng lên Vân mới giãi bày một hai}{𥪸𨖲雲買𤋵排𱥺𠄩}		
+\qngnom{3063}{Rằng: "Trong tác hợp cơ trời}{浪𥪞作合機𡗶}		
+\qngnom{3064}{Đôi bên gặp gỡ một lời kết giao}{堆边﨤𫽻𱥺𠳒結交}		
+\qngnom{3065}{Gặp cơn bình địa ba đào}{﨤干平地波濤}		
+\qngnom{3066}{Phải đem duyên chị buộc vào cho em}{沛	\đem  緣姉𥾾𠓨朱㛪}	
+\qngnom{3067}{Cũng là phận cải duyên kim}{拱𱺵分𦰦緣金}		
+\qngnom{3068}{Cũng là máu chảy ruột mềm chớ sao}{拱𱺵𧖱沚𦛌𣟮𠤆牢}		
+\qngnom{3069}{Những là rày ước mai ao}{仍𱺵𣈙約𣈕呦}		
+\qngnom{3070}{Mười lăm năm ấy biết bao nhiêu tình}{𨑮𠄻𢆥意別包饒情}		
+\qngnom{3071}{Bây giờ gương vỡ lại lành}{悲𣇞𦎛𥒮吏𫅜}		
+\qngnom{3072}{Khuôn thiêng lừa lọc đã dành có nơi}{囷𤍌𩢬𤀓㐌伶固坭}		
+\qngnom{3073}{Còn duyên may lại còn người}{群緣枚吏群𠊛}		
+\qngnom{3074}{Còn vầng trăng cũ còn lời nguyền xưa}{群暈𦝄𡳵群𠳒願𠸗}		
+\qngnom{3075}{Quả mai ba bảy đương vừa}{果梅𠀧𬙞當皮}		
+\qngnom{3076}{Đào non sớm liệu xe tơ kịp thì".}{桃𡽫𣋽料車絲及時}		
+\qngnom{3077}{Dứt lời nàng vội gạt đi}{𢴑𠳒娘倍拔𠫾}		
+\qngnom{3078}{“Sự trăm năm cũ kể chi bây giờ}{事𤾓𢆥𡳵計之悲𣇞}		
+\qngnom{3079}{Một lời tuy có ước xưa}{𱥺𠳒雖固約𠸗}		
+\qngnom{3080}{Xét mình dãi gió dầu mưa đã nhiều}{𪹾命𤋵𫗄油湄㐌𡗉}		
+\qngnom{3081}{Nói càng hổ thẹn trăm chiều}{呐強虎𢢆𤾓朝}		
+\qngnom{3082}{Thà cho ngọn nước thuỷ triều chảy xuôi”.}{他朱𦰟渃水潮沚𣵶}		
+\qngnom{3083}{Chàng rằng: “Nói khéo lạ đời}{払浪呐窖𨓐𠁀}		
+\qngnom{3084}{Dẫu lòng kia vậy còn lời ấy sao}{酉𢚸箕丕群𠳒意牢}		
+\qngnom{3085}{Một lời đã trót thâm giao}{𱥺𠳒㐌啐深交}		
+\qngnom{3086}{Dưới dày có đất, trên cao có trời}{𤲂𠫅固坦𨕭高固𡗶}		
+\qngnom{3087}{Dẫu rằng vật đổi sao dời}{酉浪物𢬭𬁖移}		
+\qngnom{3088}{Tử sinh phải giữ lấy lời tử sinh}{死生沛與𥙩𠳒死生}		
+\qngnom{3089}{Duyên kia có phụ chi mình}{緣箕固負之命}		
+\qngnom{3090}{Mà toan sẻ gánh chung tình làm hai”.}{麻算𢫟挭鍾情爫𠄩}		
+\qngnom{3091}{Nàng rằng: "Gia thất duyên hài}{娘浪家室緣諧}		
+\qngnom{3092}{Chút lòng ân ái ai ai cũng lòng}{𡭧𢚸恩愛埃埃拱𢚸}		
+\qngnom{3093}{Nghĩ rằng trong đạo vợ chồng}{𢪀浪𥪞道𡞕𫯳}		
+\qngnom{3094}{Hoa thơm phong nhuỵ trăng vòng tròn gương}{花𦹳封蕊𦝄𨦩𡃋𦎛}		
+\qngnom{3095}{Chữ trinh đáng giá nghìn vàng}{𡨸貞當價𠦳鐄}		
+\qngnom{3096}{Đuốc hoa chẳng thẹn với chàng mai xưa}{𤒘花拯𢢆貝払𣈕𠸗}		
+\qngnom{3097}{Thiếp từ ngộ biến đến giờ}{妾自遇變旦𣇞}		
+\qngnom{3098}{Ong qua bướm lại đã thừa xấu xa}{螉戈𧊉吏㐌乘醜車}		
+\qngnom{3099}{Bấy chầy gió táp mưa sa}{闭迡𫗄匝湄沙}		
+\qngnom{3100}{Mấy trăng cũng khuyết mấy hoa cũng tàn}{𱥯𦝄拱鈌𱥯花拱殘}		
+\qngnom{3101}{Còn gì là cái hồng nhan}{群咦𱺵丐紅顔}		
+\qngnom{3102}{Đã xong thân thế còn toan nỗi nào}{㐌双身世群算餒芇}		
+\qngnom{3103}{Nghĩ mình chẳng hổ mình sao}{𢪀命拯虎命牢}		
+\qngnom{3104}{Dám đem trần cấu dự vào bố kinh}{監	\đem  塵垢預𠓨布荆}	
+\qngnom{3105}{Đã hay chàng nặng vì tình}{㐌𫨩払𥘀為情}		
+\qngnom{3106}{Trông hoa đèn chẳng thẹn mình lắm ru}{𬂙花畑拯𢢆命𡗋油}		
+\qngnom{3107}{Từ rày khép cửa buồng thu}{自𣈙怯𲈾𢩣秋}		
+\qngnom{3108}{Chẳng tu thì cũng như tu mới là}{拯脩時拱如修買𱺵}		
+\qngnom{3109}{Chàng dù nghĩ đến gần xa}{払油𢪀旦𧵆賒}		
+\qngnom{3110}{Đem tình cầm sắt đổi ra cầm cờ}{\đem    情 琴瑟𢬭𫥨琴棋}	
+\qngnom{3111}{Nói chi kết tóc xe tơ}{呐之結𩯀車絲}		
+\qngnom{3112}{Chàng dù nghĩ đến gần xa}{払油𢪀旦𧵆賒}		
+\qngnom{3113}{Chàng rằng: "Khéo nói nên lời}{払浪窖呐𢧚𠳒}		
+\qngnom{3114}{Mà trong lẽ phải có người có ta}{麻𥪞𨤰沛固𠊛固些}		
+\qngnom{3115}{Xưa nay trong đạo đàn bà}{𠸗𫢩𥪞道弹𱙘}		
+\qngnom{3116}{Chữ trinh kia cũng có ba bảy dường}{𡨸貞箕拱固𠀧𬙞𱻌}		
+\qngnom{3117}{Có khi biến, có khi thường}{固欺變固欺常}		
+\qngnom{3118}{Có quyền, nào phải một đường chấp kinh}{固權芇沛𱥺塘執經}		
+\qngnom{3119}{ Như nàng lấy hiếu làm trinh}{如娘𥙩孝爫貞}		
+\qngnom{3120}{Bụi nào cho đục được mình ấy vay}{𡏧芇朱濁特命意為}		
+\qngnom{3121}{Trời còn để có hôm nay}{𡗶群底固𣋚𫢩}		
+\qngnom{3122}{Tan sương đầu ngõ vén mây giữa trời}{散霜頭𡉦援𩄲𡧲𡗶}		
+\qngnom{3123}{Hoa tàn mà lại thêm tươi}{花殘麻吏添鮮}		
+\qngnom{3124}{Trăng tàn mà lại hơn mười rằm xưa}{𦝄殘麻吏欣𨑮𠄻𠸗}		
+\qngnom{3125}{Có điều chi nữa mà ngờ}{固條之女麻𪟽}		
+\qngnom{3126}{Khách qua đường để hững hờ chàng Tiêu}{客戈塘底𠾿哬払蕭}		
+\qngnom{3127}{Nghe chàng nói đã hết điều}{𦖑払呐㐌歇條}		
+\qngnom{3128}{Hai thân thì cũng quyết theo một bài}{𠄩親時拱決蹺𱥺排}		
+\qngnom{3129}{Hết lời khôn nhẽ dứt lời}{歇𠳒坤𨤰𢴑𠳒}		
+\qngnom{3130}{Cúi đầu nàng những vắn dài thở than}{𩠴頭娘仍𥐆𨱽咀嘆}		
+\qngnom{3131}{Đoàn viên tiệc mở nhà lan}{團圓席𨷑茹蘭}		
+\qngnom{3132}{Hoa soi ngọn đuốc, hồng giăng bức là}{花𤐝𦰟𤒘紅𢬥幅羅}		
+\qngnom{3133}{Cùng nhau giao bái một nhà}{共𠑬交拜𱥺茹}		
+\qngnom{3134}{Lễ đà đủ lễ, đôi đà xứng đôi}{礼它𲄋礼堆它称堆}		
+\qngnom{3135}{Động phòng dìu dặt chén mồi}{洞房迢迭𱔩瑁}		
+\qngnom{3136}{Bâng khuâng duyên mới, ngậm ngùi tình xưa}{冰傾緣買吟𠿯情𠸗}		
+\qngnom{3137}{Những từ trên ngọn đào tơ}{仍自𨕭𦰟桃絲}		
+\qngnom{3138}{Mười lăm năm mới bây giờ là đây}{𨑮𠄻𢆥買悲𣇞𱺵低}		
+\qngnom{3139}{Tình duyên ấy, hợp tan này}{情緣意合散尼}		
+\qngnom{3140}{Bi hoan mấy nỗi, đêm chầy trăng cao}{悲歡𱥯餒𣎀迡𦝄高}		
+\qngnom{3141}{Canh khuya bức gấm rủ thao}{更𣅘幅錦𢷀縚}		
+\qngnom{3142}{Dưới đèn tỏ dạng má đào thêm xuân}{𤲂畑𤍊樣𦟐桃添春}		
+\qngnom{3143}{Tình nhân lại gặp tình nhân}{情人吏﨤情人}		
+\qngnom{3144}{Hoa xưa bướm cũ mười phân chung tình}{花𠸗𧊉𡳵𨑮分鍾情}		
+\qngnom{3145}{Nàng rằng: "Phận thiếp đã đành}{娘浪分妾㐌忊}		
+\qngnom{3146}{Có làm chi nữa cái mình bỏ đi}{固爫之女丐命補𠫾}		
+\qngnom{3147}{Nghĩ chàng nghĩa cũ tình ghi}{𢪀払義𡳵情𥱬}		
+\qngnom{3148}{Chiều lòng gọi chút xướng tuỳ mảy may}{朝𢚸噲𡭧唱隨𡮔枚}		
+\qngnom{3149}{Riêng lòng đã thẹn lắm thay}{𥢅𢚸㐌𢢆𡗋台}		
+\qngnom{3150}{Cũng đàì mặt dạn mày dày khó coi}{共它𩈘惮眉𠫅庫𥋳}		
+\qngnom{3151}{Những như âu yếm vành ngoài}{仍如歐厭鑅外}		
+\qngnom{3152}{Còn toan mở mặt với người cho qua}{群算𨷑𩈘貝𠊛朱戈}		
+\qngnom{3153}{Lại như những thói người ta}{吏如仍𩘬𠊛些}		
+\qngnom{3154}{Vét hương dưới đất bẻ hoa cuối mùa}{𢪏香𤲂坦𢯏花𡳜務}		
+\qngnom{3155}{Khéo là giở nhuốc bày trò}{窖𱺵𢷣𢟹排𠻀}		
+\qngnom{3156}{Còn tình đâu nữa là thù đấy thôi}{群情兜女𱺵讎帝催}		
+\qngnom{3157}{Người yêu, ta xấu với người}{𠊛夭些醜貝𠊛}		
+\qngnom{3158}{Yêu nhau thì lại bằng mười phụ nhau}{夭𠑬時吏朋𨑮負𠑬}		
+\qngnom{3159}{Cửa nhà dù tính về sau}{𲈾茹油并𧗱𡢐}		
+\qngnom{3160}{Thì còn em đó lọ cầu chị đây}{時群㛪妬路求姉低}		
+\qngnom{3161}{Chữ trinh còn một chút này}{𡨸貞群𱥺𡭧尼}		
+\qngnom{3162}{Chẳng cầm cho vững nỡ giày cho tan}{拯扲朱凭𡝖𨃐朱散}		
+\qngnom{3163}{Còn nhiều ân ái chan chan}{群𡗉恩愛滇滇}		
+\qngnom{3164}{Hay gì vầy cái hoa tàn mà chơi”.}{𫨩咦喡丐花殘麻𨔈}		
+\qngnom{3165}{Chàng rằng: "Gắn bó một lời}{払浪哏咘𱥺𠳒}		
+\qngnom{3166}{Bỗng không cá nước chim trời lỡ nhau}{俸空𩵜渃𪀄𡗶呂𠑬}		
+\qngnom{3167}{Xót người lưu lạc bấy lâu}{㤕𠊛流落闭𥹰}		
+\qngnom{3168}{Tưởng thề thốt nặng nên đau đớn nhiều}{想誓説𥘀𢧚𤴬疸𡗉}		
+\qngnom{3169}{Cùng nhau sinh tử đã liều}{共𠑬生死㐌料}		
+\qngnom{3170}{Gặp nhau còn thiếu bấy nhiêu là tình}{﨤𠑬群少閉饒𱺵情}		
+\qngnom{3171}{Chừng xuân tơ liễu còn xanh}{澄春絲柳群撑}		
+\qngnom{3172}{Nghĩ rằng chưa thoát khỏi vành ái ân}{𢪀浪渚脱塊鑅愛恩}		
+\qngnom{3173}{Gương trong chẳng chút bụi trần}{𦎛𤄯拯𡭧𡏧塵}		
+\qngnom{3174}{Một lời quyết hẳn muôn phần kính thêm}{𱥺𠳒決罕𬮙份敬添}		
+\qngnom{3175}{Bấy lâu đáy bể mò kim}{悲𥹰底𣷭𤂨金}		
+\qngnom{3176}{Là nhiều vàng đá, phải tìm trăng hoa}{𱺵𡗉鐄跢沛尋𦝄花}		
+\qngnom{3177}{Ai ngờ lại họp một nhà}{埃𪟽吏合𱥺茹}		
+\qngnom{3178}{Lọ là chăn gối mới ra sắt cầm".}{路𱺵𧜖襘買𫥨瑟琴}		
+\qngnom{3179}{Nghe lời sửa áo cài trâm}{𦖑𠳒𢯢襖掑簪}		
+\qngnom{3180}{Khấu đầu lạy tạ cao thâm nghìn trùng}{叩頭𥛉謝高深𠦳重}		
+\qngnom{3181}{"Thân tàn gạn đục khơi trong}{身殘𢭬濁𣾺𤄯}		
+\qngnom{3182}{Là nhờ quân tử khác lòng người ta}{𱺵𢘾君子恪𢚸𠊛些}		
+\qngnom{3183}{Mấy lời tâm phủ ruột rà}{𱥯𠳒心腑𦛌𦓅}		
+\qngnom{3184}{Tương tri dường ấy mới là tương tri}{相知𱻌意買𱺵相知}		
+\qngnom{3185}{Chở che đùm bọc thiếu chi}{𩅻𩂏𦅰纀少之}		
+\qngnom{3186}{Trăm năm danh tiết cũng vì đêm nay".}{𤾓𢆥名節拱為𣎀𫢩}		
+\qngnom{3187}{Thoắt thôi tay lại cầm tay}{脱催𢬣吏扲𢬣}		
+\qngnom{3188}{Càng yêu vì nết, càng say vì tình}{強夭為󰞺強醝為情}		
+\qngnom{3189}{Thêm nến giá, nối hương bình}{添𤓢架綏香瓶}		
+\qngnom{3190}{Cùng nhau lại chuốc chén quỳnh giao hoan}{共𠑬吏祝𡃹瓊交歡}		
+\qngnom{3191}{Tình xưa lai láng khôn hàn}{情𠸗淶𣼽坤寒}		
+\qngnom{3192}{Thong dong lại hỏi ngón đàn ngày xưa}{從容吏𠳨󰣴弹𣈗𠸗}		
+\qngnom{3193}{Nàng rằng: "Vì mấy đường tơ}{娘浪為𱥯塘絲}		
+\qngnom{3194}{Lầm người cho đến bây giờ mới thôi}{惏𠊛朱旦悲𣇞買催}		
+\qngnom{3195}{Ăn năn thì sự đã rồi}{咹𢟒時事㐌耒}		
+\qngnom{3196}{Nể lòng người cũ vâng lời một phen".}{𢘝𢚸𠊛𡳵𠳐𠳒𱥺番}		
+\qngnom{3197}{Phím đàn dìu dặt tay tiên}{泛弹迢迭𢬣仙}		
+\qngnom{3198}{Khói trầm cao thấp, tiếng huyền gần xa}{𤌋沉高濕㗂絃𧵆賒}		
+\qngnom{3199}{Khúc đâu đầm ấm dương hoà}{曲兜潭廕陽和}		
+\qngnom{3200}{Ấy là hồ điệp hay là Trang sinh}{意𱺵蝴蝶𫨩𱺵莊生}		
+\qngnom{3201}{Khúc đâu êm ái xuân tình}{曲兜淹愛春情}		
+\qngnom{3202}{Ấy hồn Thục đế hay mình đỗ quyên}{意魂蜀帝𫨩命杜鵑}		
+\qngnom{3203}{Trong sao châu nhỏ duềnh quyên}{𤄯牢珠㳶溋娟}		
+\qngnom{3204}{Ấm sao hạt ngọc Lam Điền mới đông}{蔭牢曷玉藍田買冬}		
+\qngnom{3205}{Lọt tai nghe suốt năm cung}{律𦖻𦖑捽𠄼宮}		
+\qngnom{3206}{Tiếng nào là chẳng não nùng xôn xao}{㗂芇𱺵拯惱燶𠮿嗃}		
+\qngnom{3207}{Chàng rằng: "Phổ ấy tay nào}{払浪譜意𢬣芇}		
+\qngnom{3208}{Xưa sao sầu thảm, nay sao vui vầy}{𠸗牢愁慘𫢩牢𢝙圍}		
+\qngnom{3209}{Thương vui bởi tại lòng này}{傷𢝙𤳄在𢚸尼}		
+\qngnom{3210}{Hay là khổ tận đến ngày cam lai".}{𫨩𱺵苦盡旦𣈗甘來}		
+\qngnom{3211}{Nàng rằng: "Vì chút nghề chơi}{娘浪為𡭧藝𨔈}		
+\qngnom{3212}{Đoạn trường tiếng ấy hại người bấy lâu}{断腸㗂意害𠊛闭𥹰}		
+\qngnom{3213}{Một phen tri kỷ mừng nhau}{𱥺番知己𢜠𠑬}		
+\qngnom{3214}{Cuốn dây từ đó về sau cũng chừa”.}{綣𦀊自妬𧗱𡢐拱除}		
+\qngnom{3215}{Chuyện trò chưa cạn tóc tơ}{傳𠻀渚𣴓𩯀絲}		
+\qngnom{3216}{Gà vừa gáy sáng trời vừa rạng đông}{𬷤皮嘅創𡗶皮𤎔東}		
+\qngnom{3217}{Tình riêng chàng lại nói sòng}{情𥢆払吏呐𠼾}		
+\qngnom{3218}{Một nhà ai cũng lạ lùng khen lao}{𱥺茹埃拱𨓐𣼰𠸦嘮}		
+\qngnom{3219}{Cho hay thục nữ chí cao}{朱𫨩淑女志高}		
+\qngnom{3220}{Phải người sớm mận tối đào như ai}{沛𠊛𣋽槾最桃如埃}		
+\qngnom{3221}{Hai tình vẹn vẽ hoà hai}{𠄩情院𤳰和𠄩}		
+\qngnom{3222}{Chẳng trong chăn gối cũng ngoài cầm thơ}{拯𥪞𧜖襘拱外琴詩}		
+\qngnom{3223}{Khi chén rượu, khi cuộc cờ}{欺𱔩𨢇欺局棋}		
+\qngnom{3224}{Khi xem hoa nở, khi chờ trăng lên}{欺䀡花𦬑欺除𦝄𨖲}		
+\qngnom{3225}{Ba sinh đã phỉ mười nguyền}{𠀧生㐌匪𨑮願}		
+\qngnom{3226}{Duyên đôi lứa cũng là duyên bạn bầy}{緣堆侶拱𱺵緣伴𠍣}		
+\qngnom{3227}{Nhớ lời lập một am mây}{𢖵𠳒立𱥺庵𩄲}		
+\qngnom{3228}{Sai người thân tín rước thầy Giác Duyên}{差𠊛親信逴柴𮗓緣}		
+\qngnom{3229}{Đến nơi đóng cửa cài then}{旦坭㨂𲈾掑杄}		
+\qngnom{3230}{Rêu trùm kẽ ngạch cỏ lên mái nhà}{𦼔𠆳技額𦹵𨖲𠃅茹}		
+\qngnom{3231}{Sư đà hái thuốc phương xa}{師它󰇼茦方賒}		
+\qngnom{3232}{Mây bay hạc lánh biết là tìm đâu}{𩄲𢒎鶴另別𱺵尋兜}		
+\qngnom{3233}{Nặng vì chút nghĩa bấy lâu}{𥘀為𡭧義闭𥹰}		
+\qngnom{3234}{Trên am cứ giữ hương dầu hôm mai}{𨕭庵據𡨹香油𣋚𣈕}		
+\qngnom{3235}{Một nhà phúc lộc gồm hai}{𱥺茄福祿𠁟𠄩}		
+\qngnom{3236}{Nghìn năm dằng dặc quan giai lần lần}{𠦳𢆥弋弋官階吝吝}		
+\qngnom{3237}{Thừa gia chẳng hết nàng Vân}{承家拯歇娘雲}		
+\qngnom{3238}{Một cây cù mộc, một sân quế hòe}{𱥺𣘃樛木𱥺𡑝桂槐}		
+\qngnom{3239}{Phong lưu phú quý ai bì}{風流富貴埃皮}		
+\qngnom{3240}{Vi xuân một cửa để bia muôn đời}{圍春𱥺𲈾底碑𬮙𠁀}		
+\qngnom{3241}{Ngẫm thay muôn sự bởi trời}{𡄎台閍事𤳄𡗶}		
+\qngnom{3242}{Trời kia đã bắt làm người có thân}{𡗶箕㐌扒爫𠊛固身}		
+\qngnom{3243}{Bắt phong trần, phải phong trần}{扒風塵沛風塵}		
+\qngnom{3244}{Cho thanh cao mới được phần thanh cao}{朱清高買特份清高}		
+\qngnom{3245}{Có đâu thiên vị người nào}{固兜偏為𠊛芇}		
+\qngnom{3246}{Chữ tài chữ mệnh dồi dào cả hai}{𫳘才𫳘命𣼭𤁓奇𠄩}		
+\qngnom{3247}{Có tài mà cậy chi tài}{固才麻𢚁之才}		
+\qngnom{3248}{Chữ tài liền với chữ tai một vần}{𫳘才連貝𫳘灾𱥺韻}		
+\qngnom{3249}{Đã mang lấy nghiệp vào thân}{㐌𫼳𥙩業𠓨身}		
+\qngnom{3250}{Cũng đừng trách lẫn trời gần trời xa}{拱𣫲責吝𡗶𧵆𡗶賒}		
+\qngnom{3251}{Thiện căn ở tại lòng ta}{善根於在𢚸些}		
+\qngnom{3252}{Chữ tâm kia mới bằng ba chữ tài}{𫳘心箕買朋𠀧𫳘才}		
+\qngnom{3253}{Lời quê chắp nhặt dong dài}{𠳒圭执抇容𨱽}		
+\qngnom{3254}{Mua vui cũng được một vài trống canh}{模𢝙拱特𱥺𠄽𪔠更}		
+
+\end{document}
